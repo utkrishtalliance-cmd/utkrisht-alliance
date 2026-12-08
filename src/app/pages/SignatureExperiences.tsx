@@ -53,7 +53,7 @@ export function SignatureExperiences() {
         "Skincare, cosmetics and complexion",
         "Men's grooming and barbering",
         "Fragrance and perfumery",
-        "Wellness and Ayurvedic beauty",
+        "Wellness and spa beauty",
       ],
       image: "/images/beauty-grooming.jpg",
       to: "/beauty-grooming",
@@ -75,9 +75,9 @@ export function SignatureExperiences() {
       icon: Building2,
       title: "Luxury Real Estate",
       description:
-        "Curated property expositions presenting exceptional residences to qualified HNI and NRI buyers — education-first, never a hard sell.",
+        "Curated property expositions presenting exceptional residences to qualified high-net-worth buyers — education-first, never a hard sell.",
       features: [
-        "Developers across Canada, India and Dubai",
+        "Developers across Canada and international markets",
         "Education-first showings and private viewings",
         "Qualified, consent-based introductions",
       ],
@@ -101,7 +101,7 @@ export function SignatureExperiences() {
       icon: Users,
       title: "Invite-Only Networking",
       description:
-        "Private, invitation-only evenings for a vetted circle of HNI and NRI guests — discreet, considered, and built around who is in the room.",
+        "Private, invitation-only evenings for a vetted circle of high-net-worth guests — discreet, considered, and built around who is in the room.",
       features: [
         "A guest list by registration and review",
         "Discreet brand presence and hosting",

@@ -2,50 +2,40 @@ import { motion } from "motion/react";
 import { Building2, Award, Store, ArrowRight, Check } from "lucide-react";
 import { Link } from "react-router";
 
-// This page sells a first season. It deliberately makes no claims about our own
-// past performance, because we don't have any yet — every number below is
-// third-party market data a sponsor's team can verify independently. Sourced
-// audience data beats invented first-party results: one is checkable, the other
-// is the fastest way to lose a room like this.
+// This page sells a first season. It makes no claims about our own past
+// performance, because we don't have any yet — the pitch is an honest one:
+// a single integrated house, and a curated room. Keep it that way.
 
-type Stat = {
-  value: string;
-  label: string;
-  source: string;
+type Practice = {
+  name: string;
+  detail: string;
 };
 
-const AUDIENCE_STATS: Stat[] = [
+const PRACTICES: Practice[] = [
   {
-    value: "1.2M",
-    label:
-      "South Asian Canadians in the Greater Toronto Area — 19% of the region",
-    source: "Statistics Canada, 2021 Census",
+    name: "Advertising",
+    detail:
+      "360° campaigns across digital, out-of-home, broadcast and print.",
   },
   {
-    value: "20.6%",
-    label:
-      "Share of Dubai's international property buyers who were Indian nationals in H1 2026 — the largest single cohort",
-    source: "Harbor Real Estate analysis of DXBinteract data, July 2026",
+    name: "PR & Partnerships",
+    detail: "Earned attention, media relations, sponsorships and alliances.",
   },
   {
-    value: "C$14.6B",
-    label:
-      "Projected size of India's senior living market by 2030 (INR 1 lakh crore) — up from ~C$4.4B today (INR 30,000 crore) at 1.3% penetration",
-    source: "Colliers India, August 2026",
+    name: "Creative & Production",
+    detail: "Ad films, photography, content and the story beyond the room.",
   },
   {
-    value: "+22%",
-    label:
-      "Growth in Indian single malt sales in 2025, to 500,000 nine-litre cases",
-    source: "Confederation of Indian Alcoholic Beverage Companies",
+    name: "Experiential",
+    detail: "Showcases, launches and events, produced end to end.",
   },
 ];
 
-const AUDIENCE_NOTES = [
-  "Households holding capital in two or more countries",
-  "Buying decisions made jointly across generations",
-  "Underserved by mainstream Canadian luxury marketing",
-  "No established premium event platform currently serving them",
+const PARTNER_NOTES = [
+  "One partner across advertising, PR, creative production and experiential",
+  "Discerning, high-value audiences that are hard to reach through advertising alone",
+  "Curated rooms, built around who is in them — not mass reach",
+  "A founding season with genuinely limited positions",
 ];
 
 // Founding positions are genuinely limited — the scarcity is a contractual fact,
@@ -168,9 +158,9 @@ export function Partner() {
             </p>
             <h1 className="text-5xl md:text-7xl mb-8">Partner With Us</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              We are building the first premium event platform for Canada's
-              South Asian and NRI luxury audience. Founding positions for the
-              2027 season are open now.
+              We're building an integrated luxury house — advertising, PR,
+              creative production and experiential, under one roof. Founding
+              positions for the 2027 season are open now.
             </p>
           </motion.div>
         </div>
@@ -189,16 +179,16 @@ export function Partner() {
               <div className="inline-flex items-center justify-center w-20 h-20 mb-6 border border-zinc-700 rounded-full">
                 <Building2 size={36} className="text-white" />
               </div>
-              <h2 className="text-4xl md:text-5xl mb-6">The Audience</h2>
+              <h2 className="text-4xl md:text-5xl mb-6">Why partner now</h2>
               <p className="text-gray-300 text-lg mb-8 leading-relaxed">
-                This is a new platform, so we will not show you performance
-                figures we have not earned. What we can show you is the market
-                — and every figure on this page is public, sourced and
-                independently checkable.
+                This is a new platform, so we won't show you performance figures
+                we haven't earned. What we offer founding partners is a single,
+                integrated house — and a curated room that's hard to reach
+                through advertising alone.
               </p>
 
               <div className="space-y-3">
-                {AUDIENCE_NOTES.map((note) => (
+                {PARTNER_NOTES.map((note) => (
                   <div key={note} className="flex items-start gap-3">
                     <Check size={20} className="text-white mt-1 flex-shrink-0" />
                     <span className="text-gray-300">{note}</span>
@@ -214,14 +204,11 @@ export function Partner() {
               transition={{ duration: 0.6 }}
               className="border border-zinc-800 divide-y divide-zinc-800"
             >
-              {AUDIENCE_STATS.map((stat) => (
-                <div key={stat.value} className="p-8">
-                  <div className="text-3xl mb-3">{stat.value}</div>
-                  <p className="text-gray-300 text-sm leading-relaxed mb-3">
-                    {stat.label}
-                  </p>
-                  <p className="text-gray-500 text-xs uppercase tracking-wider">
-                    {stat.source}
+              {PRACTICES.map((practice) => (
+                <div key={practice.name} className="p-8">
+                  <div className="text-2xl mb-3">{practice.name}</div>
+                  <p className="text-gray-300 text-sm leading-relaxed">
+                    {practice.detail}
                   </p>
                 </div>
               ))}

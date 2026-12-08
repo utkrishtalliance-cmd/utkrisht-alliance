@@ -14,6 +14,8 @@ import { ArtsArchitecture } from "./pages/ArtsArchitecture";
 import { Privacy } from "./pages/Privacy";
 import { Terms } from "./pages/Terms";
 import { SignatureExperiences } from "./pages/SignatureExperiences";
+import { ServiceDetail } from "./components/ServiceDetail";
+import { LicensingFranchising } from "./pages/LicensingFranchising";
 import { SegmentPage } from "./components/SegmentPage";
 import { SEGMENTS } from "./data/segments";
 import { SHOW_MEDIA_PAGE, SHOW_NETWORKING } from "./featureFlags";
@@ -26,6 +28,8 @@ export const router = createBrowserRouter([
       { index: true, Component: Home },
       { path: "about", Component: About },
       { path: "services", Component: Services },
+      { path: "services/licensing-franchising", Component: LicensingFranchising },
+      { path: "services/:slug", Component: ServiceDetail },
       { path: "signature-experiences", Component: SignatureExperiences },
       { path: "events", Component: Events },
       { path: "partner", Component: Partner },

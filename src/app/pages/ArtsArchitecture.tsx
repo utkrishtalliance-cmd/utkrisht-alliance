@@ -74,7 +74,7 @@ const AUDIENCES: Audience[] = [
 ];
 
 const ROOM_POINTS = [
-  "HNI and NRI collectors, luxury-home buyers, and design-led households — people who acquire art, commission interiors, and buy exceptional homes",
+  "High-net-worth collectors, luxury-home buyers, and design-led households — people who acquire art, commission interiors, and buy exceptional homes",
   "Households holding capital across two or more countries, buying jointly and across generations",
   "An audience underserved by mainstream luxury art and design marketing",
   "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",

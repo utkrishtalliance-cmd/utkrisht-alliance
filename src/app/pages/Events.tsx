@@ -41,7 +41,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     date: "October 2027 — dates to be announced",
     location: "Downtown Toronto — venue to be announced",
     description:
-      "An evening of rare and small-batch whisky, with a focus on the Indian single malts now collecting world awards. Part of our founding season.",
+      "An evening of rare and small-batch whisky — single malts and small-batch spirits from celebrated distilleries. Part of our founding season.",
     image: "/images/photo-1768508948485-a7adc1f3427f.jpg",
     status: "Save the Date",
   },
@@ -52,7 +52,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     location: "Toronto, Ontario — venue to be announced",
     capacity: "150–200 guests · by invitation",
     description:
-      "A curated beauty and grooming salon — skincare, cosmetics, fragrance, men's grooming and Ayurvedic wellness, discovered by hand with consultations, demonstrations and a scent salon. Part of our founding season.",
+      "A curated beauty and grooming salon — skincare, cosmetics, fragrance, men's grooming and spa wellness, discovered by hand with consultations, demonstrations and a scent salon. Part of our founding season.",
     image: "/images/beauty-grooming.jpg",
     status: "Save the Date",
   },
@@ -63,7 +63,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     location: "Toronto, Ontario — venue to be announced",
     capacity: "400–600 delegates",
     description:
-      "Three tracks in one room for Canadian NRI families: Dubai residential, Indian luxury residential, and senior living for parents in India.",
+      "Three tracks in one room: international luxury residential, investment property, and later-living residences.",
     image: "/images/photo-1660486615549-d50a6564e865.jpg",
     status: "Save the Date",
   },
@@ -85,7 +85,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     location: "Toronto, Ontario — venue to be announced",
     capacity: "350–500 guests · 12–18 designers",
     description:
-      "An invitation-only bridal and occasion-wear showcase with private appointment suites and designer-led presentations, giving commissions ample time ahead of the festive and winter wedding seasons.",
+      "An invitation-only bridal and occasion-wear showcase with private appointment suites and designer-led presentations, giving commissions ample time ahead of the winter wedding and event season.",
     image: "/images/photo-1773745060497-4cc1df774c72.jpg",
     status: "Save the Date",
   },
@@ -337,12 +337,12 @@ export function Events() {
               {
                 name: "Utkrisht Real Estate & Senior Living Summit",
                 description:
-                  "Property and senior living across Dubai and India, each year",
+                  "Luxury property and later-living residences, each year",
               },
               {
                 name: "Utkrisht Couture",
                 description:
-                  "Designer-led bridal and occasion wear, ahead of the festive season",
+                  "Designer-led bridal and occasion wear, ahead of the wedding season",
               },
             ].map((property, index) => (
               <motion.div

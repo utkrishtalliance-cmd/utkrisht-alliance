@@ -1,164 +1,10 @@
 import { motion } from "motion/react";
-import {
-  TrendingUp,
-  Sparkles,
-  Briefcase,
-  Building2,
-  Camera,
-  Users,
-  ArrowRight,
-  Globe2,
-  Share2,
-  Award,
-  Megaphone,
-  Rocket,
-} from "lucide-react";
 import { Link } from "react-router";
+import { ArrowRight } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { SERVICES } from "../data/servicesData";
 
 export function Services() {
-  const services = [
-    {
-      icon: TrendingUp,
-      title: "Brand Strategy & Consulting",
-      description:
-        "Strategic guidance to position your brand in the luxury market",
-      features: [
-        "Market entry strategy for new regions",
-        "Brand positioning & differentiation",
-        "Luxury audience targeting & insights",
-        "Competitive analysis & benchmarking",
-      ],
-      image: "/images/photo-1758633854736-8973bcd84dd1.jpg",
-    },
-    {
-      icon: Sparkles,
-      title: "Experiential Events",
-      description: "Unforgettable experiences that captivate and engage",
-      features: [
-        "High-fashion runway shows",
-        "Live entertainment & performances",
-        "Private VIP networking events",
-        "Cultural & celebration experiences",
-      ],
-      image: "/images/photo-1579254216656-3c0c16a3bdd6.jpg",
-    },
-    {
-      icon: Briefcase,
-      title: "Corporate & Bespoke Events",
-      description:
-        "End-to-end production of corporate and private events, delivered to a single exacting standard",
-      features: [
-        "Conferences, summits & award galas",
-        "Private celebrations & milestone events",
-        "Venue, catering & hospitality management",
-        "On-site production, from brief to final strike",
-      ],
-      image: "/images/founding-gala.jpg",
-    },
-    {
-      icon: Rocket,
-      title: "Brand Activations & Product Launches",
-      description:
-        "Launch moments and brand activations designed to make a new product the thing everyone in the room is talking about",
-      features: [
-        "Creative concept & theming for the launch moment",
-        "Immersive pop-ups, installations & branded environments",
-        "Product reveals, live demos & first-look experiences",
-        "Curated guest list and on-brand hospitality",
-        "Launch-day production, capture & social rollout",
-      ],
-      image: "/images/photo-1505373877841-8d25f7d46678.jpg",
-    },
-    {
-      icon: Building2,
-      title: "Exhibitions & Trade Platforms",
-      description: "Professional showcases that drive business results",
-      features: [
-        "Luxury real estate expositions",
-        "Investment & opportunity showcases",
-        "Industry-specific trade shows",
-        "B2B matchmaking platforms",
-      ],
-      image: "/images/photo-1762028892701-692dc360db08.jpg",
-    },
-    {
-      icon: Camera,
-      title: "Media & Production",
-      description: "Premium content that elevates your brand story",
-      features: [
-        "Commercial ad films & campaigns",
-        "High-end brand photography",
-        "Event coverage & aftermovies",
-        "Digital content creation",
-      ],
-      image: "/images/photo-1634812930988-141ddf8ecab3.jpg",
-    },
-    {
-      icon: Users,
-      title: "PR & Partnerships",
-      description: "Strategic relationships that amplify your reach",
-      features: [
-        "Influencer collaborations & management",
-        "Sponsorship strategy & activation",
-        "Strategic brand alliances",
-        "Media relations & press coverage",
-      ],
-      image: "/images/photo-1696861270495-7f35c35c3273.jpg",
-    },
-    {
-      icon: Globe2,
-      title: "Website Development",
-      description: "Cutting-edge digital experiences for luxury brands",
-      features: [
-        "Custom luxury website design",
-        "E-commerce & booking platforms",
-        "Mobile-responsive development",
-        "Performance optimization",
-        "Search, answer & generative engine optimization (SEO, AEO, GEO)",
-      ],
-      image: "/images/photo-1642602519174-0318c786f6d8.jpg",
-    },
-    {
-      icon: Share2,
-      title: "Social Media Marketing",
-      description: "Engaging digital campaigns that drive brand awareness",
-      features: [
-        "Content strategy & creation",
-        "Paid advertising campaigns",
-        "Community management & engagement",
-        "Analytics & performance tracking",
-      ],
-      image: "/images/photo-1769596722541-40dedee6789d.jpg",
-    },
-    {
-      icon: Award,
-      title: "Global Brand Licensing / Franchising",
-      description: "Expand your brand's reach through strategic licensing and franchising",
-      features: [
-        "International licensing agreements",
-        "Franchise development & expansion",
-        "Brand compliance & quality control",
-        "Territory rights & partnership structuring",
-      ],
-      image: "/images/photo-1723853310542-a9d2d84f5fa2.jpg",
-    },
-    {
-      icon: Megaphone,
-      title: "Advertisement",
-      description: "360° advertising solutions across every channel and format",
-      features: [
-        "Digital & programmatic advertising",
-        "Out-of-home & billboard campaigns",
-        "Print, broadcast & radio media",
-        "Influencer & sponsored content",
-        "Event & experiential advertising",
-        "Search, display & video ads",
-      ],
-      image: "/images/photo-1760180139823-527522243bae.jpg",
-    },
-  ];
-
   return (
     <div className="min-h-screen pt-24">
       {/* Hero Section */}
@@ -179,48 +25,48 @@ export function Services() {
         </div>
       </section>
 
-      {/* Services Grid */}
+      {/* Services Grid — each links to its own page */}
       <section className="py-24">
         <div className="container mx-auto px-6">
-          <div className="space-y-16">
-            {services.map((service, index) => (
-              <motion.div
-                key={service.title}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
-              >
-                <div className={index % 2 === 1 ? "lg:order-2" : ""}>
-                  <div className="inline-flex items-center justify-center w-20 h-20 mb-6 border border-zinc-700 rounded-full">
-                    <service.icon size={36} className="text-white" />
-                  </div>
-                  <h2 className="text-3xl md:text-4xl mb-4">{service.title}</h2>
-                  <p className="text-gray-300 text-lg mb-6">
-                    {service.description}
-                  </p>
-                  <ul className="space-y-3">
-                    {service.features.map((feature, idx) => (
-                      <li key={idx} className="flex items-start gap-3 text-gray-400">
-                        <span className="text-white mt-1">✦</span>
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className={index % 2 === 1 ? "lg:order-1" : ""}>
-                  <div className="relative aspect-[4/3] overflow-hidden border border-zinc-800">
-                    <ImageWithFallback
-                      src={service.image}
-                      alt={service.title}
-                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-                    />
-                  </div>
-                </div>
-              </motion.div>
-            ))}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {SERVICES.map((service, index) => {
+              const Icon = service.icon;
+              return (
+                <motion.div
+                  key={service.slug}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: Math.min(index, 5) * 0.08 }}
+                >
+                  <Link
+                    to={`/services/${service.slug}`}
+                    className="group block h-full border border-zinc-800 hover:border-[#c7a468] transition-colors"
+                  >
+                    <div className="relative aspect-[16/10] overflow-hidden">
+                      <ImageWithFallback
+                        src={service.image}
+                        alt={service.title}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                    </div>
+                    <div className="p-6">
+                      <div className="flex items-center gap-3 mb-3">
+                        <Icon size={22} className="text-[#c7a468] flex-shrink-0" />
+                        <h2 className="text-xl">{service.title}</h2>
+                      </div>
+                      <p className="text-gray-400 text-sm leading-relaxed mb-5">
+                        {service.tagline}
+                      </p>
+                      <span className="inline-flex items-center gap-2 text-sm uppercase tracking-wider text-gray-300 group-hover:text-[#c7a468] transition-colors">
+                        Explore
+                        <ArrowRight size={14} />
+                      </span>
+                    </div>
+                  </Link>
+                </motion.div>
+              );
+            })}
           </div>
         </div>
       </section>

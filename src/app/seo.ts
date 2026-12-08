@@ -25,12 +25,67 @@ const PAGE_META: Record<string, Meta> = {
   "/about": {
     title: "About — Utkrisht Alliance",
     description:
-      "The vision behind Utkrisht Alliance — a new luxury media & events house built for high-value South Asian, NRI and global audiences.",
+      "The vision behind Utkrisht Alliance — a new luxury media & events house built for high-value global audiences.",
   },
   "/services": {
     title: "Services — Utkrisht Alliance",
     description:
       "Brand strategy, experiential events, exhibitions, media production, PR and more — end-to-end solutions for luxury brands.",
+  },
+  "/services/brand-strategy": {
+    title: "Brand Strategy & Consulting — Utkrisht Alliance",
+    description:
+      "Market entry, positioning, luxury audience insight and competitive benchmarking for premium brands.",
+  },
+  "/services/experiential-events": {
+    title: "Experiential Events — Utkrisht Alliance",
+    description:
+      "Runway shows, live entertainment and VIP experiences that captivate high-value audiences.",
+  },
+  "/services/corporate-events": {
+    title: "Corporate & Bespoke Events — Utkrisht Alliance",
+    description:
+      "End-to-end production of conferences, award galas and private events, to a single exacting standard.",
+  },
+  "/services/brand-activations": {
+    title: "Brand Activations & Product Launches — Utkrisht Alliance",
+    description:
+      "Launch moments, pop-ups and activations that make a new product the talk of the room.",
+  },
+  "/services/exhibitions": {
+    title: "Exhibitions & Trade Platforms — Utkrisht Alliance",
+    description:
+      "Professional showcases, expositions and B2B platforms that drive real business results.",
+  },
+  "/services/media-production": {
+    title: "Media & Production — Utkrisht Alliance",
+    description:
+      "Ad films, brand photography, aftermovies and digital content that elevate your brand story.",
+  },
+  "/services/pr-partnerships": {
+    title: "PR & Partnerships — Utkrisht Alliance",
+    description:
+      "Media relations, influencer collaborations and strategic alliances that amplify your reach.",
+  },
+  "/services/website-development": {
+    title: "Website Development — Utkrisht Alliance",
+    description:
+      "Custom luxury websites, commerce and booking — built fast and found first across search and AI.",
+  },
+  "/services/social-media": {
+    title: "Social Media Marketing — Utkrisht Alliance",
+    description:
+      "Content, paid media and community management that drive brand awareness and engagement.",
+  },
+  "/services/licensing-franchising": {
+    title: "Licensing & Franchising — Utkrisht Alliance",
+    description:
+      "Global brand licensing and franchising — a two-way bridge carrying Indian brands to the world and world brands into India.",
+  },
+  "/services/advertising": {
+    title: "Advertisement — Utkrisht Alliance",
+    description:
+      "360° advertising across digital, out-of-home, broadcast, print, search and video.",
   },
   "/signature-experiences": {
     title: "Signature Experiences — Utkrisht Alliance",
@@ -45,7 +100,7 @@ const PAGE_META: Record<string, Meta> = {
   "/partner": {
     title: "Partner With Us — Utkrisht Alliance",
     description:
-      "Founding-season partnership and sponsorship positions for brands seeking Canada's South Asian and NRI luxury audience.",
+      "Founding-season partnership and sponsorship positions for brands seeking discerning, high-value luxury audiences.",
   },
   "/insights": {
     title: "Insights — Utkrisht Alliance",
@@ -65,7 +120,7 @@ const PAGE_META: Record<string, Meta> = {
   "/brand-showcases": {
     title: "Brand Showcases — Utkrisht Alliance",
     description:
-      "Immersive brand showcases and activations staged before a curated South Asian and NRI luxury audience.",
+      "Immersive brand showcases and activations staged before a curated luxury audience.",
   },
   "/fashion-shows": {
     title: "Fashion Shows — Utkrisht Alliance",
@@ -80,7 +135,7 @@ const PAGE_META: Record<string, Meta> = {
   "/luxury-real-estate": {
     title: "Luxury Real Estate — Utkrisht Alliance",
     description:
-      "Curated property expositions presenting exceptional residences to qualified HNI and NRI buyers.",
+      "Curated property expositions presenting exceptional residences to qualified high-net-worth buyers.",
   },
   "/whisky-spirits": {
     title: "Whisky & Spirits Salons — Utkrisht Alliance",
@@ -90,12 +145,12 @@ const PAGE_META: Record<string, Meta> = {
   "/networking-events": {
     title: "Invite-Only Networking — Utkrisht Alliance",
     description:
-      "Private, invitation-only evenings for a vetted circle of HNI and NRI guests, hosted with discretion.",
+      "Private, invitation-only evenings for a vetted circle of high-net-worth guests, hosted with discretion.",
   },
   "/beauty-grooming": {
     title: "Beauty & Grooming — Utkrisht Alliance",
     description:
-      "Curated showcases for beauty, grooming, fragrance and wellness houses, presented to a discerning HNI and NRI audience.",
+      "Curated showcases for beauty, grooming, fragrance and wellness houses, presented to a discerning high-net-worth audience.",
   },
   "/privacy": {
     title: "Privacy Policy — Utkrisht Alliance",

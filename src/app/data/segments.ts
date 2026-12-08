@@ -10,7 +10,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "hero": {
       "eyebrow": "Fashion Shows · Founding Season 2027",
       "headline": "A runway measured by who is in the seats.",
-      "subcopy": "Utkrisht Alliance stages curated runway showcases for couture houses, emerging designers, and the jewellery and lifestyle labels that dress a discerning South Asian and NRI audience. A founding season, composed with intention — the room reviewed, the coverage earned, the introductions made only with consent.",
+      "subcopy": "Utkrisht Alliance stages curated runway showcases for couture houses, emerging designers, and the jewellery and lifestyle labels made for a discerning luxury audience. A founding season, composed with intention — the room reviewed, the coverage earned, the introductions made only with consent.",
       "footnote": "A limited number of founding placements for the 2027 season."
     },
     "sections": [
@@ -21,7 +21,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "An invitation to the runway",
         "subcopy": "We are building a runway for houses who would rather be seen precisely than seen everywhere. If your collection is made for a considered audience, and shown on your own terms, this is an invitation to join the founding season.",
         "points": [
-          "A curated runway before an assembled HNI and NRI luxury audience",
+          "A curated runway before an assembled HNI and UHNI luxury audience",
           "Your house presented on its own, never crowded by the label beside it",
           "Editorial and social coverage produced around your collection",
           "Introductions to interested buyers, stockists and press — only where you consent"
@@ -75,7 +75,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "Who is in the seats",
         "subcopy": "We describe our audience by who they are, not by a figure we have not yet earned. This is the founding season, and the room is assembled by registration and review.",
         "points": [
-          "High-net-worth and ultra-high-net-worth South Asian and NRI guests, and the circles around them",
+          "High-net-worth and ultra-high-net-worth guests, and the circles around them",
           "Collectors who buy couture and fine jewellery for the wardrobe, not the resale",
           "Attendance is by registration and review, not open sale — you will know who is in the room before you commit to it",
           "We do not sell or share the guest list; you receive only the details of those who opt in to meet you",
@@ -172,7 +172,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "hero": {
       "eyebrow": "Luxury Real Estate Exhibitions · Founding Season 2027",
       "headline": "Present your finest addresses to the buyers who cross borders to own them.",
-      "subcopy": "Utkrisht Alliance is assembling a curated property exposition — a considered floor where a small circle of luxury developers and real-estate brands present exceptional residences to a reviewed room of HNI and NRI buyers. Showings are education-first, carried by editorial coverage and consent-based introductions that outlast the evening. For our founding season, this is an invitation to exhibit, not an open call.",
+      "subcopy": "Utkrisht Alliance is assembling a curated property exposition — a considered floor where a small circle of luxury developers and real-estate brands present exceptional residences to a reviewed room of high-net-worth buyers. Showings are education-first, carried by editorial coverage and consent-based introductions that outlast the evening. For our founding season, this is an invitation to exhibit, not an open call.",
       "footnote": "A limited number of founding stands for the 2027 season."
     },
     "sections": [
@@ -193,13 +193,13 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "eyebrow": "Who We're Inviting",
         "icon": "Building2",
         "heading": "Three markets, one considered room",
-        "subcopy": "We are curating across three markets side by side — Canada, India, and Dubai — because the buyer who holds a home in one so often holds, or is looking for, an address in another. Each developer is chosen for a room that values provenance, craft, and the long view.",
+        "subcopy": "We are curating across leading markets side by side — because the buyer who holds a home in one so often holds, or is looking for, an address in another. Each developer is chosen for a room that values provenance, craft, and the long view.",
         "ctaLabel": "Enquire about exhibiting",
         "cards": [
           {
             "icon": "Home",
             "title": "Canadian Developers & Estates",
-            "description": "For developers of landmark residences, penthouses, and private estates across Canada — presented to a diaspora and NRI audience with established ties here, and to buyers considering their first Canadian address.",
+            "description": "For developers of landmark residences, penthouses, and private estates across Canada — presented to established local buyers and to international buyers considering their first Canadian address.",
             "bullets": [
               "A curated stand or private presentation suite",
               "Editorial and social coverage of the development",
@@ -208,8 +208,8 @@ export const SEGMENTS: Record<string, SegmentContent> = {
           },
           {
             "icon": "Landmark",
-            "title": "Indian Luxury Developers",
-            "description": "For India's leading luxury and branded-residence developers — shown to NRI buyers who hold ties, family, and capital across two homelands and acquire across both.",
+            "title": "International Developers",
+            "description": "For leading international luxury and branded-residence developers — shown to globally mobile buyers who hold ties and capital across markets and acquire across them.",
             "bullets": [
               "A curated stand or private presentation suite",
               "A platform to present a development or portfolio",
@@ -218,8 +218,8 @@ export const SEGMENTS: Record<string, SegmentContent> = {
           },
           {
             "icon": "Building2",
-            "title": "Dubai & UAE Developers",
-            "description": "For Dubai and wider UAE developers and branded-residence brands — presented to a mobile, globally-minded audience accustomed to living across markets and buying accordingly.",
+            "title": "Branded-Residence Brands",
+            "description": "For international developers and branded-residence brands — presented to a mobile, globally-minded audience accustomed to living across markets and buying accordingly.",
             "bullets": [
               "A curated stand or private presentation suite",
               "A branded presence and editorial coverage",
@@ -235,7 +235,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "Quality of the room over quantity",
         "subcopy": "We are a new platform, so we will not quote you attendance we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because for addresses like yours, the character of the room matters more than its size.",
         "points": [
-          "HNI and NRI buyers, family offices, and diaspora households acquiring second homes, primary residences, and legacy addresses",
+          "High-net-worth buyers, family offices, and households acquiring second homes, primary residences, and legacy addresses",
           "Households holding capital across two or more countries, buying jointly and across generations",
           "An audience underserved by conventional property marketing and open-hall expositions",
           "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it"
@@ -321,7 +321,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "hero": {
       "eyebrow": "Invite-Only Networking Events · Founding Season 2027",
       "headline": "A room worth being in.",
-      "subcopy": "Private, invitation-only evenings for a vetted circle of HNI and NRI guests. We curate the room by registration and review, host your brand with discretion, and make introductions only where both sides consent.",
+      "subcopy": "Private, invitation-only evenings for a vetted circle of high-net-worth guests. We curate the room by registration and review, host your brand with discretion, and make introductions only where both sides consent.",
       "footnote": "A limited number of founding host positions for the 2027 season."
     },
     "sections": [
@@ -333,7 +333,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "subcopy": "An evening is only as good as the people in it. So we begin with the room — assembled by registration and review, kept small on purpose — and we protect it. An introduction made here carries weight, and every guest arrives knowing the evening was considered before they said yes.",
         "points": [
           "A guest list built by registration and review, never open sale.",
-          "A vetted circle of HNI and NRI guests, hosted globally from our Toronto base.",
+          "A vetted circle of high-net-worth guests, hosted globally from our Toronto base.",
           "Discreet brand presence — you host the room, you are not an advertisement in it.",
           "Introductions made only with consent from both sides.",
           "The quality of the room over the size of it, every time."
@@ -351,10 +351,10 @@ export const SEGMENTS: Record<string, SegmentContent> = {
           {
             "icon": "Gem",
             "title": "Private guests",
-            "description": "HNI and NRI individuals who value discretion.",
+            "description": "High-net-worth individuals who value discretion.",
             "bullets": [
               "Vetted by registration and review",
-              "South Asian and NRI luxury audiences",
+              "HNI and UHNI luxury audiences",
               "Present by choice, never by list purchase"
             ]
           },
@@ -397,7 +397,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "Who it is — and how it stays that way.",
         "subcopy": "We will describe the room honestly. As a founding platform, we will not quote you an attendance figure we have not earned. What we can tell you is who it is for and how we keep it that way.",
         "points": [
-          "The room is South Asian and NRI luxury — HNI and UHNI guests who expect discretion.",
+          "The room is high-net-worth and ultra-high-net-worth luxury — guests who expect discretion.",
           "Attendance is by registration and review, not open sale. You will know the shape of the room before you commit to it.",
           "We do not sell or share attendee lists. You receive the details of people who opt in — no one else.",
           "Introductions are consent-based. We ask both sides before we connect them.",
@@ -506,7 +506,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "hero": {
       "eyebrow": "Brand Showcases · Founding Season 2027",
       "headline": "Your brand, staged as an experience.",
-      "subcopy": "For the automotive, watch and jewellery, fashion, travel, and premium lifestyle houses seeking an immersive presence before a curated South Asian and NRI luxury audience. We design the moment, produce it with care, and carry its story beyond the room.",
+      "subcopy": "For the automotive, watch and jewellery, fashion, travel, and premium lifestyle houses seeking an immersive presence before a curated HNI and UHNI luxury audience. We design the moment, produce it with care, and carry its story beyond the room.",
       "footnote": "A limited number of founding showcases for the 2027 season."
     },
     "sections": [
@@ -591,7 +591,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "Who you will be standing in front of.",
         "subcopy": "We would rather describe the room honestly than impress you with a number. Here is who it is, and how it is protected.",
         "points": [
-          "A South Asian and NRI luxury audience — high-net-worth and ultra-high-net-worth guests, collectors, and principals.",
+          "A high-net-worth and ultra-high-net-worth luxury audience — guests, collectors, and principals.",
           "Gathered around culture and celebration — our Jalsa — where guests are unhurried, receptive, and present by choice.",
           "Attendance is by registration and review, not open sale. You will know who is in the room before you commit to it.",
           "We do not sell or share attendee lists. You receive the details of the people who opt in to your brand.",
@@ -737,7 +737,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
           {
             "icon": "Sparkles",
             "title": "Emerging single malt regions",
-            "description": "New-world and Indian single malts introduced on their own terms, to an audience curious about where the category is going.",
+            "description": "New-world and rare single malts introduced on their own terms, to an audience curious about where the category is going.",
             "bullets": [
               "Distilleries defining a young category",
               "Provenance, climate and cask, told honestly",
@@ -773,7 +773,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "Who is across the table, and how the table is kept.",
         "subcopy": "We describe our audience honestly. This is a new platform, so we will not show you performance figures we have not earned — we will tell you who we build the room for, and how we protect it.",
         "points": [
-          "Collectors and connoisseurs of fine spirits, from the high-net-worth South Asian, NRI and global luxury audience we curate these rooms for.",
+          "Collectors and connoisseurs of fine spirits, from the high-net-worth and global luxury audience we curate these rooms for.",
           "Guests who arrive by registration and review, not open sale — you will know who is in the room before you commit to it.",
           "A deliberately small table: intimacy is the product, so numbers stay modest by design.",
           "Every guest verified as of legal drinking age before a single pour is offered.",
@@ -887,7 +887,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "hero": {
       "eyebrow": "Beauty & Grooming · Founding Season 2027",
       "headline": "Beauty and grooming, met in the hand and remembered.",
-      "subcopy": "Utkrisht Alliance brings cosmetics, skincare, fragrance and men's grooming houses into the room — sampled, demonstrated and discussed with a discerning South Asian and NRI audience, and carried by editorial coverage and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
+      "subcopy": "Utkrisht Alliance brings cosmetics, skincare, fragrance and men's grooming houses into the room — sampled, demonstrated and discussed with a discerning luxury audience, and carried by editorial coverage and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
       "footnote": "A limited number of founding placements for the 2027 season."
     },
     "sections": [
@@ -898,7 +898,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "A counter, not a crowded aisle",
         "subcopy": "We are building a showcase for houses who would rather be discovered closely than stocked everywhere. If your products are made to be touched, tried and understood, this is an invitation to join the founding season.",
         "points": [
-          "A curated presence before an assembled HNI and NRI luxury audience",
+          "A curated presence before an assembled HNI and UHNI luxury audience",
           "Your house presented and demonstrated, never lost on a shelf",
           "Editorial and social coverage produced around your products and story",
           "Introductions to interested buyers, stockists and press — only where you consent"
@@ -945,8 +945,8 @@ export const SEGMENTS: Record<string, SegmentContent> = {
           },
           {
             "icon": "Leaf",
-            "title": "Wellness & Ayurvedic Beauty",
-            "description": "Luxury wellness, spa and Ayurvedic beauty — rooted traditions presented to an audience that knows them well.",
+            "title": "Wellness & Spa Beauty",
+            "description": "Luxury wellness and spa beauty — rooted rituals presented to a discerning audience.",
             "bullets": [
               "A ritual space or treatment preview",
               "Expert-led demonstrations",
@@ -962,7 +962,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "Quality of the room over quantity",
         "subcopy": "We are a new platform, so we will not quote you footfall we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because for houses like yours, the character of the room matters more than its size.",
         "points": [
-          "HNI and NRI guests, collectors and households who buy beauty and grooming for the ritual, and for the long term",
+          "High-net-worth guests, collectors and households who buy beauty and grooming for the ritual, and for the long term",
           "An audience that values provenance, formulation and craft over the mass and the trend",
           "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",
           "We do not sell or share the guest list; you receive only the details of those who opt in to meet you"
