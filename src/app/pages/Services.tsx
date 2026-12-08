@@ -1,12 +1,87 @@
 import { motion } from "motion/react";
 import { Link } from "react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Plus } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { SERVICES } from "../data/servicesData";
 
+// The three practices follow the brand line: Excellence · Jalsa · Impact.
+const PRACTICES = [
+  {
+    key: "excellence",
+    title: "Excellence",
+    blurb:
+      "The thinking and the craft — strategy, positioning, and the expansion of a brand into new markets.",
+    slugs: ["brand-strategy", "licensing-franchising"],
+  },
+  {
+    key: "jalsa",
+    title: "Jalsa",
+    blurb:
+      "The room itself — experiences, launches and events, produced end to end.",
+    slugs: [
+      "experiential-events",
+      "corporate-events",
+      "brand-activations",
+      "exhibitions",
+    ],
+  },
+  {
+    key: "impact",
+    title: "Impact",
+    blurb:
+      "Reach and results — the media, press, advertising and digital that carry the work outward.",
+    slugs: [
+      "media-production",
+      "pr-partnerships",
+      "advertising",
+      "social-media",
+      "website-development",
+    ],
+  },
+];
+
+const FAQS = [
+  {
+    q: "Can we combine services — PR, social, events and advertising?",
+    a: "Yes — that's the point. Utkrisht is a single integrated house, so one team runs strategy, creative, events and media together, instead of four agencies you have to coordinate.",
+  },
+  {
+    q: "Do you work with brands outside Canada?",
+    a: "We're Canada-based and operate globally. Wherever your audience is, we build the strategy, the room and the campaign around it.",
+  },
+  {
+    q: "We're launching, or entering a new market — can you help?",
+    a: "Yes. Brand strategy and market-entry are where we start, and our licensing and franchising practice helps brands expand into new markets — in either direction.",
+  },
+  {
+    q: "How do we get started?",
+    a: "Tell us about your brand and what you're trying to achieve through our contact page. We'll come back with a considered approach, not a templated pitch.",
+  },
+  {
+    q: "What should we include in an enquiry?",
+    a: "Your brand, your objective, rough timing and budget range, and the markets you care about. The more context, the sharper our first response.",
+  },
+];
+
+const bySlug = Object.fromEntries(SERVICES.map((s) => [s.slug, s]));
+
 export function Services() {
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQS.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   return (
     <div className="min-h-screen pt-24">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       {/* Hero Section */}
       <section className="py-24 bg-[#0A0F1A]">
         <div className="container mx-auto px-6">
@@ -18,62 +93,85 @@ export function Services() {
           >
             <h1 className="text-5xl md:text-7xl mb-8">Our Services</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Comprehensive solutions designed to elevate your brand and create
-              meaningful connections with high-value audiences
+              One integrated house across advertising, PR, creative production
+              and experiential — organised the way we work:{" "}
+              <span className="text-[#c7a468]">Excellence</span>,{" "}
+              <span className="text-[#c7a468]">Jalsa</span> and{" "}
+              <span className="text-[#c7a468]">Impact</span>.
             </p>
           </motion.div>
         </div>
       </section>
 
-      {/* Services Grid — each links to its own page */}
+      {/* Services grouped by practice */}
       <section className="py-24">
         <div className="container mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {SERVICES.map((service, index) => {
-              const Icon = service.icon;
-              return (
-                <motion.div
-                  key={service.slug}
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: Math.min(index, 5) * 0.08 }}
-                >
-                  <Link
-                    to={`/services/${service.slug}`}
-                    className="group block h-full border border-zinc-800 hover:border-[#c7a468] transition-colors"
-                  >
-                    <div className="relative aspect-[16/10] overflow-hidden">
-                      <ImageWithFallback
-                        src={service.image}
-                        alt={service.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                    </div>
-                    <div className="p-6">
-                      <div className="flex items-center gap-3 mb-3">
-                        <Icon size={22} className="text-[#c7a468] flex-shrink-0" />
-                        <h2 className="text-xl">{service.title}</h2>
-                      </div>
-                      <p className="text-gray-400 text-sm leading-relaxed mb-5">
-                        {service.tagline}
-                      </p>
-                      <span className="inline-flex items-center gap-2 text-sm uppercase tracking-wider text-gray-300 group-hover:text-[#c7a468] transition-colors">
-                        Explore
-                        <ArrowRight size={14} />
-                      </span>
-                    </div>
-                  </Link>
-                </motion.div>
-              );
-            })}
-          </div>
+          {PRACTICES.map((practice) => (
+            <div key={practice.key} className="mb-24 last:mb-0">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6 }}
+                className="mb-10 flex items-baseline gap-5"
+              >
+                <span className="h-px w-10 bg-[#c7a468] translate-y-[-0.4rem]" />
+                <div>
+                  <h2 className="text-4xl md:text-5xl mb-3">{practice.title}</h2>
+                  <p className="text-gray-400 max-w-2xl">{practice.blurb}</p>
+                </div>
+              </motion.div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {practice.slugs.map((slug, index) => {
+                  const service = bySlug[slug];
+                  if (!service) return null;
+                  const Icon = service.icon;
+                  return (
+                    <motion.div
+                      key={service.slug}
+                      initial={{ opacity: 0, y: 30 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5, delay: Math.min(index, 4) * 0.08 }}
+                    >
+                      <Link
+                        to={`/services/${service.slug}`}
+                        className="group block h-full border border-zinc-800 hover:border-[#c7a468] transition-colors"
+                      >
+                        <div className="relative aspect-[16/10] overflow-hidden">
+                          <ImageWithFallback
+                            src={service.image}
+                            alt={service.title}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          />
+                        </div>
+                        <div className="p-6">
+                          <div className="flex items-center gap-3 mb-3">
+                            <Icon size={22} className="text-[#c7a468] flex-shrink-0" />
+                            <h3 className="text-xl">{service.title}</h3>
+                          </div>
+                          <p className="text-gray-400 text-sm leading-relaxed mb-5">
+                            {service.tagline}
+                          </p>
+                          <span className="inline-flex items-center gap-2 text-sm uppercase tracking-wider text-gray-300 group-hover:text-[#c7a468] transition-colors">
+                            Explore
+                            <ArrowRight size={14} />
+                          </span>
+                        </div>
+                      </Link>
+                    </motion.div>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
-      {/* Process Section */}
+      {/* FAQ */}
       <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+        <div className="container mx-auto px-6 max-w-4xl">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -81,47 +179,29 @@ export function Services() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <h2 className="text-4xl md:text-6xl mb-4">Our Process</h2>
+            <h2 className="text-4xl md:text-6xl mb-4">Frequently asked</h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
-              A proven methodology that ensures exceptional results
+              The questions brands ask before they get in touch
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-6xl mx-auto">
-            {[
-              {
-                step: "01",
-                title: "Discovery",
-                description: "Understanding your vision and objectives",
-              },
-              {
-                step: "02",
-                title: "Strategy",
-                description: "Developing a customized approach",
-              },
-              {
-                step: "03",
-                title: "Execution",
-                description: "Flawless delivery with attention to detail",
-              },
-              {
-                step: "04",
-                title: "Analysis",
-                description: "Measuring impact and optimizing results",
-              },
-            ].map((item, index) => (
-              <motion.div
-                key={item.step}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="text-center"
+          <div className="border-t border-zinc-800">
+            {FAQS.map((faq) => (
+              <details
+                key={faq.q}
+                className="group border-b border-zinc-800"
               >
-                <div className="text-5xl mb-4 text-zinc-700">{item.step}</div>
-                <h3 className="text-xl mb-3">{item.title}</h3>
-                <p className="text-gray-400 text-sm">{item.description}</p>
-              </motion.div>
+                <summary className="flex items-center justify-between gap-6 cursor-pointer list-none py-6 text-lg hover:text-[#c7a468] transition-colors [&::-webkit-details-marker]:hidden">
+                  <span>{faq.q}</span>
+                  <Plus
+                    size={20}
+                    className="flex-shrink-0 text-[#c7a468] transition-transform duration-300 group-open:rotate-45"
+                  />
+                </summary>
+                <p className="text-gray-400 leading-relaxed pb-6 max-w-3xl">
+                  {faq.a}
+                </p>
+              </details>
             ))}
           </div>
         </div>
