@@ -43,7 +43,7 @@ const FOUNDING_TIERS = [
     tier: "Founding Partner",
     positions: "Twelve for the founding season",
     description:
-      "Permanent association with the launch of the property, and year-one rates locked for three seasons.",
+      "Permanent association with the launch of the property, from its very first season.",
     features: [
       "Named as a Founding Partner in perpetuity",
       "Category exclusivity for the first season",
@@ -51,7 +51,7 @@ const FOUNDING_TIERS = [
       "Dedicated activation space and hospitality suite",
       "Pre- and post-event editorial coverage",
       "Opt-in lead capture at your stand",
-      "Year-one rates held for three seasons",
+      "First right of refusal in your category in future seasons",
     ],
   },
   {
@@ -268,7 +268,7 @@ export function Partner() {
                   to="/contact?interest=founding-partnership"
                   className="mt-8 pt-6 border-t border-zinc-800 inline-flex items-center gap-2 text-sm uppercase tracking-wider hover:text-[#c7a468] transition-colors"
                 >
-                  Request the rate card
+                  Request details
                   <ArrowRight size={14} />
                 </Link>
               </motion.div>
@@ -276,8 +276,8 @@ export function Partner() {
           </div>
 
           <p className="text-gray-500 text-sm text-center mt-12 max-w-2xl mx-auto">
-            Rates are set per event and per category. We will send the current
-            rate card and availability within one business day.
+            We will send full details and current availability within one
+            business day.
           </p>
 
           <div className="max-w-2xl mx-auto mt-10 border-l-2 border-zinc-700 pl-6 py-2">
@@ -286,9 +286,8 @@ export function Partner() {
             </h3>
             <p className="text-gray-400 text-sm leading-relaxed">
               Founding is a first-season offer. From the 2028 season no new
-              Founding Partners are named, standard rates apply — approximately 25%
-              above founding rates — and category exclusivity opens, with founding
-              partners keeping first right of refusal in their category.
+              Founding Partners are named, and category exclusivity opens — with
+              founding partners keeping first right of refusal in their category.
             </p>
           </div>
         </div>
@@ -412,11 +411,11 @@ export function Partner() {
             transition={{ duration: 0.6 }}
           >
             <h2 className="text-4xl md:text-5xl mb-6">
-              Request the 2027 rate card
+              Become a 2027 partner
             </h2>
             <p className="text-gray-400 text-lg mb-12 max-w-2xl mx-auto">
               Tell us which event and which category interests you, and we will
-              send current rates and availability within one business day.
+              send full details and availability within one business day.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

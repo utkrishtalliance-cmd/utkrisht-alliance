@@ -247,7 +247,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "icon": "Presentation",
         "heading": "How we present your addresses",
         "subcopy": "Space is curated to the residence, not sold by the square metre. We match the format to what you are showing — and every placement carries the same coverage and introductions well past the evening itself.",
-        "footnote": "Rates are set per event and per category, and sent on enquiry.",
+        "footnote": "Participation is by enquiry, and founding-season places are limited.",
         "cards": [
           {
             "icon": "Presentation",
@@ -410,7 +410,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "icon": "Wine",
         "heading": "How your brand hosts the evening.",
         "subcopy": "Presence here is felt, not shouted. Choose the level of hosting that suits you; every placement is built to sit naturally in the room.",
-        "footnote": "Rates are shared on enquiry. Founding-season hosting is limited.",
+        "footnote": "Founding-season hosting is limited and offered by enquiry.",
         "cards": [
           {
             "icon": "Martini",
@@ -529,7 +529,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "icon": "Gem",
         "heading": "The houses we are built to showcase.",
         "subcopy": "Utkrisht Alliance is made for brands whose product rewards close attention. If your world is best understood in person, it belongs in ours.",
-        "footnote": "Placements are bespoke. Pricing is quoted per activation, in line with scope and season.",
+        "footnote": "Placements are bespoke and curated per activation, in line with each season's scope.",
         "ctaLabel": "Discuss your category",
         "cards": [
           {
@@ -787,7 +787,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "icon": "Presentation",
         "heading": "Ways to be poured, and remembered.",
         "subcopy": "Choose the setting that suits the release. Each format is curated, hosted and paced by us, so your team can stay with the spirit and the guests.",
-        "footnote": "Placements are curated to each season's theme and offered by application. Participation terms and rates are shared on enquiry.",
+        "footnote": "Placements are curated to each season's theme and offered by application. Participation terms are shared on enquiry.",
         "cards": [
           {
             "icon": "Wine",
@@ -974,7 +974,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "icon": "Presentation",
         "heading": "How your house is presented",
         "subcopy": "Space is curated to the products, not sold by the square metre. We match the format to what you make — and every placement carries the same coverage and introductions well past the evening itself.",
-        "footnote": "Rates are set per event and per category, and sent on enquiry.",
+        "footnote": "Participation is by enquiry, and founding-season places are limited.",
         "cards": [
           {
             "icon": "Droplet",

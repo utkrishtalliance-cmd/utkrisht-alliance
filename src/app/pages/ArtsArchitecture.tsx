@@ -434,7 +434,7 @@ export function ArtsArchitecture() {
           </motion.div>
 
           <p className="text-gray-500 text-sm text-center mb-12 max-w-2xl mx-auto">
-            Rates are set per event and per category, and sent on enquiry.
+            Participation is by enquiry, and founding-season places are limited.
           </p>
 
           <div className="max-w-3xl mx-auto border-l-2 border-zinc-700 pl-6 py-2">
