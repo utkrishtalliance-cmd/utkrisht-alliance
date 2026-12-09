@@ -117,6 +117,11 @@ const PAGE_META: Record<string, Meta> = {
     description:
       "An invitation for content creators and influencers to collaborate with Utkrisht Alliance on curated assignments.",
   },
+  "/careers": {
+    title: "Careers — Utkrisht Alliance",
+    description:
+      "Join our founding team — internships and early-career roles in design, media & production, advertising and creative.",
+  },
   "/contact": {
     title: "Contact — Utkrisht Alliance",
     description:

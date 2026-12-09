@@ -44,6 +44,9 @@ export function Footer() {
               <Link to="/creators" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                 Creators
               </Link>
+              <Link to="/careers" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
+                Careers
+              </Link>
             </div>
           </div>
 

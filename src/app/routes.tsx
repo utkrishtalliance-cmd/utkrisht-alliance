@@ -3,6 +3,7 @@ import { Layout } from "./components/Layout";
 import { Home } from "./pages/Home";
 import { About } from "./pages/About";
 import { Approach } from "./pages/Approach";
+import { Careers } from "./pages/Careers";
 import { Services } from "./pages/Services";
 import { Events } from "./pages/Events";
 import { Partner } from "./pages/Partner";
@@ -44,6 +45,7 @@ export const router = createBrowserRouter([
       { path: "insights", Component: Insights },
       { path: "insights/:slug", Component: InsightArticle },
       { path: "creators", Component: Creators },
+      { path: "careers", Component: Careers },
       { path: "arts-architecture", Component: ArtsArchitecture },
       { path: "fashion-shows", element: <SegmentPage content={SEGMENTS["fashion-shows"]} /> },
       { path: "luxury-real-estate", element: <SegmentPage content={SEGMENTS["luxury-real-estate"]} /> },
