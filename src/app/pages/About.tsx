@@ -34,6 +34,68 @@ export function About() {
         />
       </section>
 
+      {/* The name, the belief */}
+      <section className="py-24">
+        <div className="container mx-auto px-6">
+          <div className="max-w-4xl mx-auto">
+            <motion.h2
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="text-3xl md:text-5xl mb-14 leading-tight"
+            >
+              We believe the finest brand moments aren't advertised — they're
+              lived, and remembered.
+            </motion.h2>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-14">
+              {[
+                {
+                  word: "Excellence",
+                  gloss:
+                    "“Utkrisht” — Sanskrit for the finest, the elevated. The standard we hold.",
+                },
+                {
+                  word: "Jalsa",
+                  gloss:
+                    "A celebration, a gathering. The room we create, and the feeling in it.",
+                },
+                {
+                  word: "Impact",
+                  gloss:
+                    "The mark it leaves — carried outward, long after the night ends.",
+                },
+              ].map((item, index) => (
+                <motion.div
+                  key={item.word}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  className="border-t border-zinc-800 pt-6"
+                >
+                  <h3 className="text-2xl mb-3 text-[#c7a468]">{item.word}</h3>
+                  <p className="text-gray-400 leading-relaxed">{item.gloss}</p>
+                </motion.div>
+              ))}
+            </div>
+
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="text-gray-300 text-lg leading-relaxed"
+            >
+              We're a young house, and selective by design — senior people on
+              every project, hands-on from first brief to final strike. Boutique
+              by choice; built for impact.
+            </motion.p>
+          </div>
+        </div>
+      </section>
+
       {/* Vision & Mission */}
       <section className="py-24">
         <div className="container mx-auto px-6">

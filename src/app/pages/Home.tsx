@@ -279,6 +279,10 @@ export function Home() {
               "Spirits & Distilleries",
               "Private Members' Clubs",
               "Hospitality",
+              "Hotels & Resorts",
+              "Luxury Tourism",
+              "Airlines & Aviation",
+              "Cruise Lines",
               "HNI / UHNI Audiences",
             ].map((v) => (
               <span

@@ -188,7 +188,8 @@ export function Contact() {
           >
             <h1 className="text-5xl md:text-7xl mb-8">Get In Touch</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Let's discuss how Utkrisht Alliance can help bring your vision to life
+              Tell us about your brand, or your event — and we'll come back with a
+              considered approach, not a templated pitch.
             </p>
           </motion.div>
         </div>
@@ -205,7 +206,7 @@ export function Contact() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <h2 className="text-3xl mb-8">Send Us a Message</h2>
+              <h2 className="text-3xl mb-8">Tell us about your project</h2>
               
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
@@ -348,7 +349,7 @@ export function Contact() {
                   disabled={status === "submitting"}
                   className="w-full px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                  {status === "submitting" ? "Sending..." : "Send Message"}
+                  {status === "submitting" ? "Sending..." : "Begin the Conversation"}
                   <Send size={16} />
                 </button>
 

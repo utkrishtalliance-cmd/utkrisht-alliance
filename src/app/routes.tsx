@@ -2,6 +2,7 @@ import { createBrowserRouter, redirect } from "react-router";
 import { Layout } from "./components/Layout";
 import { Home } from "./pages/Home";
 import { About } from "./pages/About";
+import { Approach } from "./pages/Approach";
 import { Services } from "./pages/Services";
 import { Events } from "./pages/Events";
 import { Partner } from "./pages/Partner";
@@ -27,6 +28,7 @@ export const router = createBrowserRouter([
     children: [
       { index: true, Component: Home },
       { path: "about", Component: About },
+      { path: "approach", Component: Approach },
       { path: "services", Component: Services },
       { path: "services/licensing-franchising", Component: LicensingFranchising },
       { path: "services/:slug", Component: ServiceDetail },

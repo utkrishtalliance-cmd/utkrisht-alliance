@@ -27,6 +27,11 @@ const PAGE_META: Record<string, Meta> = {
     description:
       "The vision behind Utkrisht Alliance — a new luxury media & events house built for high-value global audiences.",
   },
+  "/approach": {
+    title: "How We Work — Utkrisht Alliance",
+    description:
+      "Our method, in four moments — Discover, Design, Produce, Amplify. One integrated team from first idea to final amplification.",
+  },
   "/services": {
     title: "Services — Utkrisht Alliance",
     description:

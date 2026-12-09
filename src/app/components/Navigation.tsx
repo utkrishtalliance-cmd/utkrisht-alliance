@@ -36,6 +36,7 @@ export function Navigation() {
   const navLinks = [
     { to: "/", label: "Home" },
     { to: "/about", label: "About" },
+    { to: "/approach", label: "Approach" },
     { to: "/services", label: "Services" },
     { to: "/signature-experiences", label: "Signature Experiences" },
     { to: "/events", label: "Events" },
