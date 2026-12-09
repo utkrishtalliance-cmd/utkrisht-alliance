@@ -13,26 +13,24 @@ type Practice = {
 
 const PRACTICES: Practice[] = [
   {
-    name: "Advertising",
+    name: "Excellence",
     detail:
-      "360° campaigns across digital, out-of-home, broadcast and print.",
+      "Strategy, positioning and the expansion of a brand into new markets.",
   },
   {
-    name: "PR & Partnerships",
-    detail: "Earned attention, media relations, sponsorships and alliances.",
+    name: "Jalsa",
+    detail:
+      "The room itself — experiences, launches and events, produced end to end.",
   },
   {
-    name: "Creative & Production",
-    detail: "Ad films, photography, content and the story beyond the room.",
-  },
-  {
-    name: "Experiential",
-    detail: "Showcases, launches and events, produced end to end.",
+    name: "Impact",
+    detail:
+      "Reach and results — media, PR, advertising and the digital that carry the work outward.",
   },
 ];
 
 const PARTNER_NOTES = [
-  "One partner across advertising, PR, creative production and experiential",
+  "One partner across Excellence, Jalsa and Impact — strategy, the room and the reach",
   "Discerning, high-value audiences that are hard to reach through advertising alone",
   "Curated rooms, built around who is in them — not mass reach",
   "A founding season with genuinely limited positions",
@@ -158,9 +156,9 @@ export function Partner() {
             </p>
             <h1 className="text-5xl md:text-7xl mb-8">Partner With Us</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              We're building an integrated luxury house — advertising, PR,
-              creative production and experiential, under one roof. Founding
-              positions for the 2027 season are open now.
+              We're building an integrated luxury house — Excellence in the
+              strategy, Jalsa in the room, Impact in the reach, under one roof.
+              Founding positions for the 2027 season are open now.
             </p>
           </motion.div>
         </div>

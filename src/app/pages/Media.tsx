@@ -76,7 +76,7 @@ export function Media() {
     },
     {
       publication: "Real Estate Insider",
-      title: "Connecting Investors Through Events",
+      title: "Connecting Brands Through Events",
       date: "December 2025",
     },
   ];

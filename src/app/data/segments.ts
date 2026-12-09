@@ -529,7 +529,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "icon": "Gem",
         "heading": "The houses we are built to showcase.",
         "subcopy": "Utkrisht Alliance is made for brands whose product rewards close attention. If your world is best understood in person, it belongs in ours.",
-        "footnote": "Placements are bespoke. Investment is quoted per activation, in line with scope and season.",
+        "footnote": "Placements are bespoke. Pricing is quoted per activation, in line with scope and season.",
         "ctaLabel": "Discuss your category",
         "cards": [
           {

@@ -63,7 +63,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     location: "Toronto, Ontario — venue to be announced",
     capacity: "400–600 delegates",
     description:
-      "Three tracks in one room: international luxury residential, investment property, and later-living residences.",
+      "Three tracks in one room: international luxury residential, branded residences, and later-living residences.",
     image: "/images/photo-1660486615549-d50a6564e865.jpg",
     status: "Save the Date",
   },

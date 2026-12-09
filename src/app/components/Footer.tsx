@@ -26,6 +26,9 @@ export function Footer() {
               <Link to="/about" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                 About Us
               </Link>
+              <Link to="/approach" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
+                Approach
+              </Link>
               <Link to="/services" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                 Services
               </Link>

@@ -18,7 +18,7 @@ export function About() {
             <p className="text-xl text-gray-300 leading-relaxed">
               Utkrisht Alliance is a premium media and events company headquartered
               in Canada with a global operational footprint. We specialize in creating
-              sophisticated experiences at the intersection of luxury, investment,
+              sophisticated experiences at the intersection of luxury, culture,
               and lifestyle.
             </p>
           </motion.div>

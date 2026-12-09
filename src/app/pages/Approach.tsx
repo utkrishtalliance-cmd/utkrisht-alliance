@@ -5,23 +5,23 @@ import { ArrowRight } from "lucide-react";
 const STEPS = [
   {
     step: "01",
-    title: "Discover",
-    body: "We start by understanding the brand, the ambition and the audience — who you want in the room, and what you want them to leave believing.",
+    title: "Discovery",
+    body: "We learn your brand, your goals, and the audience you want in the room — who you want there, and what you want them to leave believing.",
   },
   {
     step: "02",
-    title: "Design",
-    body: "Strategy and creative, together — the idea, the concept and the plan. Positioning, theming and the shape of the experience, before anything is built.",
+    title: "Strategy",
+    body: "We design the concept, format and guest experience around that intent — positioning, theming and the shape of the moment, before anything is built.",
   },
   {
     step: "03",
-    title: "Produce",
-    body: "We build it and stage it end to end — venue, production, hospitality and the thousand details, from first brief to final strike. This is the Jalsa.",
+    title: "Execution",
+    body: "We produce every detail end to end — venue, production, hospitality, media and logistics, from first brief to final strike. This is the Jalsa.",
   },
   {
     step: "04",
-    title: "Amplify",
-    body: "The moment doesn't end at the door. Media, PR, content and advertising carry the story outward — the Impact that keeps working long after.",
+    title: "Impact",
+    body: "The moment doesn't end at the door. We measure what mattered and carry the story outward through media and PR — turning a night into lasting relationships.",
   },
 ];
 
@@ -85,10 +85,10 @@ export function Approach() {
             <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
             <h2 className="text-3xl md:text-5xl mb-6">One team, one standard</h2>
             <p className="text-gray-300 text-lg leading-relaxed">
-              Because advertising, PR, creative and experiential sit under one
-              roof, the same team carries a project from first idea to final
-              amplification — no handoffs between agencies, no standard lost in
-              translation. Senior people, on every project, by choice.
+              Because Excellence, Jalsa and Impact sit under one roof, the same
+              team carries a project from first idea to final amplification — no
+              handoffs between agencies, no standard lost in translation. Senior
+              people, on every project, by choice.
             </p>
           </motion.div>
         </div>

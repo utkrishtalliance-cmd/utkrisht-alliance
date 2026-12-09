@@ -50,7 +50,7 @@ export function Home() {
     },
     {
       title: "Luxury Real Estate Exhibitions",
-      description: "Premium property showcases for investors",
+      description: "Premium property showcases that connect developers with buyers",
       image: "/images/photo-1660486615549-d50a6564e865.jpg",
       to: "/luxury-real-estate",
     },
@@ -366,6 +366,15 @@ export function Home() {
                 <p className="text-gray-400 text-sm leading-relaxed">{s.d}</p>
               </motion.div>
             ))}
+          </div>
+          <div className="text-center mt-14">
+            <Link
+              to="/approach"
+              className="inline-flex items-center gap-2 text-sm uppercase tracking-wider text-gray-300 hover:text-[#c7a468] transition-colors border-b border-zinc-600 hover:border-[#c7a468] pb-1"
+            >
+              See how we work
+              <ArrowRight size={14} />
+            </Link>
           </div>
         </div>
       </section>

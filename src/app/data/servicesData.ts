@@ -32,7 +32,7 @@ export const SERVICES: ServiceContent[] = [
     title: "Brand Strategy & Consulting",
     tagline: "Strategic guidance to position your brand in the luxury market",
     intro:
-      "Before the campaign or the event comes the thinking. We help luxury brands decide where to play, how to stand apart, and which audiences are worth the investment.",
+      "Before the campaign or the event comes the thinking. We help luxury brands decide where to play, how to stand apart, and which audiences are worth pursuing.",
     features: [
       "Market entry strategy for new regions",
       "Brand positioning & differentiation",
@@ -95,10 +95,10 @@ export const SERVICES: ServiceContent[] = [
     title: "Exhibitions & Trade Platforms",
     tagline: "Professional showcases that drive business results",
     intro:
-      "Showcases built to drive business, not just footfall — expositions, investment showcases and B2B platforms where the right people meet.",
+      "Showcases built to drive business, not just footfall — expositions, buyer-matchmaking showcases and B2B platforms where the right people meet.",
     features: [
       "Luxury real estate expositions",
-      "Investment & opportunity showcases",
+      "Qualified-buyer & lead generation",
       "Industry-specific trade shows",
       "B2B matchmaking platforms",
     ],
