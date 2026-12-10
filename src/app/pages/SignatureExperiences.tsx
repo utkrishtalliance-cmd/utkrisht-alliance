@@ -6,6 +6,7 @@ import {
   Palette,
   Building2,
   Wine,
+  Globe,
   Users,
   ArrowRight,
 } from "lucide-react";
@@ -96,6 +97,19 @@ export function SignatureExperiences() {
       ],
       image: "/images/whisky-salon.jpg",
       to: "/whisky-spirits",
+    },
+    {
+      icon: Globe,
+      title: "Travel & Leisure",
+      description:
+        "Curated showcases for luxury travel and hospitality houses — resorts, hotels, cruise and private aviation, and the bespoke operators who design a journey.",
+      features: [
+        "Resorts, private retreats and branded residences",
+        "Cruise, yacht charter and private aviation",
+        "Bespoke travel, destinations and wellness retreats",
+      ],
+      image: "/images/travel-leisure.jpg",
+      to: "/travel-leisure",
     },
     {
       icon: Users,

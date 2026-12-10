@@ -162,6 +162,11 @@ const PAGE_META: Record<string, Meta> = {
     description:
       "Curated multi-brand showcases for beauty, grooming, fragrance and wellness houses — presented to a mix of high-net-worth guests and beauty & lifestyle creators.",
   },
+  "/travel-leisure": {
+    title: "Travel & Leisure — Utkrisht Alliance",
+    description:
+      "Curated showcases for luxury travel and hospitality houses — resorts, hotels, cruise and private aviation, and bespoke travel — presented to a mix of high-net-worth travellers and lifestyle creators.",
+  },
   "/privacy": {
     title: "Privacy Policy — Utkrisht Alliance",
     description:

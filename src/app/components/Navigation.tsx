@@ -45,6 +45,7 @@ const NAV: NavItem[] = [
       { to: "/arts-architecture", label: "Arts & Architecture" },
       { to: "/luxury-real-estate", label: "Luxury Real Estate" },
       { to: "/whisky-spirits", label: "Whisky & Spirits" },
+      { to: "/travel-leisure", label: "Travel & Leisure" },
     ],
   },
   { to: "/events", label: "Events" },

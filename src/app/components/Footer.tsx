@@ -75,6 +75,9 @@ export function Footer() {
               <Link to="/whisky-spirits" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                 Whisky &amp; Spirits Salons
               </Link>
+              <Link to="/travel-leisure" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
+                Travel &amp; Leisure
+              </Link>
               {SHOW_NETWORKING && (
                 <Link to="/networking-events" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                   Invite-Only Networking

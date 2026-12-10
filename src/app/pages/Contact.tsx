@@ -44,6 +44,7 @@ const VALID_INTERESTS = [
   "brand-showcases",
   "whisky-spirits",
   "beauty-grooming",
+  "travel-leisure",
   "influencer-roster",
   "brand-strategy-consulting",
   "experiential-events",
@@ -69,6 +70,7 @@ const SUBJECT_PREFIX: Record<string, string> = {
   "brand-showcases": "BRAND SHOWCASES",
   "whisky-spirits": "WHISKY & SPIRITS",
   "beauty-grooming": "BEAUTY & GROOMING",
+  "travel-leisure": "TRAVEL & LEISURE",
   "influencer-roster": "INFLUENCER ROSTER",
 };
 
@@ -300,6 +302,7 @@ export function Contact() {
                     <option value="brand-showcases">Brand Showcases</option>
                     <option value="whisky-spirits">Whisky &amp; Spirits Salons</option>
                     <option value="beauty-grooming">Beauty &amp; Grooming</option>
+                    <option value="travel-leisure">Travel &amp; Leisure</option>
                     <option value="influencer-roster">Influencer Roster (for brands)</option>
                     <option value="brand-strategy-consulting">Brand Strategy &amp; Consulting</option>
                     <option value="experiential-events">Experiential Events</option>

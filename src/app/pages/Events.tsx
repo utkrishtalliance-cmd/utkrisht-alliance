@@ -37,8 +37,8 @@ type UpcomingEvent = {
 const ALL_UPCOMING: UpcomingEvent[] = [
   {
     title: "The 6ix Dram",
-    endsOn: "2027-10-31",
-    date: "October 2027 — dates to be announced",
+    endsOn: "2027-10-21",
+    date: "Thursday, October 21, 2027",
     location: "Downtown Toronto — venue to be announced",
     description:
       "An evening of rare and small-batch whisky — single malts and small-batch spirits from celebrated distilleries. Part of our founding season.",
@@ -57,9 +57,20 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     status: "Save the Date",
   },
   {
+    title: "Utkrisht Voyage",
+    endsOn: "2027-06-05",
+    date: "Saturday, June 5, 2027",
+    location: "Toronto, Ontario — venue to be announced",
+    capacity: "Discerning travellers & creators · by invitation",
+    description:
+      "A curated luxury travel and leisure showcase — resorts, hotels, cruise and private aviation, and bespoke travel houses presenting to a room of discerning high-net-worth travellers and lifestyle creators. Destination lounges, private consultations, and the journeys worth planning for. Part of our founding season.",
+    image: "/images/travel-leisure.jpg",
+    status: "Save the Date",
+  },
+  {
     title: "Utkrisht Real Estate & Senior Living Summit",
-    endsOn: "2027-06-30",
-    date: "June 2027 — dates to be announced",
+    endsOn: "2027-06-17",
+    date: "Thursday, June 17, 2027",
     location: "Toronto, Ontario — venue to be announced",
     capacity: "400–600 delegates",
     description:
@@ -69,8 +80,8 @@ const ALL_UPCOMING: UpcomingEvent[] = [
   },
   {
     title: "Utkrisht Salon des Arts",
-    endsOn: "2027-11-30",
-    date: "November 2027 — dates to be announced",
+    endsOn: "2027-11-18",
+    date: "Thursday, November 18, 2027",
     location: "Toronto, Ontario — venue to be announced",
     capacity: "100–120 guests · by invitation",
     description:
@@ -80,8 +91,8 @@ const ALL_UPCOMING: UpcomingEvent[] = [
   },
   {
     title: "Utkrisht Couture",
-    endsOn: "2027-05-31",
-    date: "May 2027 — dates to be announced",
+    endsOn: "2027-05-15",
+    date: "Saturday, May 15, 2027",
     location: "Toronto, Ontario — venue to be announced",
     capacity: "350–500 guests · 12–18 designers",
     description:
@@ -91,8 +102,8 @@ const ALL_UPCOMING: UpcomingEvent[] = [
   },
   {
     title: "Jalsa — The Founding Gala",
-    endsOn: "2027-12-31",
-    date: "December 2027 — dates to be announced",
+    endsOn: "2027-12-11",
+    date: "Saturday, December 11, 2027",
     location: "Toronto, Ontario — venue to be announced",
     capacity: "300–450 guests · black tie",
     description:
@@ -180,7 +191,7 @@ export function Events() {
           >
             <h1 className="text-5xl md:text-7xl mb-8">Events</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Six owned properties for our founding season — each a recurring room
+              Seven owned properties for our founding season — each a recurring room
               built around a discerning audience, beginning this February.
             </p>
           </motion.div>

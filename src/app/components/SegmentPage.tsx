@@ -29,6 +29,10 @@ import {
   Scissors,
   SprayCan,
   Leaf,
+  Compass,
+  TreePalm,
+  Hotel,
+  Ship,
   Check,
   ArrowRight,
   type LucideIcon,
@@ -106,6 +110,10 @@ const ICONS: Record<string, LucideIcon> = {
   Scissors,
   SprayCan,
   Leaf,
+  Compass,
+  TreePalm,
+  Hotel,
+  Ship,
 };
 
 function iconFor(name?: string): LucideIcon {

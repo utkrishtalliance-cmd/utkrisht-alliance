@@ -1042,5 +1042,167 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "secondaryCtaLabel": "Our approach"
       }
     ]
+  },
+  "travel-leisure": {
+    "slug": "travel-leisure",
+    "heroImage": "/images/travel-leisure.jpg",
+    "hero": {
+      "eyebrow": "Travel & Leisure · Founding Season 2027",
+      "headline": "The journey, presented before the people who take it.",
+      "subcopy": "Utkrisht Alliance brings luxury travel and hospitality houses into the room — resorts, hotels, cruise and private aviation, and the bespoke operators who design a journey — shown and explained before a room that mixes discerning high-net-worth travellers and lifestyle creators, and carried by editorial coverage, creator content and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
+      "footnote": "A limited number of founding placements for the 2027 season."
+    },
+    "sections": [
+      {
+        "kind": "checklist",
+        "eyebrow": "The Invitation",
+        "icon": "Compass",
+        "heading": "A curated showcase, not a travel fair",
+        "subcopy": "We are building a showcase for houses who would rather be discovered closely than listed everywhere. If your destination, property or journey is best understood in person, this is an invitation to join the founding season.",
+        "points": [
+          "A curated presence before an assembled audience of high-net-worth travellers and lifestyle creators",
+          "Your house presented and explained, never lost in a brochure",
+          "Editorial and social coverage produced around your destination and story",
+          "Introductions to interested travellers, advisors, press and creators — only where you consent"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "Who We Showcase",
+        "icon": "Globe",
+        "heading": "The houses we bring to the room",
+        "subcopy": "A curated line-up, selected by review rather than open call, so that every name belongs beside the next.",
+        "ctaLabel": "Ask about your house",
+        "footnote": "Placement is by selection. Participation terms are shared on enquiry.",
+        "cards": [
+          {
+            "icon": "TreePalm",
+            "title": "Resorts & Private Retreats",
+            "description": "Luxury resorts, private villas and island hideaways, presented to an audience that travels for the experience rather than the itinerary.",
+            "bullets": [
+              "A curated presentation suite or destination lounge",
+              "Guided walk-throughs of the property and grounds",
+              "Coverage that treats the place as the subject"
+            ]
+          },
+          {
+            "icon": "Hotel",
+            "title": "Hotels & Branded Residences",
+            "description": "Landmark hotels, hospitality groups and branded residences, shown to guests who choose where they stay with the care they choose where they live.",
+            "bullets": [
+              "A branded presence and private consultation",
+              "Loyalty, membership and residence previews",
+              "Introductions to interested guests and advisors"
+            ]
+          },
+          {
+            "icon": "Ship",
+            "title": "Cruise, Yachts & Private Aviation",
+            "description": "Expedition and luxury cruise lines, yacht charter and private aviation — the journey itself, made tangible for the people who book it.",
+            "bullets": [
+              "An immersive showing of the vessel or cabin",
+              "Charter, route and itinerary consultation",
+              "Consent-based introductions"
+            ]
+          },
+          {
+            "icon": "Compass",
+            "title": "Bespoke Travel & Destinations",
+            "description": "Bespoke tour operators, destination and tourism partners, and wellness retreats — the considered journey, designed around the traveller.",
+            "bullets": [
+              "A destination lounge or private consultation",
+              "Itinerary design and experience previews",
+              "Coverage of the destination and the makers behind it"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "split",
+        "eyebrow": "The Room",
+        "icon": "Users",
+        "heading": "Quality of the room over quantity",
+        "subcopy": "We are a new platform, so we will not quote you footfall we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because for houses like yours, the character of the room matters more than its size.",
+        "points": [
+          "High-net-worth guests, families and households who travel for the experience, and plan for the long term",
+          "Travel and lifestyle creators and influencers, invited to discover, experience and share what they find",
+          "An audience that values provenance, craft and the considered journey over the package and the deal",
+          "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",
+          "We do not sell or share the guest list; you receive only the details of those who opt in to meet you"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "The Showcase",
+        "icon": "Presentation",
+        "heading": "How your house is presented",
+        "subcopy": "Space is curated to the journey, not sold by the square metre. We match the format to what you offer — and every placement carries the same coverage and introductions well past the evening itself.",
+        "footnote": "Participation is by enquiry, and founding-season places are limited.",
+        "cards": [
+          {
+            "icon": "TreePalm",
+            "title": "The Destination Lounge",
+            "description": "A curated, immersive setting for a resort, destination or line — renders, film and materials presented with room for real conversation."
+          },
+          {
+            "icon": "Presentation",
+            "title": "The Exhibition Stand",
+            "description": "A branded presence on the showcase floor — a place to present a flagship property, portfolio or route to travellers moving through the room."
+          },
+          {
+            "icon": "KeyRound",
+            "title": "The Private Consultation",
+            "description": "A closed session for a small number of reviewed travellers — an unhurried, education-first showing by appointment."
+          }
+        ],
+        "included": {
+          "title": "Included with every placement",
+          "items": [
+            "Editorial coverage of your destination and story",
+            "Social features across our channels",
+            "Consent-based introductions to interested travellers, advisors and creators",
+            "A printed presence in the event's curated guide"
+          ]
+        }
+      },
+      {
+        "kind": "note",
+        "heading": "Presentations, not bookings",
+        "body": "Showings are presentational only — destinations, properties and journeys are presented and explained, never sold from the floor. Any booking is completed off the floor by the appropriate TICO-registered or licensed travel operator in the relevant market. We make no guaranteed-availability, pricing or return claims on a house's behalf, and every house is responsible for its own regulatory compliance. Every application is reviewed before a place is confirmed."
+      },
+      {
+        "kind": "commitments",
+        "eyebrow": "What We Commit To",
+        "icon": "Handshake",
+        "heading": "What we can promise on a first event",
+        "subcopy": "We are new, and we build the way we would want to be treated — honestly, and with care for the room. Four things we can promise now, and will be held to.",
+        "cards": [
+          {
+            "title": "A genuinely curated floor",
+            "description": "Every house is reviewed before a place is offered. We would rather show fewer destinations, well, than fill a hall — the curation is the product."
+          },
+          {
+            "title": "Introductions by consent, never lists",
+            "description": "We do not sell or share traveller lists. You receive the details of people who ask to be introduced — consent-based, privacy-respecting, and the only kind of introduction worth having."
+          },
+          {
+            "title": "The journey, presented honestly",
+            "description": "We present your destination on its own terms — the place, the craft, the story — without overselling and without invented acclaim."
+          },
+          {
+            "title": "An honest post-event account",
+            "description": "You receive a plain account of who attended, how the room responded, and the introductions you were given — reported as measured, including where it falls short of what we hoped."
+          }
+        ]
+      },
+      {
+        "kind": "cta",
+        "eyebrow": "Founding Season · 2027",
+        "heading": "Request an invitation",
+        "subcopy": "Founding-season placements are limited and offered by review. Tell us about your house — your destination, property or journey, and what you would like to present — and we will be in touch about being featured. We reply within one business day.",
+        "ctaLabel": "Request an invitation",
+        "secondaryCtaLabel": "Our approach"
+      }
+    ]
   }
 };

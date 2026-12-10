@@ -61,6 +61,12 @@ export function Home() {
       to: "/whisky-spirits",
     },
     {
+      title: "Travel & Leisure",
+      description: "Curated showcases for luxury travel, resorts and hospitality houses",
+      image: "/images/travel-leisure.jpg",
+      to: "/travel-leisure",
+    },
+    {
       title: "Invite-Only Networking Events",
       description: "Exclusive connections for high-value audiences",
       image: "/images/networking-events.jpg",

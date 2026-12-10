@@ -58,6 +58,7 @@ export const router = createBrowserRouter([
       { path: "brand-showcases", element: <SegmentPage content={SEGMENTS["brand-showcases"]} /> },
       { path: "whisky-spirits", element: <SegmentPage content={SEGMENTS["whisky-spirits"]} /> },
       { path: "beauty-grooming", element: <SegmentPage content={SEGMENTS["beauty-grooming"]} /> },
+      { path: "travel-leisure", element: <SegmentPage content={SEGMENTS["travel-leisure"]} /> },
       { path: "contact", Component: Contact },
       { path: "privacy", Component: Privacy },
       { path: "terms", Component: Terms },
