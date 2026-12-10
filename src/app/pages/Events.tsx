@@ -69,8 +69,8 @@ const ALL_UPCOMING: UpcomingEvent[] = [
   },
   {
     title: "Utkrisht Real Estate & Senior Living Summit",
-    endsOn: "2027-06-17",
-    date: "Thursday, June 17, 2027",
+    endsOn: "2027-04-29",
+    date: "Thursday, April 29, 2027",
     location: "Toronto, Ontario — venue to be announced",
     capacity: "400–600 delegates",
     description:
