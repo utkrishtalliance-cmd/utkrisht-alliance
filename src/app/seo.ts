@@ -160,7 +160,7 @@ const PAGE_META: Record<string, Meta> = {
   "/beauty-grooming": {
     title: "Beauty & Grooming — Utkrisht Alliance",
     description:
-      "Curated showcases for beauty, grooming, fragrance and wellness houses, presented to a discerning high-net-worth audience.",
+      "Curated multi-brand showcases for beauty, grooming, fragrance and wellness houses — presented to a mix of high-net-worth guests and beauty & lifestyle creators.",
   },
   "/privacy": {
     title: "Privacy Policy — Utkrisht Alliance",

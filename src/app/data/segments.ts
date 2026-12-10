@@ -887,7 +887,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "hero": {
       "eyebrow": "Beauty & Grooming · Founding Season 2027",
       "headline": "Beauty and grooming, met in the hand and remembered.",
-      "subcopy": "Utkrisht Alliance brings cosmetics, skincare, fragrance and men's grooming houses into the room — sampled, demonstrated and discussed with a discerning luxury audience, and carried by editorial coverage and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
+      "subcopy": "Utkrisht Alliance brings cosmetics, skincare, fragrance and men's grooming houses into the room — sampled, demonstrated and discussed before a room that mixes discerning high-net-worth guests and beauty & lifestyle creators, and carried by editorial coverage, creator content and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
       "footnote": "A limited number of founding placements for the 2027 season."
     },
     "sections": [
@@ -898,10 +898,10 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "heading": "A counter, not a crowded aisle",
         "subcopy": "We are building a showcase for houses who would rather be discovered closely than stocked everywhere. If your products are made to be touched, tried and understood, this is an invitation to join the founding season.",
         "points": [
-          "A curated presence before an assembled HNI and UHNI luxury audience",
+          "A curated presence before an assembled audience of high-net-worth guests and beauty & lifestyle creators",
           "Your house presented and demonstrated, never lost on a shelf",
           "Editorial and social coverage produced around your products and story",
-          "Introductions to interested buyers, stockists and press — only where you consent"
+          "Introductions to interested buyers, stockists, press and creators — only where you consent"
         ]
       },
       {
@@ -963,6 +963,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "subcopy": "We are a new platform, so we will not quote you footfall we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because for houses like yours, the character of the room matters more than its size.",
         "points": [
           "High-net-worth guests, collectors and households who buy beauty and grooming for the ritual, and for the long term",
+          "Beauty and lifestyle creators and influencers, invited to discover, experience and share what they find",
           "An audience that values provenance, formulation and craft over the mass and the trend",
           "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",
           "We do not sell or share the guest list; you receive only the details of those who opt in to meet you"
@@ -997,7 +998,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
           "items": [
             "Editorial coverage of your products and story",
             "Social features across our channels",
-            "Consent-based introductions to interested buyers and stockists",
+            "Consent-based introductions to interested buyers, stockists and creators",
             "A printed presence in the event's curated guide"
           ]
         }

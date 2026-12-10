@@ -50,9 +50,9 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     endsOn: "2027-02-24",
     date: "Wednesday, February 24, 2027",
     location: "Toronto, Ontario — venue to be announced",
-    capacity: "150–200 guests · by invitation",
+    capacity: "Beauty & lifestyle creators · by invitation",
     description:
-      "A curated beauty and grooming salon — skincare, cosmetics, fragrance, men's grooming and spa wellness, discovered by hand with consultations, demonstrations and a scent salon. Part of our founding season.",
+      "A multi-brand beauty showcase — skincare, cosmetics, fragrance, grooming and wellness brands presenting side by side to an invited room of beauty and lifestyle influencers. Hands-on discovery, live demonstrations and content moments made for sharing. Part of our founding season.",
     image: "/images/beauty-grooming.jpg",
     status: "Save the Date",
   },
