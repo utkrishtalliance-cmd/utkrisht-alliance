@@ -8,9 +8,9 @@
 export const SITE = {
   name: "Utkrisht Alliance",
   url: "https://utkrishtalliance.com",
-  defaultTitle: "Utkrisht Alliance — Curating Elite Global Experiences",
+  defaultTitle: "Utkrisht Alliance — Curating Luxury Experiences | Toronto",
   defaultDescription:
-    "Utkrisht Alliance — a premier media & events company connecting luxury brands with high-value audiences worldwide. Canada-based, operating globally.",
+    "Utkrisht Alliance is a Toronto-based luxury media & events house. We create and own the rooms where luxury brands meet discerning, high-value audiences — across Canada and the wider world.",
   ogImage: "https://utkrishtalliance.com/og-image.jpg",
 };
 
@@ -25,7 +25,7 @@ const PAGE_META: Record<string, Meta> = {
   "/about": {
     title: "About — Utkrisht Alliance",
     description:
-      "The vision behind Utkrisht Alliance — a new luxury media & events house built for high-value global audiences.",
+      "The vision behind Utkrisht Alliance — a Toronto-based luxury media & events house that builds and owns the rooms where brands meet discerning audiences.",
   },
   "/approach": {
     title: "How We Work — Utkrisht Alliance",

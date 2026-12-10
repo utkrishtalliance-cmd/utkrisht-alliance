@@ -1,7 +1,56 @@
 import { Link, useLocation } from "react-router";
-import { useState, useEffect, Fragment } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
+import { ChevronDown } from "lucide-react";
 import { SHOW_MEDIA_PAGE } from "../featureFlags";
+
+type NavChild = { to: string; label: string };
+type NavItem = { to?: string; label: string; alignRight?: boolean; children?: NavChild[] };
+
+// Grouped nav: a handful of top-level items, with the long tails folded into
+// dropdowns so the header stays light. Overview pages sit as the first child
+// ("About Us", "All Services", "All Experiences") rather than making the parent
+// both a link and a menu.
+const NAV: NavItem[] = [
+  { to: "/", label: "Home" },
+  {
+    label: "About",
+    children: [
+      { to: "/about", label: "About Us" },
+      { to: "/approach", label: "How We Work" },
+      { to: "/creators", label: "Creators" },
+      { to: "/careers", label: "Careers" },
+      ...(SHOW_MEDIA_PAGE ? [{ to: "/media", label: "Media" }] : []),
+    ],
+  },
+  {
+    label: "Services",
+    children: [
+      { to: "/services", label: "All Services" },
+      { to: "/services/experiential-events", label: "Experiential Events" },
+      { to: "/services/media-production", label: "Media & Production" },
+      { to: "/services/pr-partnerships", label: "PR & Partnerships" },
+      { to: "/services/licensing-franchising", label: "Licensing & Franchising" },
+      { to: "/services/advertising", label: "Advertising" },
+    ],
+  },
+  {
+    label: "Experiences",
+    alignRight: true,
+    children: [
+      { to: "/signature-experiences", label: "All Experiences" },
+      { to: "/brand-showcases", label: "Brand Showcases" },
+      { to: "/fashion-shows", label: "Fashion Shows" },
+      { to: "/beauty-grooming", label: "Beauty & Grooming" },
+      { to: "/arts-architecture", label: "Arts & Architecture" },
+      { to: "/luxury-real-estate", label: "Luxury Real Estate" },
+      { to: "/whisky-spirits", label: "Whisky & Spirits" },
+    ],
+  },
+  { to: "/events", label: "Events" },
+  { to: "/partner", label: "Partner" },
+  { to: "/contact", label: "Contact" },
+];
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
@@ -24,26 +73,23 @@ export function Navigation() {
   // Prevent body scroll when mobile menu is open
   useEffect(() => {
     if (isOpen) {
-      document.body.style.overflow = 'hidden';
+      document.body.style.overflow = "hidden";
     } else {
-      document.body.style.overflow = 'unset';
+      document.body.style.overflow = "unset";
     }
     return () => {
-      document.body.style.overflow = 'unset';
+      document.body.style.overflow = "unset";
     };
   }, [isOpen]);
 
-  const navLinks = [
-    { to: "/", label: "Home" },
-    { to: "/about", label: "About" },
-    { to: "/approach", label: "Approach" },
-    { to: "/services", label: "Services" },
-    { to: "/signature-experiences", label: "Signature Experiences" },
-    { to: "/events", label: "Events" },
-    { to: "/media", label: "Media" },
-    { to: "/creators", label: "Creators" },
-    { to: "/contact", label: "Contact" },
-  ].filter((link) => SHOW_MEDIA_PAGE || link.to !== "/media");
+  const linkClass = (active: boolean) =>
+    `whitespace-nowrap text-sm uppercase tracking-wider transition-colors hover:text-[#c7a468] ${
+      active ? "text-[#c7a468]" : "text-gray-400"
+    }`;
+
+  const isActive = (to?: string) => !!to && location.pathname === to;
+  const groupActive = (item: NavItem) =>
+    !!item.children?.some((c) => location.pathname === c.to);
 
   return (
     <nav
@@ -51,10 +97,10 @@ export function Navigation() {
         isOpen ? "" : "transition-all duration-300"
       } ${
         isOpen
-          ? "bg-[#0A0F1A] py-6 bottom-0 overflow-y-auto"
+          ? "bg-[#0A0F1A] py-5 bottom-0 overflow-y-auto"
           : scrolled
-            ? "bg-[#0A0F1A]/90 backdrop-blur-lg py-4"
-            : "bg-transparent py-6"
+            ? "bg-[#0A0F1A]/90 backdrop-blur-lg py-3"
+            : "bg-transparent py-4"
       }`}
     >
       <div className="container mx-auto px-6">
@@ -63,31 +109,52 @@ export function Navigation() {
             <img
               src="/utkrisht-logo-wide.png"
               alt="Utkrisht Alliance"
-              className="h-12 md:h-14 lg:h-[5.25rem] w-auto"
+              className="h-9 md:h-11 lg:h-14 w-auto"
             />
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-3 xl:gap-5">
-            {navLinks.map((link, i) => (
-              <Fragment key={link.to}>
-                {i > 0 && (
-                  <span aria-hidden="true" className="select-none text-[#c7a468]/50">
-                    /
-                  </span>
-                )}
-                <Link
-                  to={link.to}
-                  className={`whitespace-nowrap text-sm uppercase tracking-wider transition-colors hover:text-[#c7a468] ${
-                    location.pathname === link.to
-                      ? "text-[#c7a468]"
-                      : "text-gray-400"
-                  }`}
-                >
-                  {link.label}
+          <div className="hidden lg:flex items-center gap-7">
+            {NAV.map((item) =>
+              item.children ? (
+                <div key={item.label} className="relative group">
+                  <button
+                    className={`inline-flex items-center gap-1 ${linkClass(groupActive(item))}`}
+                    aria-haspopup="true"
+                  >
+                    {item.label}
+                    <ChevronDown
+                      size={14}
+                      className="transition-transform group-hover:rotate-180"
+                    />
+                  </button>
+                  {/* pt-3 bridges the gap so the menu doesn't close between button and panel */}
+                  <div
+                    className={`absolute top-full ${
+                      item.alignRight ? "right-0" : "left-0"
+                    } pt-3 hidden group-hover:block group-focus-within:block`}
+                  >
+                    <div className="min-w-[14rem] bg-[#0A0F1A] border border-zinc-800 py-2 shadow-xl">
+                      {item.children.map((child) => (
+                        <Link
+                          key={child.to}
+                          to={child.to}
+                          className={`block whitespace-nowrap px-5 py-2.5 text-sm uppercase tracking-wider transition-colors hover:text-[#c7a468] hover:bg-white/5 ${
+                            isActive(child.to) ? "text-[#c7a468]" : "text-gray-400"
+                          }`}
+                        >
+                          {child.label}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ) : (
+                <Link key={item.to} to={item.to!} className={linkClass(isActive(item.to))}>
+                  {item.label}
                 </Link>
-              </Fragment>
-            ))}
+              )
+            )}
           </div>
 
           {/* Mobile Menu Button */}
@@ -111,20 +178,31 @@ export function Navigation() {
               exit={{ opacity: 0, height: 0, transition: { duration: 0 } }}
               className="lg:hidden overflow-hidden"
             >
-              <div className="flex flex-col gap-4 pt-6 pb-4">
-                {navLinks.map((link) => (
-                  <Link
-                    key={link.to}
-                    to={link.to}
-                    className={`text-sm uppercase tracking-wider transition-colors hover:text-[#c7a468] ${
-                      location.pathname === link.to
-                        ? "text-[#c7a468]"
-                        : "text-gray-400"
-                    }`}
-                  >
-                    {link.label}
-                  </Link>
-                ))}
+              <div className="flex flex-col gap-5 pt-6 pb-4">
+                {NAV.map((item) =>
+                  item.children ? (
+                    <div key={item.label}>
+                      <p className="text-xs uppercase tracking-[0.25em] text-[#c7a468] mb-3">
+                        {item.label}
+                      </p>
+                      <div className="flex flex-col gap-3 pl-4 border-l border-zinc-800">
+                        {item.children.map((child) => (
+                          <Link
+                            key={child.to}
+                            to={child.to}
+                            className={linkClass(isActive(child.to))}
+                          >
+                            {child.label}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  ) : (
+                    <Link key={item.to} to={item.to!} className={linkClass(isActive(item.to))}>
+                      {item.label}
+                    </Link>
+                  )
+                )}
               </div>
             </motion.div>
           )}

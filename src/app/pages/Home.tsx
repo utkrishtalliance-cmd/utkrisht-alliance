@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { motion } from "motion/react";
-import { ArrowRight, Globe, Users, TrendingUp, Briefcase } from "lucide-react";
+import { ArrowRight, Globe, Users, Building2, Briefcase } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { SHOW_NETWORKING } from "../featureFlags";
 
@@ -11,11 +11,11 @@ const SHOW_EXPLORE_WORK = false;
 
 export function Home() {
   const services = [
-    "Strategy",
-    "Experiential Events",
+    "Owned Experiences",
+    "Luxury Events",
     "Exhibitions",
-    "Media",
-    "Luxury Consulting",
+    "Media & Film",
+    "Brand Partnerships",
   ];
 
   const experiences: {
@@ -70,24 +70,28 @@ export function Home() {
 
   const features = [
     {
-      icon: Globe,
-      title: "Global Reach",
-      description: "Canada-based with international market presence",
+      icon: Building2,
+      title: "Owned Experiences",
+      description:
+        "We create and own our event properties — rooms brands partner into, not advertising they rent.",
     },
     {
       icon: Users,
-      title: "HNI/UHNI Access",
-      description: "Direct connection to high-value audiences",
+      title: "Curated Audiences",
+      description:
+        "Every room is built around who's in it — by registration and review, not mass reach.",
     },
     {
-      icon: TrendingUp,
-      title: "Industry Crossovers",
-      description: "Fashion, real estate, and luxury convergence",
+      icon: Globe,
+      title: "Toronto & Beyond",
+      description:
+        "Rooted in Toronto, built to connect luxury brands with the audiences and markets that matter.",
     },
     {
       icon: Briefcase,
       title: "End-to-End Execution",
-      description: "Comprehensive event and media solutions",
+      description:
+        "Strategy, the room, the media and the reach — one house, first brief to final strike.",
     },
   ];
 
@@ -122,9 +126,9 @@ export function Home() {
             transition={{ duration: 0.8 }}
             className="text-5xl md:text-7xl lg:text-8xl mb-6 tracking-tight"
           >
-            Curating Elite
+            Curating the Rooms
             <br />
-            Global Experiences
+            Where Luxury Lives
           </motion.h1>
           
           <motion.p
@@ -133,10 +137,10 @@ export function Home() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-lg md:text-xl text-gray-300 mb-12 max-w-3xl mx-auto"
           >
-            A media &amp; events house connecting luxury brands with the audiences
-            that matter most — where excellence meets{" "}
-            <span className="text-[#e6d0a1]">jalsa</span>, and every moment is
-            built to leave an impact.
+            A media &amp; events house that builds and owns its rooms — the
+            curated experiences where luxury brands meet the discerning,
+            high-value audiences advertising can't reach. Toronto-made, where
+            excellence meets <span className="text-[#e6d0a1]">jalsa</span>.
           </motion.p>
 
           <motion.div
@@ -201,7 +205,8 @@ export function Home() {
             <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
             <h2 className="text-4xl md:text-6xl mb-4">Signature Experiences</h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
-              Creating unforgettable moments that connect brands with their ideal audiences
+              Our owned event properties — each a curated room built around an
+              audience luxury brands want to reach
             </p>
             <Link
               to="/signature-experiences"
@@ -264,8 +269,10 @@ export function Home() {
             <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
             <h2 className="text-4xl md:text-6xl mb-4">Who We Partner With</h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
-              We work with brands and institutions whose audiences are discerning,
-              high-value, and hard to reach through advertising alone.
+              We work with luxury and lifestyle brands whose audiences are
+              discerning, high-value, and hard to reach through advertising alone
+              — global houses entering new markets, and ambitious brands reaching
+              the audiences that matter.
             </p>
           </motion.div>
           <div className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
@@ -396,8 +403,9 @@ export function Home() {
             <h2 className="text-4xl md:text-6xl mt-4 mb-6">Get in at the founding</h2>
             <p className="text-gray-300 text-lg leading-relaxed mb-4">
               We're a new house, and we're building deliberately. Our founding
-              season is a limited first chapter — a small series of curated events
-              and a select circle of founding partners.
+              season is a limited first chapter — a small series of curated
+              events, beginning this February, and a select circle of founding
+              partners.
             </p>
             <p className="text-gray-400 leading-relaxed mb-12">
               It's the ground floor, and the best seat we'll ever offer. If you want

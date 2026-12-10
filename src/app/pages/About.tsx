@@ -16,10 +16,10 @@ export function About() {
           >
             <h1 className="text-5xl md:text-7xl mb-8">Who We Are</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Utkrisht Alliance is a premium media and events company headquartered
-              in Canada with a global operational footprint. We specialize in creating
-              sophisticated experiences at the intersection of luxury, culture,
-              and lifestyle.
+              Utkrisht Alliance is a Toronto-based media and events house. We
+              create and own the rooms where luxury brands meet discerning
+              audiences — sophisticated experiences at the intersection of luxury,
+              culture, and lifestyle.
             </p>
           </motion.div>
         </div>
@@ -111,9 +111,9 @@ export function About() {
                 <h2 className="text-3xl">Vision</h2>
               </div>
               <p className="text-gray-300 text-lg leading-relaxed">
-                To become a global platform where premium brands and elite audiences
-                connect through curated experiences that drive meaningful engagement
-                and lasting partnerships.
+                To become the platform where premium brands and discerning
+                audiences connect — the rooms where luxury is lived, not
+                advertised, and partnerships are built to last.
               </p>
             </motion.div>
 
@@ -168,9 +168,9 @@ export function About() {
               className="text-center p-8 border border-zinc-800"
             >
               <Award size={40} className="mx-auto mb-6 text-white" />
-              <h3 className="text-xl mb-4">Global Expertise</h3>
+              <h3 className="text-xl mb-4">Toronto & Beyond</h3>
               <p className="text-gray-400">
-                Canada-based operations with international market knowledge and connections
+                Rooted in Toronto, connecting luxury brands with the audiences and markets that matter
               </p>
             </motion.div>
 
@@ -182,9 +182,9 @@ export function About() {
               className="text-center p-8 border border-zinc-800"
             >
               <Award size={40} className="mx-auto mb-6 text-white" />
-              <h3 className="text-xl mb-4">Luxury Focus</h3>
+              <h3 className="text-xl mb-4">Owned Properties</h3>
               <p className="text-gray-400">
-                Specialized in high-end experiences across fashion, real estate, and lifestyle
+                Our own curated experiences across fashion, beauty, art, spirits, real estate and lifestyle
               </p>
             </motion.div>
 
@@ -196,9 +196,9 @@ export function About() {
               className="text-center p-8 border border-zinc-800"
             >
               <Award size={40} className="mx-auto mb-6 text-white" />
-              <h3 className="text-xl mb-4">Full-Service Solutions</h3>
+              <h3 className="text-xl mb-4">One House</h3>
               <p className="text-gray-400">
-                From strategy to execution, we handle every aspect of your event or campaign
+                Strategy, the room, the media and the reach — handled end to end, under one roof
               </p>
             </motion.div>
           </div>
@@ -224,11 +224,11 @@ export function About() {
                   media landscape.
                 </p>
                 <p>
-                  Operating from our headquarters in Canada, we're built to work with
-                  clients globally, creating experiences designed to resonate across
-                  cultures and markets. Our focus spans fashion shows, real estate
-                  exhibitions, exclusive networking events, and comprehensive media
-                  production.
+                  Operating from Toronto, we build experiences designed to
+                  resonate with the audiences that matter — connecting global
+                  luxury with the rooms where it is lived. Our focus spans fashion
+                  and couture, beauty, art, spirits, luxury real estate, and the
+                  media production that carries each room outward.
                 </p>
                 <p>
                   What drives us is the belief that exceptional experiences create

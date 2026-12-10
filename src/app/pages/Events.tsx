@@ -180,8 +180,8 @@ export function Events() {
           >
             <h1 className="text-5xl md:text-7xl mb-8">Events</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
-              Experience world-class events that bring together luxury brands,
-              influential networks, and exclusive opportunities
+              Six owned properties for our founding season — each a recurring room
+              built around a discerning audience, beginning this February.
             </p>
           </motion.div>
         </div>
