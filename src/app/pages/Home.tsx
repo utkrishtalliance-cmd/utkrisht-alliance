@@ -256,6 +256,31 @@ export function Home() {
         </div>
       </section>
 
+      {/* Beauty brands — influencer roster callout */}
+      <section className="py-16 bg-[#141B2B] border-y border-[#c7a468]/30">
+        <div className="container mx-auto px-6">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-8 max-w-5xl mx-auto text-center md:text-left">
+            <div>
+              <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-3">
+                For Brands
+              </p>
+              <h2 className="text-2xl md:text-4xl mb-3">Our influencer &amp; creator roster</h2>
+              <p className="text-gray-400 max-w-xl">
+                Request the roster of influencers and creators we partner with
+                across our activations and events.
+              </p>
+            </div>
+            <Link
+              to="/contact?interest=influencer-roster"
+              className="flex-shrink-0 px-8 py-4 bg-[#c7a468] text-black hover:bg-white transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2 whitespace-nowrap"
+            >
+              Request the Roster
+              <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Who We Partner With */}
       <section className="py-24">
         <div className="container mx-auto px-6">

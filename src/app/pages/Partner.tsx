@@ -197,9 +197,10 @@ export function Partner() {
             <h2 className="text-4xl md:text-5xl mb-6">Become a 2027 partner</h2>
             <p className="text-gray-400 text-lg mb-12 max-w-2xl mx-auto">
               Tell us which event and category interests you, and we'll send full
-              details and availability within one business day.
+              details and availability within one business day. Brands can also
+              request our influencer and creator roster.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
               <Link
                 to="/contact?interest=founding-partnership"
                 className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
@@ -212,6 +213,12 @@ export function Partner() {
                 className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
               >
                 Exhibitor enquiry
+              </Link>
+              <Link
+                to="/contact?interest=influencer-roster"
+                className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+              >
+                Request influencer roster
               </Link>
             </div>
           </motion.div>

@@ -44,6 +44,7 @@ const VALID_INTERESTS = [
   "brand-showcases",
   "whisky-spirits",
   "beauty-grooming",
+  "influencer-roster",
   "brand-strategy-consulting",
   "experiential-events",
   "exhibitions-trade-platforms",
@@ -68,6 +69,14 @@ const SUBJECT_PREFIX: Record<string, string> = {
   "brand-showcases": "BRAND SHOWCASES",
   "whisky-spirits": "WHISKY & SPIRITS",
   "beauty-grooming": "BEAUTY & GROOMING",
+  "influencer-roster": "INFLUENCER ROSTER",
+};
+
+// Interests that land the visitor on a form with a message already started, so
+// a brand requesting the roster doesn't face an empty box.
+const DEFAULT_MESSAGES: Record<string, string> = {
+  "influencer-roster":
+    "We'd like to request your influencer and creator roster. A little about our brand and what we're looking to do: ",
 };
 
 export function Contact() {
@@ -82,7 +91,7 @@ export function Contact() {
     interest: VALID_INTERESTS.includes(requestedInterest)
       ? requestedInterest
       : "",
-    message: "",
+    message: DEFAULT_MESSAGES[requestedInterest] ?? "",
   });
 
   const [status, setStatus] = useState<
@@ -291,6 +300,7 @@ export function Contact() {
                     <option value="brand-showcases">Brand Showcases</option>
                     <option value="whisky-spirits">Whisky &amp; Spirits Salons</option>
                     <option value="beauty-grooming">Beauty &amp; Grooming</option>
+                    <option value="influencer-roster">Influencer Roster (for brands)</option>
                     <option value="brand-strategy-consulting">Brand Strategy &amp; Consulting</option>
                     <option value="experiential-events">Experiential Events</option>
                     <option value="exhibitions-trade-platforms">Exhibitions &amp; Trade Platforms</option>

@@ -155,6 +155,12 @@ export function Navigation() {
                 </Link>
               )
             )}
+            <Link
+              to="/contact?interest=influencer-roster"
+              className="whitespace-nowrap text-sm uppercase tracking-wider border border-[#c7a468] text-[#c7a468] px-4 py-2 transition-colors hover:bg-[#c7a468] hover:text-black"
+            >
+              Influencer Roster
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -203,6 +209,12 @@ export function Navigation() {
                     </Link>
                   )
                 )}
+                <Link
+                  to="/contact?interest=influencer-roster"
+                  className="mt-2 border border-[#c7a468] text-[#c7a468] px-4 py-3 text-sm uppercase tracking-wider text-center transition-colors hover:bg-[#c7a468] hover:text-black"
+                >
+                  Influencer Roster
+                </Link>
               </div>
             </motion.div>
           )}
