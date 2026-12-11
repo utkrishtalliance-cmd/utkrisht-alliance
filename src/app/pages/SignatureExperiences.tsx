@@ -7,6 +7,11 @@ import {
   Building2,
   Wine,
   Globe,
+  Gem,
+  Car,
+  HeartPulse,
+  Flower2,
+  Music,
   Users,
   ArrowRight,
 } from "lucide-react";
@@ -102,14 +107,79 @@ export function SignatureExperiences() {
       icon: Globe,
       title: "Travel & Leisure",
       description:
-        "Curated showcases for luxury travel and hospitality houses — resorts, hotels, cruise and private aviation, and the bespoke operators who design a journey.",
+        "Curated showcases for luxury travel, hospitality and gastronomy houses — resorts, hotels, cruise and private aviation, bespoke travel, and the chefs who make a destination worth the table.",
       features: [
         "Resorts, private retreats and branded residences",
         "Cruise, yacht charter and private aviation",
-        "Bespoke travel, destinations and wellness retreats",
+        "Fine dining, gastronomy and destination restaurants",
       ],
       image: "/images/travel-leisure.jpg",
       to: "/travel-leisure",
+    },
+    {
+      icon: Gem,
+      title: "Watches & Jewellery",
+      description:
+        "Fine watchmaking and jewellery maisons — timepieces and high jewellery, presented in private viewings and appointments to collectors and creators.",
+      features: [
+        "Haute horlogerie and complications",
+        "Fine and high jewellery, worn and tried",
+        "Diamonds, rare stones and heritage maisons",
+      ],
+      image: "/images/watches-jewellery.jpg",
+      to: "/watches-jewellery",
+    },
+    {
+      icon: Car,
+      title: "Luxury Automotive",
+      description:
+        "Luxury and performance marques — reveals, static displays and drive experiences, presented as craft to buyers and creators.",
+      features: [
+        "Luxury marques, supercars and performance",
+        "Heritage, classics and restorations",
+        "Electric and next-generation mobility",
+      ],
+      image: "/images/luxury-automotive.jpg",
+      to: "/luxury-automotive",
+    },
+    {
+      icon: HeartPulse,
+      title: "Wellness & Longevity",
+      description:
+        "Luxury wellness, longevity and aesthetic houses — spas, clinics and movement brands, experienced and demonstrated before a discerning room.",
+      features: [
+        "Spas, retreats and wellness resorts",
+        "Longevity and aesthetic medicine",
+        "Fitness, nutrition and mindfulness",
+      ],
+      image: "/images/wellness-longevity.jpg",
+      to: "/wellness-longevity",
+    },
+    {
+      icon: Flower2,
+      title: "Weddings",
+      description:
+        "The finest wedding houses in one room — venues, planners, designers, florists and caterers, presented to couples and families planning a celebration without compromise.",
+      features: [
+        "Venues, estates and destination weddings",
+        "Planning, styling, décor and florals",
+        "Catering, cakes and fine dining",
+      ],
+      image: "/images/weddings.jpg",
+      to: "/weddings",
+    },
+    {
+      icon: Music,
+      title: "Live Entertainment & Shows",
+      description:
+        "Curated live entertainment — music, comedy and stage productions for a discerning audience, with a platform for talent and the brands who host the night.",
+      features: [
+        "Music and live performance",
+        "Comedy, variety and stage productions",
+        "Headline acts, hosts and sponsorship",
+      ],
+      image: "/images/live-entertainment.jpg",
+      to: "/live-entertainment",
     },
     {
       icon: Users,

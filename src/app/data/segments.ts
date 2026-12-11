@@ -1049,7 +1049,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "hero": {
       "eyebrow": "Travel & Leisure · Founding Season 2027",
       "headline": "The journey, presented before the people who take it.",
-      "subcopy": "Utkrisht Alliance brings luxury travel and hospitality houses into the room — resorts, hotels, cruise and private aviation, and the bespoke operators who design a journey — shown and explained before a room that mixes discerning high-net-worth travellers and lifestyle creators, and carried by editorial coverage, creator content and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
+      "subcopy": "Utkrisht Alliance brings luxury travel, leisure and gastronomy houses into the room — resorts, hotels, cruise and private aviation, the bespoke operators who design a journey, and the chefs and gourmet houses who make a destination worth the table — shown and explained before a room that mixes discerning high-net-worth travellers and lifestyle creators, and carried by editorial coverage, creator content and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
       "footnote": "A limited number of founding placements for the 2027 season."
     },
     "sections": [
@@ -1113,6 +1113,16 @@ export const SEGMENTS: Record<string, SegmentContent> = {
               "A destination lounge or private consultation",
               "Itinerary design and experience previews",
               "Coverage of the destination and the makers behind it"
+            ]
+          },
+          {
+            "icon": "UtensilsCrossed",
+            "title": "Fine Dining & Gastronomy",
+            "description": "Destination restaurants, chefs, gourmet houses and fine wine — the culinary journeys worth travelling for, presented at the table.",
+            "bullets": [
+              "A chef's table, tasting or discovery setting",
+              "Guided pairings and culinary storytelling",
+              "Introductions to interested guests and press"
             ]
           }
         ]
@@ -1200,6 +1210,806 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "eyebrow": "Founding Season · 2027",
         "heading": "Request an invitation",
         "subcopy": "Founding-season placements are limited and offered by review. Tell us about your house — your destination, property or journey, and what you would like to present — and we will be in touch about being featured. We reply within one business day.",
+        "ctaLabel": "Request an invitation",
+        "secondaryCtaLabel": "Our approach"
+      }
+    ]
+  },
+  "watches-jewellery": {
+    "slug": "watches-jewellery",
+    "heroImage": "/images/watches-jewellery.jpg",
+    "hero": {
+      "eyebrow": "Watches & Jewellery · Founding Season 2027",
+      "headline": "The piece, placed before the people who collect it.",
+      "subcopy": "Utkrisht Alliance brings fine watchmaking and jewellery houses into the room — timepieces and high jewellery presented, worn and understood, in private viewings and appointments before a room of discerning high-net-worth collectors and lifestyle creators, and carried by editorial coverage and consent-based introductions that outlast the evening. For our founding season, a small first circle of maisons is invited to be featured.",
+      "footnote": "A limited number of founding placements for the 2027 season."
+    },
+    "sections": [
+      {
+        "kind": "checklist",
+        "eyebrow": "The Invitation",
+        "icon": "Sparkles",
+        "heading": "An appointment, not a counter",
+        "subcopy": "We are building a salon for houses whose work rewards the loupe and the wrist — met closely, worn, and understood. If your pieces are made to be experienced in person, this is an invitation to join the founding season.",
+        "points": [
+          "A curated presence before an assembled room of collectors and lifestyle creators",
+          "Your maison presented and worn, never lost in a vitrine among dozens",
+          "Editorial and social coverage produced around your pieces and their craft",
+          "Introductions to interested collectors, buyers and press — only where you consent"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "Who We Showcase",
+        "icon": "Gem",
+        "heading": "The maisons we bring to the room",
+        "subcopy": "A curated line-up, selected by review rather than open call, so that every name belongs beside the next.",
+        "ctaLabel": "Ask about your maison",
+        "footnote": "Placement is by selection. Participation terms are shared on enquiry.",
+        "cards": [
+          {
+            "icon": "Watch",
+            "title": "Fine Watchmaking & Horology",
+            "description": "Haute horlogerie, complications and independent watchmakers, presented to an audience that collects for the movement as much as the name.",
+            "bullets": [
+              "A private viewing or appointment table",
+              "Guided presentation of complications and craft",
+              "Coverage that treats the calibre as the subject"
+            ]
+          },
+          {
+            "icon": "Gem",
+            "title": "Fine & High Jewellery",
+            "description": "Fine jewellery and bespoke commissions, shown the way the pieces deserve — worn, tried, and seen in the right light.",
+            "bullets": [
+              "A curated salon or discovery table",
+              "Private try-on and consultation",
+              "Secure, considered display"
+            ]
+          },
+          {
+            "icon": "Sparkles",
+            "title": "Diamonds & Rare Stones",
+            "description": "Diamantaires and coloured-stone houses presenting rare and investment-grade stones to serious collectors.",
+            "bullets": [
+              "A private, secure viewing setting",
+              "Provenance and certification, explained",
+              "Consent-based introductions"
+            ]
+          },
+          {
+            "icon": "Crown",
+            "title": "Heritage Maisons & Ateliers",
+            "description": "The house behind the piece — the atelier, the master, the archive that turns an object into an heirloom.",
+            "bullets": [
+              "Founder and master-craft storytelling",
+              "Heritage and archive narratives",
+              "A maison introduced, never oversold"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "split",
+        "eyebrow": "The Room",
+        "icon": "Users",
+        "heading": "Quality of the room over quantity",
+        "subcopy": "We are a new platform, so we will not quote you footfall we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because for pieces like yours, the character of the room matters more than its size.",
+        "points": [
+          "High-net-worth collectors and households who buy watches and jewellery for the collection, and for the long term",
+          "Lifestyle and luxury creators, invited to discover, wear and share what they find",
+          "An audience that values provenance, craft and movement over the logo and the trend",
+          "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",
+          "We do not sell or share the guest list; you receive only the details of those who opt in to meet you"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "The Showcase",
+        "icon": "Presentation",
+        "heading": "How your maison is presented",
+        "subcopy": "Space is curated to the pieces, not sold by the square metre. We match the format to what you make — and every placement carries the same coverage and introductions well past the evening itself.",
+        "footnote": "Participation is by enquiry, and founding-season places are limited.",
+        "cards": [
+          {
+            "icon": "KeyRound",
+            "title": "The Private Viewing",
+            "description": "A closed, secure setting for a small number of reviewed collectors — an unhurried, appointment-led presentation of a piece or collection."
+          },
+          {
+            "icon": "Gem",
+            "title": "The Appointment Salon",
+            "description": "A curated salon for try-on and consultation — your pieces worn and discussed, with room for real conversation."
+          },
+          {
+            "icon": "Frame",
+            "title": "The Exhibition Table",
+            "description": "A branded, secure presence on the showcase floor — a place to present a signature piece or collection to collectors moving through the room."
+          }
+        ],
+        "included": {
+          "title": "Included with every placement",
+          "items": [
+            "Editorial coverage of your pieces and their craft",
+            "Social features across our channels",
+            "Consent-based introductions to interested collectors and buyers",
+            "A printed presence in the event's curated guide"
+          ]
+        }
+      },
+      {
+        "kind": "note",
+        "heading": "On security and provenance",
+        "body": "High-value pieces are shown under appropriate security, insurance and handling arranged for each salon. Houses remain responsible for the provenance, certification and authenticity of what they present, and for their own insurance of pieces on display. Nothing is sold on the floor — any purchase is completed off the floor through the house's own channel. We make no valuation, investment or appreciation claims on a house's behalf."
+      },
+      {
+        "kind": "commitments",
+        "eyebrow": "What We Commit To",
+        "icon": "Handshake",
+        "heading": "What we can promise on a first event",
+        "subcopy": "We are new, and we build the way we would want to be treated — honestly, and with care for the room. Four things we can promise now, and will be held to.",
+        "cards": [
+          {
+            "title": "A genuinely curated floor",
+            "description": "Every maison is reviewed before a place is offered. We would rather show fewer pieces, well, than fill a hall — the curation is the product."
+          },
+          {
+            "title": "Introductions by consent, never lists",
+            "description": "We do not sell or share collector lists. You receive the details of people who ask to be introduced — consent-based, privacy-respecting, and the only kind of introduction worth having."
+          },
+          {
+            "title": "The craft, respected",
+            "description": "We present your pieces on their own terms — the movement, the stone, the story — without overselling and without invented acclaim."
+          },
+          {
+            "title": "An honest post-event account",
+            "description": "You receive a plain account of who attended, how the room responded, and the introductions you were given — reported as measured, including where it falls short of what we hoped."
+          }
+        ]
+      },
+      {
+        "kind": "cta",
+        "eyebrow": "Founding Season · 2027",
+        "heading": "Request an invitation",
+        "subcopy": "Founding-season placements are limited and offered by review. Tell us about your maison — your pieces, your craft, and what you would like to present — and we will be in touch about being featured. We reply within one business day.",
+        "ctaLabel": "Request an invitation",
+        "secondaryCtaLabel": "Our approach"
+      }
+    ]
+  },
+  "luxury-automotive": {
+    "slug": "luxury-automotive",
+    "heroImage": "/images/luxury-automotive.jpg",
+    "hero": {
+      "eyebrow": "Luxury Automotive · Founding Season 2027",
+      "headline": "The marque, experienced — not advertised.",
+      "subcopy": "Utkrisht Alliance brings luxury and performance marques into the room — reveals, static displays and drive experiences presented to a room of discerning high-net-worth buyers and lifestyle creators, and carried by editorial coverage, creator content and consent-based introductions that outlast the evening. For our founding season, a small first circle of marques is invited to be featured.",
+      "footnote": "A limited number of founding placements for the 2027 season."
+    },
+    "sections": [
+      {
+        "kind": "checklist",
+        "eyebrow": "The Invitation",
+        "icon": "Sparkles",
+        "heading": "An experience, not a forecourt",
+        "subcopy": "The most persuasive thing a marque can do is let people stand beside it — the arrival, the detail, the drive. We build that moment for an audience who came to understand the car, not to be sold one.",
+        "points": [
+          "A curated presence before an assembled room of buyers and lifestyle creators",
+          "Your marque presented as craft — the arrival, the detail, the drive",
+          "Editorial and social coverage produced around the car and its design",
+          "Introductions to interested buyers — only where you consent"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "Who We Showcase",
+        "icon": "Car",
+        "heading": "The marques we bring to the room",
+        "subcopy": "A curated line-up, selected by review rather than open call, so that every name belongs beside the next.",
+        "ctaLabel": "Ask about your marque",
+        "footnote": "Placement is by selection. Participation terms are shared on enquiry.",
+        "cards": [
+          {
+            "icon": "Car",
+            "title": "Luxury Marques & Saloons",
+            "description": "Flagship luxury cars and grand tourers, presented to an audience that buys for the craft and the drive.",
+            "bullets": [
+              "A curated static display or private reveal",
+              "Heritage and design storytelling",
+              "Consent-based introductions to buyers"
+            ]
+          },
+          {
+            "icon": "Star",
+            "title": "Supercars & Performance",
+            "description": "Performance and limited-series machines, shown with the theatre the engineering deserves.",
+            "bullets": [
+              "A reveal or hero display moment",
+              "Engineering and provenance, explained",
+              "Time with collectors and enthusiasts"
+            ]
+          },
+          {
+            "icon": "Crown",
+            "title": "Heritage & Classics",
+            "description": "Concours-grade classics and restorations, presented to collectors who value the archive.",
+            "bullets": [
+              "A considered, secure display",
+              "Restoration and provenance narratives",
+              "Introductions to serious collectors"
+            ]
+          },
+          {
+            "icon": "Leaf",
+            "title": "Electric & Innovation",
+            "description": "Electric and next-generation marques introduced on their own terms, to an audience curious about where luxury mobility is going.",
+            "bullets": [
+              "An immersive brand environment",
+              "Technology and design storytelling",
+              "A marque introduced, never oversold"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "split",
+        "eyebrow": "The Room",
+        "icon": "Users",
+        "heading": "Quality of the room over quantity",
+        "subcopy": "We are a new platform, so we will not quote you footfall we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because for a marque like yours, the character of the room matters more than its size.",
+        "points": [
+          "High-net-worth buyers, collectors and households who acquire for the garage, and for the long term",
+          "Lifestyle and automotive creators, invited to experience and share what they find",
+          "An audience that values design, engineering and heritage over the badge alone",
+          "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",
+          "We do not sell or share the guest list; you receive only the details of those who opt in to meet you"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "The Showcase",
+        "icon": "Presentation",
+        "heading": "How your marque is presented",
+        "subcopy": "Space is curated to the car, not sold by the square metre. We match the format to what you are showing — and every placement carries the same coverage and introductions well past the evening itself.",
+        "footnote": "Participation is by enquiry, and founding-season places are limited.",
+        "cards": [
+          {
+            "icon": "Sparkles",
+            "title": "The Reveal",
+            "description": "A staged unveiling of a flagship or limited-series car — the moment a room remembers, built around your marque."
+          },
+          {
+            "icon": "Car",
+            "title": "The Static Display",
+            "description": "A curated, branded display on the showcase floor — your car presented as craft, with room for unhurried conversation."
+          },
+          {
+            "icon": "KeyRound",
+            "title": "The Drive Experience",
+            "description": "A by-appointment drive or passenger experience for reviewed guests, arranged safely and off the floor."
+          }
+        ],
+        "included": {
+          "title": "Included with every placement",
+          "items": [
+            "Editorial coverage of the car and its design",
+            "Social features across our channels",
+            "Consent-based introductions to interested buyers",
+            "A printed presence in the event's curated guide"
+          ]
+        }
+      },
+      {
+        "kind": "note",
+        "heading": "On drives and safety",
+        "body": "Any drive or passenger experience is arranged safely, by appointment and off the showcase floor, with appropriate licensing, insurance and qualified supervision. Marques remain responsible for their own vehicles, insurance and regulatory compliance. Nothing is sold on the floor — any purchase is completed through the marque's own authorised channel. We make no performance, pricing or investment claims on a marque's behalf."
+      },
+      {
+        "kind": "commitments",
+        "eyebrow": "What We Commit To",
+        "icon": "Handshake",
+        "heading": "What we can promise on a first event",
+        "subcopy": "We are new, and we build the way we would want to be treated — honestly, and with care for the room. Four things we can promise now, and will be held to.",
+        "cards": [
+          {
+            "title": "A genuinely curated floor",
+            "description": "Every marque is reviewed before a place is offered. We would rather show fewer cars, well, than fill a hall — the curation is the product."
+          },
+          {
+            "title": "Introductions by consent, never lists",
+            "description": "We do not sell or share buyer lists. You receive the details of people who ask to be introduced — consent-based, privacy-respecting, and the only kind of introduction worth having."
+          },
+          {
+            "title": "The engineering, respected",
+            "description": "We present your car on its own terms — the design, the craft, the drive — without overselling and without invented acclaim."
+          },
+          {
+            "title": "An honest post-event account",
+            "description": "You receive a plain account of who attended, how the room responded, and the introductions you were given — reported as measured, including where it falls short of what we hoped."
+          }
+        ]
+      },
+      {
+        "kind": "cta",
+        "eyebrow": "Founding Season · 2027",
+        "heading": "Request an invitation",
+        "subcopy": "Founding-season placements are limited and offered by review. Tell us about your marque — the cars, the story, and what you would like to present — and we will be in touch about being featured. We reply within one business day.",
+        "ctaLabel": "Request an invitation",
+        "secondaryCtaLabel": "Our approach"
+      }
+    ]
+  },
+  "wellness-longevity": {
+    "slug": "wellness-longevity",
+    "heroImage": "/images/wellness-longevity.jpg",
+    "hero": {
+      "eyebrow": "Wellness & Longevity · Founding Season 2027",
+      "headline": "Wellbeing, experienced before the people who invest in it.",
+      "subcopy": "Utkrisht Alliance brings luxury wellness, longevity and aesthetic houses into the room — spas, clinics, longevity and movement brands presented, demonstrated and discussed before a room of discerning high-net-worth guests and lifestyle creators, and carried by editorial coverage, creator content and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
+      "footnote": "A limited number of founding placements for the 2027 season."
+    },
+    "sections": [
+      {
+        "kind": "checklist",
+        "eyebrow": "The Invitation",
+        "icon": "Leaf",
+        "heading": "A sanctuary, not a stand",
+        "subcopy": "Wellbeing is understood when it is felt — the ritual, the consultation, the calm. We build a setting where a discerning audience can experience your approach rather than read about it.",
+        "points": [
+          "A curated presence before an assembled room of high-net-worth guests and lifestyle creators",
+          "Your house experienced and demonstrated, never reduced to a brochure",
+          "Editorial and social coverage produced around your approach and expertise",
+          "Introductions to interested guests, members and press — only where you consent"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "Who We Showcase",
+        "icon": "HeartPulse",
+        "heading": "The houses we bring to the room",
+        "subcopy": "A curated line-up, selected by review rather than open call, so that every name belongs beside the next.",
+        "ctaLabel": "Ask about your house",
+        "footnote": "Placement is by selection. Participation terms are shared on enquiry.",
+        "cards": [
+          {
+            "icon": "Leaf",
+            "title": "Spas & Retreats",
+            "description": "Luxury spas, wellness resorts and destination retreats, presented to an audience that travels and invests for wellbeing.",
+            "bullets": [
+              "A ritual space or treatment preview",
+              "Guided, expert-led demonstrations",
+              "Consent-based introductions"
+            ]
+          },
+          {
+            "icon": "HeartPulse",
+            "title": "Longevity & Aesthetic Medicine",
+            "description": "Longevity clinics, diagnostics and medical-aesthetic houses, presented responsibly to a discerning room.",
+            "bullets": [
+              "A private consultation setting",
+              "Expert-led, evidence-based presentation",
+              "Introductions to interested guests and members"
+            ]
+          },
+          {
+            "icon": "Dumbbell",
+            "title": "Fitness & Movement",
+            "description": "Premium fitness, recovery and movement houses — method and equipment, demonstrated in person.",
+            "bullets": [
+              "A demonstration or trial space",
+              "Method and coaching, shown first-hand",
+              "Coverage of the practice and people behind it"
+            ]
+          },
+          {
+            "icon": "Sparkles",
+            "title": "Nutrition & Mindfulness",
+            "description": "Nutrition, supplementation and mindfulness houses, met the way wellbeing is meant to be — in context, unhurried.",
+            "bullets": [
+              "A tasting, ritual or discovery table",
+              "Guided, expert-led sessions",
+              "A house introduced, never oversold"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "split",
+        "eyebrow": "The Room",
+        "icon": "Users",
+        "heading": "Quality of the room over quantity",
+        "subcopy": "We are a new platform, so we will not quote you footfall we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because for houses like yours, the character of the room matters more than its size.",
+        "points": [
+          "High-net-worth guests and households who invest in wellbeing for the long term",
+          "Lifestyle and wellness creators, invited to experience and share what they find",
+          "An audience that values expertise, evidence and provenance over the quick fix",
+          "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",
+          "We do not sell or share the guest list; you receive only the details of those who opt in to meet you"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "The Showcase",
+        "icon": "Presentation",
+        "heading": "How your house is presented",
+        "subcopy": "Space is curated to the experience, not sold by the square metre. We match the format to what you offer — and every placement carries the same coverage and introductions well past the evening itself.",
+        "footnote": "Participation is by enquiry, and founding-season places are limited.",
+        "cards": [
+          {
+            "icon": "Leaf",
+            "title": "The Treatment Preview",
+            "description": "A sensory space for a ritual, treatment or recovery preview — your approach experienced, not described."
+          },
+          {
+            "icon": "KeyRound",
+            "title": "The Consultation Suite",
+            "description": "A private setting for expert-led consultation — an unhurried, education-first conversation by appointment."
+          },
+          {
+            "icon": "Building2",
+            "title": "The Exhibition Stand",
+            "description": "A branded presence on the showcase floor — a place to present your house and method to guests moving through the room."
+          }
+        ],
+        "included": {
+          "title": "Included with every placement",
+          "items": [
+            "Editorial coverage of your approach and expertise",
+            "Social features across our channels",
+            "Consent-based introductions to interested guests and members",
+            "A printed presence in the event's curated guide"
+          ]
+        }
+      },
+      {
+        "kind": "note",
+        "heading": "On health claims and compliance",
+        "body": "We present wellness and longevity houses as they present themselves — we do not make or permit medical, therapeutic or health claims, and nothing is presented as a treatment, drug or natural health product unless the house holds the appropriate authorisation. Houses are responsible for their own regulatory and professional compliance, including Health Canada rules and any applicable medical licensing. Any consultation or treatment preview is provided by qualified practitioners, for adult guests, and is educational in nature."
+      },
+      {
+        "kind": "commitments",
+        "eyebrow": "What We Commit To",
+        "icon": "Handshake",
+        "heading": "What we can promise on a first event",
+        "subcopy": "We are new, and we build the way we would want to be treated — honestly, and with care for the room. Four things we can promise now, and will be held to.",
+        "cards": [
+          {
+            "title": "A genuinely curated floor",
+            "description": "Every house is reviewed before a place is offered. We would rather show fewer houses, well, than fill a hall — the curation is the product."
+          },
+          {
+            "title": "Introductions by consent, never lists",
+            "description": "We do not sell or share guest lists. You receive the details of people who ask to be introduced — consent-based, privacy-respecting, and the only kind of introduction worth having."
+          },
+          {
+            "title": "Expertise, respected",
+            "description": "We present your approach on its own terms — the method, the evidence, the people — without overselling and without invented claims."
+          },
+          {
+            "title": "An honest post-event account",
+            "description": "You receive a plain account of who attended, how the room responded, and the introductions you were given — reported as measured, including where it falls short of what we hoped."
+          }
+        ]
+      },
+      {
+        "kind": "cta",
+        "eyebrow": "Founding Season · 2027",
+        "heading": "Request an invitation",
+        "subcopy": "Founding-season placements are limited and offered by review. Tell us about your house — your approach, your expertise, and what you would like to present — and we will be in touch about being featured. We reply within one business day.",
+        "ctaLabel": "Request an invitation",
+        "secondaryCtaLabel": "Our approach"
+      }
+    ]
+  },
+  "weddings": {
+    "slug": "weddings",
+    "heroImage": "/images/weddings.jpg",
+    "hero": {
+      "eyebrow": "Weddings · Founding Season 2027",
+      "headline": "The celebration, composed by the houses who create it.",
+      "subcopy": "Utkrisht Alliance brings the finest wedding houses into one room — venues, planners, designers, florists, caterers and the couture and jewellery maisons who dress the day — presented to engaged couples, families and lifestyle creators planning a celebration without compromise, and carried by editorial coverage and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
+      "footnote": "A limited number of founding placements for the 2027 season."
+    },
+    "sections": [
+      {
+        "kind": "checklist",
+        "eyebrow": "The Invitation",
+        "icon": "Sparkles",
+        "heading": "A curated showcase, not a wedding fair",
+        "subcopy": "We are building a showcase for houses who would rather be discovered closely than listed in a directory. If your work turns a wedding into something unforgettable, this is an invitation to join the founding season.",
+        "points": [
+          "A curated presence before an assembled room of couples, families and lifestyle creators",
+          "Your house presented and experienced, never lost among hundreds of stalls",
+          "Editorial and social coverage produced around your work and story",
+          "Introductions to couples and families planning a celebration — only where you consent"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "Who We Showcase",
+        "icon": "Flower2",
+        "heading": "The houses we bring to the room",
+        "subcopy": "A curated line-up across everything a celebration takes, selected by review so that every name belongs beside the next.",
+        "ctaLabel": "Ask about your house",
+        "footnote": "Placement is by selection. Participation terms are shared on enquiry.",
+        "cards": [
+          {
+            "icon": "Landmark",
+            "title": "Venues & Destinations",
+            "description": "Landmark venues, estates, resorts and destination-wedding partners, presented to couples choosing where the day begins.",
+            "bullets": [
+              "A curated presentation suite or display",
+              "Walk-throughs of the space and setting",
+              "Consent-based introductions to couples"
+            ]
+          },
+          {
+            "icon": "Sparkles",
+            "title": "Planning & Styling",
+            "description": "Luxury wedding planners, designers and stylists — the vision and the hands that make the day run.",
+            "bullets": [
+              "A consultation space within the showcase",
+              "Portfolio and concept presentation",
+              "Introductions to couples and families"
+            ]
+          },
+          {
+            "icon": "Flower2",
+            "title": "Décor, Florals & Production",
+            "description": "Floral, décor, lighting and production houses — the scenography that turns a venue into a world.",
+            "bullets": [
+              "An installation or styled set piece",
+              "Design and production storytelling",
+              "Coverage of the craft behind the day"
+            ]
+          },
+          {
+            "icon": "UtensilsCrossed",
+            "title": "Catering, Cakes & Fine Dining",
+            "description": "Luxury caterers, patissiers and beverage houses — the table that a celebration is remembered by.",
+            "bullets": [
+              "A tasting table or demonstration",
+              "Menu and experience presentation",
+              "Introductions to couples and planners"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "split",
+        "eyebrow": "The Room",
+        "icon": "Users",
+        "heading": "Quality of the room over quantity",
+        "subcopy": "We are a new platform, so we will not quote you footfall we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because for houses like yours, the character of the room matters more than its size.",
+        "points": [
+          "Engaged couples and families planning luxury and milestone celebrations",
+          "Lifestyle and wedding creators, invited to discover, experience and share what they find",
+          "An audience that values craft, taste and a celebration without compromise",
+          "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",
+          "We do not sell or share the guest list; you receive only the details of those who opt in to meet you"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "The Showcase",
+        "icon": "Presentation",
+        "heading": "How your house is presented",
+        "subcopy": "Space is curated to the work, not sold by the square metre. We match the format to what you create — and every placement carries the same coverage and introductions well past the evening itself.",
+        "footnote": "Participation is by enquiry, and founding-season places are limited.",
+        "cards": [
+          {
+            "icon": "Frame",
+            "title": "The Showcase Pavilion",
+            "description": "A curated, immersive setting for a venue, planner or design house — your work presented at the scale a celebration deserves."
+          },
+          {
+            "icon": "KeyRound",
+            "title": "The Private Consultation",
+            "description": "A closed session for a small number of reviewed couples — an unhurried, by-appointment conversation about the day."
+          },
+          {
+            "icon": "UtensilsCrossed",
+            "title": "The Tasting & Trial",
+            "description": "A tasting, trial or demonstration for interested couples — your catering, cake or styling, experienced first-hand."
+          }
+        ],
+        "included": {
+          "title": "Included with every placement",
+          "items": [
+            "Editorial coverage of your work and story",
+            "Social features across our channels",
+            "Consent-based introductions to interested couples and families",
+            "A printed presence in the event's curated guide"
+          ]
+        }
+      },
+      {
+        "kind": "commitments",
+        "eyebrow": "What We Commit To",
+        "icon": "Handshake",
+        "heading": "What we can promise on a first event",
+        "subcopy": "We are new, and we build the way we would want to be treated — honestly, and with care for the room. Four things we can promise now, and will be held to.",
+        "cards": [
+          {
+            "title": "A genuinely curated floor",
+            "description": "Every house is reviewed before a place is offered. We would rather show fewer houses, well, than fill a hall — the curation is the product."
+          },
+          {
+            "title": "Introductions by consent, never lists",
+            "description": "We do not sell or share couple or guest lists. You receive the details of people who ask to be introduced — consent-based, privacy-respecting, and the only kind of introduction worth having."
+          },
+          {
+            "title": "The craft, respected",
+            "description": "We present your work on its own terms — the taste, the detail, the story — without overselling and without invented acclaim."
+          },
+          {
+            "title": "An honest post-event account",
+            "description": "You receive a plain account of who attended, how the room responded, and the introductions you were given — reported as measured, including where it falls short of what we hoped."
+          }
+        ]
+      },
+      {
+        "kind": "cta",
+        "eyebrow": "Founding Season · 2027",
+        "heading": "Request an invitation",
+        "subcopy": "Founding-season placements are limited and offered by review. Tell us about your house — your work, your story, and what you would like to present — and we will be in touch about being featured. We reply within one business day.",
+        "ctaLabel": "Request an invitation",
+        "secondaryCtaLabel": "Our approach"
+      }
+    ]
+  },
+  "live-entertainment": {
+    "slug": "live-entertainment",
+    "heroImage": "/images/live-entertainment.jpg",
+    "hero": {
+      "eyebrow": "Live Entertainment & Shows · Founding Season 2027",
+      "headline": "The night the room came to see.",
+      "subcopy": "Utkrisht Alliance curates and produces live entertainment — music, comedy and stage productions presented to a discerning audience, with a stage for the talent who create the moment and a platform for the brands who host it. For our founding season, a small first circle of artists, productions and sponsors is invited to join the bill.",
+      "footnote": "A limited number of founding placements for the 2027 season."
+    },
+    "sections": [
+      {
+        "kind": "checklist",
+        "eyebrow": "The Invitation",
+        "icon": "Music",
+        "heading": "A production, not a booking",
+        "subcopy": "A great night is composed, not assembled. We build the room, set the tone and hold the standard, so the performance lands with the audience it was made for — and the talent and sponsors behind it are shown at their best.",
+        "points": [
+          "A curated audience, present by registration and review",
+          "A stage for talent, and a considered platform for the brands who host the night",
+          "Editorial and social coverage produced around the performance",
+          "Introductions between talent, sponsors and partners — only where both sides consent"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "Who We Present",
+        "icon": "Music",
+        "heading": "The talent and productions we bring to the stage",
+        "subcopy": "A curated bill, selected by review rather than open call, so that every act belongs beside the next.",
+        "ctaLabel": "Ask about the bill",
+        "footnote": "Placement is by selection. Participation terms are shared on enquiry.",
+        "cards": [
+          {
+            "icon": "Music",
+            "title": "Music & Live Performance",
+            "description": "Singers, musicians and live acts, presented in a setting built for the performance rather than the crowd.",
+            "bullets": [
+              "A staged, well-produced performance slot",
+              "Sound, lighting and run-of-show handled",
+              "Coverage of the set for your channels"
+            ]
+          },
+          {
+            "icon": "Drama",
+            "title": "Comedy & Variety",
+            "description": "Comedians and variety performers, hosted for an audience that came to be entertained, not processed.",
+            "bullets": [
+              "A curated room and considered billing",
+              "A host and run-of-show built around you",
+              "Introductions to promoters and partners"
+            ]
+          },
+          {
+            "icon": "Sparkles",
+            "title": "Cultural & Stage Productions",
+            "description": "Theatrical, cultural and showcase productions presented to a discerning, unhurried audience.",
+            "bullets": [
+              "A stage and production support",
+              "Programme and narrative framing",
+              "Editorial coverage of the production"
+            ]
+          },
+          {
+            "icon": "Mic",
+            "title": "Headline Acts & Hosts",
+            "description": "The names that anchor a night — headline performers and hosts who set the tone for the room.",
+            "bullets": [
+              "A headline slot and billing",
+              "Considered introduction and framing",
+              "A performer presented, never oversold"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "split",
+        "eyebrow": "The Room",
+        "icon": "Users",
+        "heading": "Quality of the room over quantity",
+        "subcopy": "We are a new platform, so we will not quote you an audience figure we have not yet earned. What we will tell you is who we are building the room for, and how we protect it — because a performance is only as good as the room it lands in.",
+        "points": [
+          "A discerning audience of high-net-worth guests, lifestyle creators and invited guests",
+          "Present by registration and review, not open sale — a room that came to watch, not to be processed",
+          "An audience that values the performance, the setting and the night as a whole",
+          "We do not sell or share the guest list; sponsors and partners receive only the details of those who opt in",
+          "A first-season room, kept deliberately considered so the performance is seen, not merely attended"
+        ]
+      },
+      {
+        "kind": "cards",
+        "eyebrow": "The Formats",
+        "icon": "Presentation",
+        "heading": "How the night is built",
+        "subcopy": "Every show is produced to the room and the bill. These are the forms it most often takes — combined and tailored to the night.",
+        "footnote": "Participation is by enquiry, and founding-season places are limited.",
+        "cards": [
+          {
+            "icon": "Mic",
+            "title": "The Headline Show",
+            "description": "A full production built around a headline act — staged, produced and hosted end to end."
+          },
+          {
+            "icon": "Music",
+            "title": "The Showcase Set",
+            "description": "A curated slot within a larger evening — a considered platform for emerging and established talent."
+          },
+          {
+            "icon": "Handshake",
+            "title": "Sponsorship & Hosting",
+            "description": "A considered presence for a brand hosting the night — named association, hospitality and opt-in introductions."
+          }
+        ],
+        "included": {
+          "title": "Included with every placement",
+          "items": [
+            "Full production — sound, lighting and run-of-show",
+            "Editorial and social coverage of the performance",
+            "Consent-based introductions between talent, sponsors and partners",
+            "A curated, reviewed audience for the night"
+          ]
+        }
+      },
+      {
+        "kind": "commitments",
+        "eyebrow": "What We Commit To",
+        "icon": "ShieldCheck",
+        "heading": "What we can promise on a first season",
+        "subcopy": "We are new, and we build the way we would want to be treated — honestly, and with care for the room. Four things we can promise now, and will be held to.",
+        "cards": [
+          {
+            "title": "A genuinely curated bill",
+            "description": "Every act is reviewed before a slot is offered. We would rather present fewer performances, well, than fill a programme — the curation is the product."
+          },
+          {
+            "title": "Talent, presented properly",
+            "description": "We produce the night to a single standard, so talent is shown at its best — not squeezed into a slot and left to fend for itself."
+          },
+          {
+            "title": "Introductions by consent",
+            "description": "We connect talent, sponsors and partners only where both sides opt in. No lists sold, no access handed over."
+          },
+          {
+            "title": "An honest post-event account",
+            "description": "You receive a plain account of who attended, how the room responded, and the introductions made — reported as measured, including where it falls short of what we hoped."
+          }
+        ]
+      },
+      {
+        "kind": "cta",
+        "eyebrow": "Founding Season · 2027",
+        "heading": "Request an invitation",
+        "subcopy": "Founding-season placements are limited and offered by review. Tell us who you are — an artist, a production or a sponsor — and what you would like to bring to the night, and we will be in touch. We reply within one business day.",
         "ctaLabel": "Request an invitation",
         "secondaryCtaLabel": "Our approach"
       }

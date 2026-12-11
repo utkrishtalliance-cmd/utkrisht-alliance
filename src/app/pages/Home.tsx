@@ -62,9 +62,39 @@ export function Home() {
     },
     {
       title: "Travel & Leisure",
-      description: "Curated showcases for luxury travel, resorts and hospitality houses",
+      description: "Luxury travel, resorts, hospitality and fine-dining houses",
       image: "/images/travel-leisure.jpg",
       to: "/travel-leisure",
+    },
+    {
+      title: "Watches & Jewellery",
+      description: "Fine watchmaking and jewellery maisons, met in private viewings",
+      image: "/images/watches-jewellery.jpg",
+      to: "/watches-jewellery",
+    },
+    {
+      title: "Luxury Automotive",
+      description: "Marques, supercars and heritage classics, experienced up close",
+      image: "/images/luxury-automotive.jpg",
+      to: "/luxury-automotive",
+    },
+    {
+      title: "Wellness & Longevity",
+      description: "Luxury spas, longevity and wellbeing houses, experienced in person",
+      image: "/images/wellness-longevity.jpg",
+      to: "/wellness-longevity",
+    },
+    {
+      title: "Weddings",
+      description: "The finest wedding houses — venues, planners, décor and catering",
+      image: "/images/weddings.jpg",
+      to: "/weddings",
+    },
+    {
+      title: "Live Entertainment & Shows",
+      description: "Music, comedy and stage productions for a discerning audience",
+      image: "/images/live-entertainment.jpg",
+      to: "/live-entertainment",
     },
     {
       title: "Invite-Only Networking Events",

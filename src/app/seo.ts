@@ -165,7 +165,32 @@ const PAGE_META: Record<string, Meta> = {
   "/travel-leisure": {
     title: "Travel & Leisure — Utkrisht Alliance",
     description:
-      "Curated showcases for luxury travel and hospitality houses — resorts, hotels, cruise and private aviation, and bespoke travel — presented to a mix of high-net-worth travellers and lifestyle creators.",
+      "Curated showcases for luxury travel, hospitality and gastronomy houses — resorts, hotels, cruise, private aviation, bespoke travel and fine dining — presented to high-net-worth travellers and lifestyle creators.",
+  },
+  "/watches-jewellery": {
+    title: "Watches & Jewellery — Utkrisht Alliance",
+    description:
+      "Curated salons for fine watchmaking and jewellery maisons — timepieces, high jewellery and rare stones, presented in private viewings to collectors and creators.",
+  },
+  "/luxury-automotive": {
+    title: "Luxury Automotive — Utkrisht Alliance",
+    description:
+      "Curated showcases for luxury and performance marques — reveals, static displays and drive experiences for high-net-worth buyers and lifestyle creators.",
+  },
+  "/wellness-longevity": {
+    title: "Wellness & Longevity — Utkrisht Alliance",
+    description:
+      "Curated showcases for luxury wellness, longevity and aesthetic houses — spas, clinics, movement and nutrition brands, experienced by a discerning audience.",
+  },
+  "/weddings": {
+    title: "Weddings — Utkrisht Alliance",
+    description:
+      "A curated luxury wedding showcase — venues, planners, designers, florists and caterers, presented to couples and families planning a celebration without compromise.",
+  },
+  "/live-entertainment": {
+    title: "Live Entertainment & Shows — Utkrisht Alliance",
+    description:
+      "Curated live entertainment — music, comedy and stage productions for a discerning audience, with a platform for talent and the brands who host the night.",
   },
   "/privacy": {
     title: "Privacy Policy — Utkrisht Alliance",

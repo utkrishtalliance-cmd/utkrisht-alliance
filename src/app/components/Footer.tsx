@@ -78,6 +78,21 @@ export function Footer() {
               <Link to="/travel-leisure" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                 Travel &amp; Leisure
               </Link>
+              <Link to="/watches-jewellery" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
+                Watches &amp; Jewellery
+              </Link>
+              <Link to="/luxury-automotive" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
+                Luxury Automotive
+              </Link>
+              <Link to="/wellness-longevity" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
+                Wellness &amp; Longevity
+              </Link>
+              <Link to="/weddings" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
+                Weddings
+              </Link>
+              <Link to="/live-entertainment" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
+                Live Entertainment &amp; Shows
+              </Link>
               {SHOW_NETWORKING && (
                 <Link to="/networking-events" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                   Invite-Only Networking

@@ -45,6 +45,11 @@ const VALID_INTERESTS = [
   "whisky-spirits",
   "beauty-grooming",
   "travel-leisure",
+  "watches-jewellery",
+  "luxury-automotive",
+  "wellness-longevity",
+  "weddings",
+  "live-entertainment",
   "influencer-roster",
   "brand-strategy-consulting",
   "experiential-events",
@@ -71,6 +76,11 @@ const SUBJECT_PREFIX: Record<string, string> = {
   "whisky-spirits": "WHISKY & SPIRITS",
   "beauty-grooming": "BEAUTY & GROOMING",
   "travel-leisure": "TRAVEL & LEISURE",
+  "watches-jewellery": "WATCHES & JEWELLERY",
+  "luxury-automotive": "LUXURY AUTOMOTIVE",
+  "wellness-longevity": "WELLNESS & LONGEVITY",
+  "weddings": "WEDDINGS",
+  "live-entertainment": "LIVE ENTERTAINMENT",
   "influencer-roster": "INFLUENCER ROSTER",
 };
 
@@ -303,6 +313,11 @@ export function Contact() {
                     <option value="whisky-spirits">Whisky &amp; Spirits Salons</option>
                     <option value="beauty-grooming">Beauty &amp; Grooming</option>
                     <option value="travel-leisure">Travel &amp; Leisure</option>
+                    <option value="watches-jewellery">Watches &amp; Jewellery</option>
+                    <option value="luxury-automotive">Luxury Automotive</option>
+                    <option value="wellness-longevity">Wellness &amp; Longevity</option>
+                    <option value="weddings">Weddings</option>
+                    <option value="live-entertainment">Live Entertainment &amp; Shows</option>
                     <option value="influencer-roster">Influencer Roster (for brands)</option>
                     <option value="brand-strategy-consulting">Brand Strategy &amp; Consulting</option>
                     <option value="experiential-events">Experiential Events</option>
