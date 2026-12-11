@@ -6,9 +6,9 @@
 // When false: the "Media" nav link is hidden and /media redirects to home.
 export const SHOW_MEDIA_PAGE = false;
 
-// Public phone number — temporarily hidden across the footer and Contact page.
-// Flip to `true` to show the number again (markup is kept in place).
-export const SHOW_PHONE = false;
+// Public phone number — shown in the footer and on the Contact page.
+// Flip to `false` to hide it again (markup is kept in place).
+export const SHOW_PHONE = true;
 
 // Invite-Only Networking segment — temporarily removed. When false: hidden from
 // the home grid, footer, Signature Experiences page and Contact dropdown, and

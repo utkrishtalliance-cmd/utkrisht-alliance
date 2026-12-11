@@ -463,10 +463,10 @@ export function Contact() {
                     <div>
                       <h3 className="text-lg mb-2">Phone</h3>
                       <a
-                        href="tel:+16399160639"
+                        href="tel:+18777700321"
                         className="text-gray-400 hover:text-[#c7a468] transition-colors"
                       >
-                        +1 (639) 916-0639
+                        1-877-770-0321
                       </a>
                       <p className="text-gray-500 text-sm mt-2">
                         Monday - Friday: 9:00 AM - 6:00 PM EST
