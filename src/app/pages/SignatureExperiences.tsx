@@ -271,6 +271,36 @@ export function SignatureExperiences() {
         </div>
       </section>
 
+      {/* Not limited to the above — bespoke enquiry */}
+      <section className="py-16 bg-[#141B2B] border-y border-[#c7a468]/30">
+        <div className="container mx-auto px-6 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="max-w-2xl mx-auto"
+          >
+            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-3">
+              Beyond the above
+            </p>
+            <h2 className="text-2xl md:text-4xl mb-4">Don't see your Jalsa?</h2>
+            <p className="text-gray-400 mb-8">
+              The experiences above are where we begin, not the limit of what we
+              create. If you have an event or celebration in mind that isn't
+              listed here, tell us — we would be glad to help you bring it to life.
+            </p>
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 px-8 py-3 border border-[#c7a468] text-[#c7a468] hover:bg-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider"
+            >
+              Tell us your idea
+              <ArrowRight size={16} />
+            </Link>
+          </motion.div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="py-24 bg-[#0A0F1A]">
         <div className="container mx-auto px-6 text-center">
