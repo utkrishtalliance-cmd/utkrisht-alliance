@@ -11,6 +11,7 @@ import { Media } from "./pages/Media";
 import { Insights } from "./pages/Insights";
 import { InsightArticle } from "./pages/InsightArticle";
 import { Contact } from "./pages/Contact";
+import { RequestRoster } from "./pages/RequestRoster";
 import { Creators } from "./pages/Creators";
 import { ArtsArchitecture } from "./pages/ArtsArchitecture";
 import { Privacy } from "./pages/Privacy";
@@ -65,6 +66,7 @@ export const router = createBrowserRouter([
       { path: "weddings", element: <SegmentPage content={SEGMENTS["weddings"]} /> },
       { path: "live-entertainment", element: <SegmentPage content={SEGMENTS["live-entertainment"]} /> },
       { path: "contact", Component: Contact },
+      { path: "request-roster", Component: RequestRoster },
       { path: "privacy", Component: Privacy },
       { path: "terms", Component: Terms },
     ],

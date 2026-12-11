@@ -215,7 +215,7 @@ export function Partner() {
                 Exhibitor enquiry
               </Link>
               <Link
-                to="/contact?interest=influencer-roster"
+                to="/request-roster"
                 className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
               >
                 Request influencer roster

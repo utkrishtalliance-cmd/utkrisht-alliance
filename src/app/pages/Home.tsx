@@ -324,7 +324,7 @@ export function Home() {
               </p>
             </div>
             <Link
-              to="/contact?interest=influencer-roster"
+              to="/request-roster"
               className="flex-shrink-0 px-8 py-4 bg-[#c7a468] text-black hover:bg-white transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2 whitespace-nowrap"
             >
               Request the Roster

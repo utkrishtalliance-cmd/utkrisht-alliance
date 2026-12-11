@@ -38,7 +38,7 @@ export function Footer() {
               <Link to="/partner" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                 Partner With Us
               </Link>
-              <Link to="/contact?interest=influencer-roster" className="text-[#c7a468] hover:text-white text-sm transition-colors">
+              <Link to="/request-roster" className="text-[#c7a468] hover:text-white text-sm transition-colors">
                 Request Influencer Roster
               </Link>
               <Link to="/insights" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">

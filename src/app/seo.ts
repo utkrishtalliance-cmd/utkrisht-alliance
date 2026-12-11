@@ -127,6 +127,11 @@ const PAGE_META: Record<string, Meta> = {
     description:
       "Get in touch with Utkrisht Alliance to discuss partnerships, exhibiting, or bringing your brand to our founding season.",
   },
+  "/request-roster": {
+    title: "Request the Roster — Utkrisht Alliance",
+    description:
+      "Brands and agencies: request the Utkrisht Alliance influencer and creator roster, curated to your category. Tell us about your brand and campaign and we'll send the roster that fits.",
+  },
   "/brand-showcases": {
     title: "Brand Showcases — Utkrisht Alliance",
     description:

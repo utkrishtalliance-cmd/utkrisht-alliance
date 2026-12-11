@@ -162,7 +162,7 @@ export function Navigation() {
               )
             )}
             <Link
-              to="/contact?interest=influencer-roster"
+              to="/request-roster"
               className="whitespace-nowrap text-sm uppercase tracking-wider border border-[#c7a468] text-[#c7a468] px-4 py-2 transition-colors hover:bg-[#c7a468] hover:text-black"
             >
               Influencer Roster
@@ -216,7 +216,7 @@ export function Navigation() {
                   )
                 )}
                 <Link
-                  to="/contact?interest=influencer-roster"
+                  to="/request-roster"
                   className="mt-2 border border-[#c7a468] text-[#c7a468] px-4 py-3 text-sm uppercase tracking-wider text-center transition-colors hover:bg-[#c7a468] hover:text-black"
                 >
                   Influencer Roster
