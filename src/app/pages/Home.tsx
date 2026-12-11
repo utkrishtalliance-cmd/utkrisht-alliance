@@ -289,6 +289,23 @@ export function Home() {
               </motion.div>
             ))}
           </div>
+
+          {/* Not limited to the above — bespoke enquiry */}
+          <div className="max-w-2xl mx-auto text-center mt-16">
+            <h3 className="text-2xl md:text-3xl mb-3">Don't see your Jalsa?</h3>
+            <p className="text-gray-400 mb-6">
+              These are where we begin, not the limit of what we create. If you
+              have an event or celebration in mind that isn't listed here, tell
+              us — we would be glad to help you bring it to life.
+            </p>
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 text-sm uppercase tracking-wider text-[#c7a468] border-b border-[#c7a468]/50 pb-1 hover:border-[#c7a468] transition-colors"
+            >
+              Tell us your idea
+              <ArrowRight size={14} />
+            </Link>
+          </div>
         </div>
       </section>
 
