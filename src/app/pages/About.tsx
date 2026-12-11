@@ -242,6 +242,74 @@ export function About() {
           </div>
         </div>
       </section>
+
+      {/* Leadership — women-led */}
+      <section className="py-24 bg-[#0A0F1A]">
+        <div className="container mx-auto px-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-16 max-w-3xl mx-auto"
+          >
+            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
+              Women-led
+            </p>
+            <h2 className="text-4xl md:text-6xl mb-6">Leadership</h2>
+            <p className="text-gray-300 text-lg leading-relaxed">
+              Utkrisht Alliance is founded, built and run by women — hands-on
+              across the house, from the first brief to the final night.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-14 max-w-6xl mx-auto">
+            {[
+              {
+                initials: "ST",
+                name: "Sunanda Talwar",
+                title: "Founder & CEO",
+                bio: "Sunanda is the founder of Utkrisht Alliance and the vision behind the house. She set out to build a different kind of luxury platform — one where culture, craft and commerce meet in the same room — and she holds the standard the brand is named for. From the properties the Alliance owns to the partners it chooses, the direction runs through her. She leads strategy, sets the bar for every room the house creates, and stays close to the work from first brief to final night.",
+              },
+              {
+                initials: "PT",
+                name: "Prachi Talwar",
+                title: "Head of Brands & Partnerships",
+                bio: "Prachi leads brands and partnerships, and is the first person most of our partners meet. Brands, agencies, creators and venues reach the Alliance through her. She builds the relationships that fill each room — pairing the right partners with the right moment — and carries them from first conversation to signed collaboration. Relationship-first and hands-on, she makes sure every partner is looked after and every placement is the right fit.",
+              },
+              {
+                initials: "RT",
+                name: "Ria Talwar",
+                title: "Head of Marketing",
+                bio: "Ria leads marketing — the brand's voice, presence and reach. She runs social media and advertising across the house's channels, shaping how each experience is seen, shared and remembered. From campaign to content to the stories that follow a night, she makes sure the work travels far beyond the room, and keeps the brand consistent, current and unmistakably Utkrisht across every platform.",
+              },
+            ].map((leader, index) => (
+              <motion.div
+                key={leader.name}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+              >
+                {/* Portrait placeholder (gold monogram) — swap this block for
+                    <ImageWithFallback src="/images/team-sunanda.jpg" alt={leader.name}
+                    className="w-40 h-40 mx-auto mb-6 rounded-full object-cover border border-[#c7a468]/40" />
+                    when the real photos arrive. */}
+                <div className="w-40 h-40 mx-auto mb-6 rounded-full border border-[#c7a468]/40 bg-[#141B2B] flex items-center justify-center">
+                  <span className="font-display text-5xl text-[#c7a468]">
+                    {leader.initials}
+                  </span>
+                </div>
+                <h3 className="text-2xl text-center mb-1">{leader.name}</h3>
+                <p className="text-sm uppercase tracking-wider text-[#c7a468] text-center mb-5">
+                  {leader.title}
+                </p>
+                <p className="text-gray-400 leading-relaxed">{leader.bio}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
