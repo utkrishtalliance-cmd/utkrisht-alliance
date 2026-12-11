@@ -64,7 +64,9 @@ export function About() {
                 <p>
                   Utkrisht Alliance was founded to close the gap between luxury
                   brands and the audiences that matter — a young media and events
-                  house, built to be a trusted partner in the premium space.
+                  house, built to be a trusted partner in the premium space. The
+                  name says it plainly: an alliance — brands, creators, producers
+                  and partners, brought together in one room.
                 </p>
                 <p>
                   We create and own the rooms where global luxury is lived —
@@ -104,7 +106,8 @@ export function About() {
             <h2 className="text-4xl md:text-6xl mb-6">Leadership</h2>
             <p className="text-gray-300 text-lg leading-relaxed">
               Utkrisht Alliance is founded, built and run by women — hands-on
-              across the house, from the first brief to the final night.
+              across the house, and backed by a network of producers, creatives
+              and partners, from the first brief to the final night.
             </p>
           </motion.div>
 
