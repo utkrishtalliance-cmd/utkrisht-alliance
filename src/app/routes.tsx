@@ -16,6 +16,7 @@ import { Creators } from "./pages/Creators";
 import { ArtsArchitecture } from "./pages/ArtsArchitecture";
 import { Privacy } from "./pages/Privacy";
 import { Terms } from "./pages/Terms";
+import { Brand } from "./pages/Brand";
 import { SignatureExperiences } from "./pages/SignatureExperiences";
 import { ServiceDetail } from "./components/ServiceDetail";
 import { LicensingFranchising } from "./pages/LicensingFranchising";
@@ -69,6 +70,7 @@ export const router = createBrowserRouter([
       { path: "request-roster", Component: RequestRoster },
       { path: "privacy", Component: Privacy },
       { path: "terms", Component: Terms },
+      { path: "brand", Component: Brand },
     ],
   },
 ]);

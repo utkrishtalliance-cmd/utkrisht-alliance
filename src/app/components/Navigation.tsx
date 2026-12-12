@@ -17,8 +17,8 @@ const NAV: NavItem[] = [
     label: "About",
     children: [
       { to: "/about", label: "About Us" },
-      { to: "/approach", label: "How We Work" },
-      { to: "/creators", label: "Creators" },
+      { to: "/approach", label: "Approach" },
+      { to: "/insights", label: "Insights" },
       { to: "/careers", label: "Careers" },
       ...(SHOW_MEDIA_PAGE ? [{ to: "/media", label: "Media" }] : []),
     ],
@@ -54,8 +54,14 @@ const NAV: NavItem[] = [
     ],
   },
   { to: "/events", label: "Events" },
-  { to: "/partner", label: "Partner" },
+  { to: "/creators", label: "Creators" },
   { to: "/contact", label: "Contact" },
+];
+
+// Highlighted calls to action, shown after the main links.
+const CTAS: NavChild[] = [
+  { to: "/partner", label: "Partner With Us" },
+  { to: "/request-roster", label: "Influencer Roster" },
 ];
 
 export function Navigation() {
@@ -110,8 +116,8 @@ export function Navigation() {
       }`}
     >
       <div className="container mx-auto px-6">
-        <div className="flex items-center justify-between">
-          <Link to="/" aria-label="Utkrisht Alliance — home" className="inline-flex items-center">
+        <div className="flex items-center justify-between gap-6">
+          <Link to="/" aria-label="Utkrisht Alliance — home" className="inline-flex items-center shrink-0">
             <img
               src="/utkrisht-logo-wide.png"
               alt="Utkrisht Alliance"
@@ -120,7 +126,7 @@ export function Navigation() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-7">
+          <div className="hidden xl:flex items-center gap-7">
             {NAV.map((item) =>
               item.children ? (
                 <div key={item.label} className="relative group">
@@ -161,18 +167,21 @@ export function Navigation() {
                 </Link>
               )
             )}
-            <Link
-              to="/request-roster"
-              className="whitespace-nowrap text-sm uppercase tracking-wider border border-[#c7a468] text-[#c7a468] px-4 py-2 transition-colors hover:bg-[#c7a468] hover:text-black"
-            >
-              Influencer Roster
-            </Link>
+            {CTAS.map((c) => (
+              <Link
+                key={c.to}
+                to={c.to}
+                className="whitespace-nowrap text-xs xl:text-sm uppercase tracking-wide xl:tracking-wider border border-[#c7a468] text-[#c7a468] px-3 xl:px-4 py-2 transition-colors hover:bg-[#c7a468] hover:text-black"
+              >
+                {c.label}
+              </Link>
+            ))}
           </div>
 
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden text-white text-sm uppercase tracking-wider border border-white/40 px-4 py-2 transition-colors hover:border-[#c7a468] hover:text-[#c7a468]"
+            className="xl:hidden text-white text-sm uppercase tracking-wider border border-white/40 px-4 py-2 transition-colors hover:border-[#c7a468] hover:text-[#c7a468]"
             aria-expanded={isOpen}
           >
             {isOpen ? "Close" : "Menu"}
@@ -188,7 +197,7 @@ export function Navigation() {
               // Instant exit: the nav background turns transparent on close,
               // so an animated exit would overlap the hero text.
               exit={{ opacity: 0, height: 0, transition: { duration: 0 } }}
-              className="lg:hidden overflow-hidden"
+              className="xl:hidden overflow-hidden"
             >
               <div className="flex flex-col gap-5 pt-6 pb-4">
                 {NAV.map((item) =>
@@ -215,12 +224,15 @@ export function Navigation() {
                     </Link>
                   )
                 )}
-                <Link
-                  to="/request-roster"
-                  className="mt-2 border border-[#c7a468] text-[#c7a468] px-4 py-3 text-sm uppercase tracking-wider text-center transition-colors hover:bg-[#c7a468] hover:text-black"
-                >
-                  Influencer Roster
-                </Link>
+                {CTAS.map((c, i) => (
+                  <Link
+                    key={c.to}
+                    to={c.to}
+                    className={`${i === 0 ? "mt-2 " : ""}border border-[#c7a468] text-[#c7a468] px-4 py-3 text-sm uppercase tracking-wider text-center transition-colors hover:bg-[#c7a468] hover:text-black`}
+                  >
+                    {c.label}
+                  </Link>
+                ))}
               </div>
             </motion.div>
           )}

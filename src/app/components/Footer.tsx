@@ -164,6 +164,9 @@ export function Footer() {
               <Link to="/terms" className="hover:text-[#c7a468] transition-colors">
                 Terms
               </Link>
+              <Link to="/brand" className="hover:text-[#c7a468] transition-colors">
+                Brand
+              </Link>
             </div>
           </div>
           <div className="flex gap-6">

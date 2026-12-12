@@ -202,6 +202,11 @@ const PAGE_META: Record<string, Meta> = {
     description:
       "How Utkrisht Alliance collects, uses and protects the personal information you share with us.",
   },
+  "/brand": {
+    title: "Brand Assets — Utkrisht Alliance",
+    description:
+      "Logos, colours, typography and usage guidelines for designers, press and partners of Utkrisht Alliance.",
+  },
   "/terms": {
     title: "Terms of Use — Utkrisht Alliance",
     description: "The terms governing your use of the Utkrisht Alliance website.",

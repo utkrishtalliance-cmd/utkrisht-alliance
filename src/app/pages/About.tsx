@@ -3,24 +3,29 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 
-const LEADERS = [
-  {
-    initials: "ST",
-    name: "Sunanda Talwar",
-    title: "Founder & CEO",
-    bio: "Sunanda is the founder of Utkrisht Alliance and the vision behind the house. She set out to build a different kind of luxury platform — one where culture, craft and commerce meet in the same room — and she holds the standard the brand is named for. From the properties the Alliance owns to the partners it chooses, the direction runs through her. She leads strategy, sets the bar for every room the house creates, and stays close to the work from first brief to final night.",
-  },
+const FOUNDER = {
+  initials: "ST",
+  name: "Sunanda Talwar",
+  title: "Founder & CEO",
+  lead:
+    "A founder at home in two cultures — building where they meet.",
+  bio: "Born and raised in New Delhi and based in Canada for over a decade, Sunanda founded Utkrisht Alliance to bring together the two worlds she knows best: culture and fashion. An Arts graduate of the University of Delhi with a designer's eye and a lasting love of interiors, she pairs creative instinct with a genuinely international perspective. She has a rare gift for occasion — turning even the smallest gathering into something spectacular and alive. That instinct shapes everything the house creates: rooms where heritage and contemporary luxury meet, considered to the last detail and held to the standard the brand is named for, from the first brief to the final night.",
+};
+
+const PARTNERS = [
   {
     initials: "PT",
+    photo: "/images/team-prachi.webp",
     name: "Prachi Talwar",
     title: "Head of Brands & Partnerships",
-    bio: "Prachi leads brands and partnerships, and is the first person most of our partners meet. Brands, agencies, creators and venues reach the Alliance through her. She builds the relationships that fill each room — pairing the right partners with the right moment — and carries them from first conversation to signed collaboration. Relationship-first and hands-on, she makes sure every partner is looked after and every placement is the right fit.",
+    bio: "Prachi leads brand strategy, client development and partnerships at Utkrisht Alliance. She holds bachelor's and master's degrees in Information Systems from the University of Missouri, and built her corporate career in business intelligence and analytics across the United States and Canada — pairing a head for numbers with a natural ability to connect with people. A content creator herself, she understands both what brands set out to achieve and how creators earn the trust of their audiences, and brings both perspectives to winning new clients and building partnerships around clear business goals.",
   },
   {
     initials: "RT",
+    photo: "/images/team-ria.webp",
     name: "Ria Talwar",
     title: "Head of Marketing",
-    bio: "Ria leads marketing — the brand's voice, presence and reach. She runs social media and advertising across the house's channels, shaping how each experience is seen, shared and remembered. From campaign to content to the stories that follow a night, she makes sure the work travels far beyond the room, and keeps the brand consistent, current and unmistakably Utkrisht across every platform.",
+    bio: "Ria leads marketing at Utkrisht Alliance — the brand's voice, presence and reach. A computer science graduate of the University of Saskatchewan, she found her passion in fashion and design and built it into her own venture: an e-commerce Indian couture label she owns and runs. That blend of analytical training and creative entrepreneurship makes marketing her strongest suit — she knows how to grow an audience and turn attention into lasting presence, and she brings that instinct to every campaign that carries the house's name.",
   },
 ];
 
@@ -81,59 +86,99 @@ export function About() {
         </div>
       </section>
 
-      {/* Image divider */}
-      <section className="relative h-[50vh]">
-        <ImageWithFallback
-          src="/images/photo-1762765685348-4bced247d12c.jpg"
-          alt="An Utkrisht Alliance room"
-          className="w-full h-full object-cover"
-        />
-      </section>
-
-      {/* Leadership */}
+      {/* Leadership — founder feature + partners */}
       <section className="py-24 bg-[#0A0F1A]">
         <div className="container mx-auto px-6">
+          {/* Founder feature */}
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 lg:gap-16 items-center mb-24">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+            >
+              <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">
+                Our Founder
+              </p>
+              <h2 className="text-4xl md:text-5xl mb-2">{FOUNDER.name}</h2>
+              <p className="font-display italic text-xl text-[#c7a468] mb-8">
+                {FOUNDER.title}
+              </p>
+              <p className="text-gray-200 text-xl leading-relaxed mb-6">
+                {FOUNDER.lead}
+              </p>
+              <p className="text-gray-400 leading-relaxed">{FOUNDER.bio}</p>
+            </motion.div>
+
+            {/* Founder portrait (4:5 frame). */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.1 }}
+              className="md:order-last"
+            >
+              <div className="relative aspect-[4/5] border border-[#c7a468]/30 overflow-hidden">
+                <ImageWithFallback
+                  src="/images/team-sunanda.webp"
+                  alt={FOUNDER.name}
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Women-led divider */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="text-center mb-16 max-w-3xl mx-auto"
+            className="max-w-5xl mx-auto text-center mb-16"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
-              Women-led
-            </p>
-            <h2 className="text-4xl md:text-6xl mb-6">Leadership</h2>
-            <p className="text-gray-300 text-lg leading-relaxed">
-              Utkrisht Alliance is founded, built and run by women — hands-on
-              across the house, and backed by a network of producers, creatives
-              and partners, from the first brief to the final night.
+            <div className="flex items-center justify-center gap-6 mb-4">
+              <span className="h-px w-12 bg-zinc-700" />
+              <span className="font-display text-2xl uppercase tracking-[0.25em]">
+                Women-led
+              </span>
+              <span className="h-px w-12 bg-zinc-700" />
+            </div>
+            <p className="text-gray-400 max-w-2xl mx-auto">
+              Founded, built and run by women — backed by a network of producers,
+              creatives and partners, from the first brief to the final night.
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-14 max-w-6xl mx-auto">
-            {LEADERS.map((leader, index) => (
+          {/* Partners */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 max-w-5xl mx-auto">
+            {PARTNERS.map((partner, index) => (
               <motion.div
-                key={leader.name}
+                key={partner.name}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
               >
-                {/* Portrait placeholder (gold monogram) — swap this block for
-                    <ImageWithFallback src="/images/team-sunanda.jpg" alt={leader.name}
-                    className="w-40 h-40 mx-auto mb-6 rounded-full object-cover border border-[#c7a468]/40" />
-                    when the real photos arrive. */}
-                <div className="w-40 h-40 mx-auto mb-6 rounded-full border border-[#c7a468]/40 bg-[#141B2B] flex items-center justify-center">
-                  <span className="font-display text-5xl text-[#c7a468]">
-                    {leader.initials}
-                  </span>
+                {/* 4:5 portrait frame. Add a `photo: "/images/team-<name>.webp"`
+                    to a partner to show their headshot; empty shows the monogram. */}
+                <div className="relative aspect-[4/5] border border-[#c7a468]/30 bg-[#141B2B] overflow-hidden flex items-center justify-center mb-6">
+                  {partner.photo ? (
+                    <ImageWithFallback
+                      src={partner.photo}
+                      alt={partner.name}
+                      className="w-full h-full object-cover object-top"
+                    />
+                  ) : (
+                    <span className="font-display text-7xl text-[#c7a468]">
+                      {partner.initials}
+                    </span>
+                  )}
                 </div>
-                <h3 className="text-2xl text-center mb-1">{leader.name}</h3>
-                <p className="text-sm uppercase tracking-wider text-[#c7a468] text-center mb-5">
-                  {leader.title}
+                <h3 className="text-2xl mb-1">{partner.name}</h3>
+                <p className="font-display italic text-lg text-[#c7a468] mb-4">
+                  {partner.title}
                 </p>
-                <p className="text-gray-400 leading-relaxed">{leader.bio}</p>
+                <p className="text-gray-400 leading-relaxed">{partner.bio}</p>
               </motion.div>
             ))}
           </div>

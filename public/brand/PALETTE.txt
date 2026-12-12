@@ -1,0 +1,10 @@
+Utkrisht Alliance: colour palette
+Midnight Navy   #0A0F1A   RGB 10,15,26
+Alliance Gold   #C7A468   RGB 199,164,104
+Gold highlight  #F5C570   RGB 245,197,112
+Gold shade      #C49142   RGB 196,145,66
+White           #FFFFFF
+Slate grey      #9CA3AF   RGB 156,163,175
+Logo gradient: #C49142 > #F5C570 > #C49142
+Fonts: Bodoni Moda (display), PT Sans (text). Tagline: Excellence. Jalsa. Impact.
+Full guidelines: https://utkrishtalliance.com/brand
