@@ -25,7 +25,7 @@ const PARTNERS = [
     photo: "/images/team-ria.webp",
     name: "Ria Talwar",
     title: "Head of Marketing",
-    bio: "Ria leads marketing at Utkrisht Alliance — the brand's voice, presence and reach. A computer science graduate of the University of Saskatchewan, she found her passion in fashion and design and built it into her own venture: an e-commerce Indian couture label she owns and runs. That blend of analytical training and creative entrepreneurship makes marketing her strongest suit — she knows how to grow an audience and turn attention into lasting presence, and she brings that instinct to every campaign that carries the house's name.",
+    bio: "Ria leads marketing at Utkrisht Alliance — the brand's voice, presence and reach. A computer science graduate of the University of Saskatchewan, she pairs that analytical training with a genuine passion for fashion and design. Marketing is her strongest suit: she knows how to grow an audience and turn attention into lasting presence, and she brings that instinct to every campaign that carries the house's name.",
   },
 ];
 
