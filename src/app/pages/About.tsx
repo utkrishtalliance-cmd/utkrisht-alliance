@@ -3,16 +3,16 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 
-const FOUNDER = {
-  initials: "ST",
-  name: "Sunanda Talwar",
-  title: "Founder & CEO",
-  lead:
-    "A founder at home in two cultures — building where they meet.",
-  bio: "Born and raised in New Delhi and based in Canada for over a decade, Sunanda founded Utkrisht Alliance to bring together the two worlds she knows best: culture and fashion. An Arts graduate of the University of Delhi with a designer's eye and a lasting love of interiors, she pairs creative instinct with a genuinely international perspective. She has a rare gift for occasion — turning even the smallest gathering into something spectacular and alive. That instinct shapes everything the house creates: rooms where heritage and contemporary luxury meet, considered to the last detail and held to the standard the brand is named for, from the first brief to the final night.",
-};
-
-const PARTNERS = [
+const LEADERS = [
+  {
+    eyebrow: "Our Founder",
+    initials: "ST",
+    photo: "/images/team-sunanda.webp",
+    name: "Sunanda Talwar",
+    title: "Founder & CEO",
+    lead: "A designer's eye, a host's instinct, and an uncompromising standard.",
+    bio: "Sunanda built Utkrisht Alliance around a simple conviction: the finest brand moments are designed, not advertised. An Arts graduate of the University of Delhi with a designer's eye and a lasting love of interiors, she moves easily between New Delhi, where she grew up, and Canada, where she has built her life for over a decade — and brings both into the rooms the house creates. She has a rare gift for occasion, turning even the smallest gathering into something spectacular and alive. That instinct runs through everything Utkrisht makes: spaces where heritage and contemporary luxury meet, considered to the last detail and held to the standard the brand is named for — from the first brief to the final night.",
+  },
   {
     initials: "PT",
     photo: "/images/team-prachi.webp",
@@ -86,102 +86,123 @@ export function About() {
         </div>
       </section>
 
-      {/* Leadership — founder feature + partners */}
+      {/* Leadership — alternating editorial rows */}
       <section className="py-24 bg-[#0A0F1A]">
         <div className="container mx-auto px-6">
-          {/* Founder feature */}
-          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 lg:gap-16 items-center mb-24">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-            >
-              <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">
-                Our Founder
-              </p>
-              <h2 className="text-4xl md:text-5xl mb-2">{FOUNDER.name}</h2>
-              <p className="font-display italic text-xl text-[#c7a468] mb-8">
-                {FOUNDER.title}
-              </p>
-              <p className="text-gray-200 text-xl leading-relaxed mb-6">
-                {FOUNDER.lead}
-              </p>
-              <p className="text-gray-400 leading-relaxed">{FOUNDER.bio}</p>
-            </motion.div>
-
-            {/* Founder portrait (4:5 frame). */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="md:order-last"
-            >
-              <div className="relative aspect-[4/5] border border-[#c7a468]/30 overflow-hidden">
-                <ImageWithFallback
-                  src="/images/team-sunanda.webp"
-                  alt={FOUNDER.name}
-                  className="w-full h-full object-cover object-top"
-                />
-              </div>
-            </motion.div>
-          </div>
-
-          {/* Women-led divider */}
+          {/* Section intro — women-led folded in, no divider band */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="max-w-5xl mx-auto text-center mb-16"
+            className="max-w-3xl mb-20"
           >
-            <div className="flex items-center justify-center gap-6 mb-4">
-              <span className="h-px w-12 bg-zinc-700" />
-              <span className="font-display text-2xl uppercase tracking-[0.25em]">
-                Women-led
-              </span>
-              <span className="h-px w-12 bg-zinc-700" />
-            </div>
-            <p className="text-gray-400 max-w-2xl mx-auto">
-              Founded, built and run by women — backed by a network of producers,
-              creatives and partners, from the first brief to the final night.
+            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">
+              The people
+            </p>
+            <h2 className="text-4xl md:text-5xl mb-6">The house behind the name</h2>
+            <p className="text-gray-400 text-lg leading-relaxed">
+              Utkrisht Alliance is founded and run by women, backed by a network
+              of producers, creatives and partners — senior people on every
+              project, from the first brief to the final night.
             </p>
           </motion.div>
 
-          {/* Partners */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 max-w-5xl mx-auto">
-            {PARTNERS.map((partner, index) => (
-              <motion.div
-                key={partner.name}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
-              >
-                {/* 4:5 portrait frame. Add a `photo: "/images/team-<name>.webp"`
-                    to a partner to show their headshot; empty shows the monogram. */}
-                <div className="relative aspect-[4/5] border border-[#c7a468]/30 bg-[#141B2B] overflow-hidden flex items-center justify-center mb-6">
-                  {partner.photo ? (
-                    <ImageWithFallback
-                      src={partner.photo}
-                      alt={partner.name}
-                      className="w-full h-full object-cover object-top"
-                    />
-                  ) : (
-                    <span className="font-display text-7xl text-[#c7a468]">
-                      {partner.initials}
-                    </span>
-                  )}
-                </div>
-                <h3 className="text-2xl mb-1">{partner.name}</h3>
-                <p className="font-display italic text-lg text-[#c7a468] mb-4">
-                  {partner.title}
-                </p>
-                <p className="text-gray-400 leading-relaxed">{partner.bio}</p>
-              </motion.div>
-            ))}
+          {/* Leaders — same row rhythm for everyone, image side alternates.
+              4:5 rectangular portrait frame; empty `photo` shows the monogram. */}
+          <div className="max-w-6xl mx-auto space-y-20 lg:space-y-28">
+            {LEADERS.map((leader, index) => {
+              const imageRight = index % 2 === 0;
+              return (
+                <motion.div
+                  key={leader.name}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.6 }}
+                  className="grid md:grid-cols-2 gap-10 lg:gap-16 items-center"
+                >
+                  <div className={imageRight ? "" : "md:order-last"}>
+                    {leader.eyebrow && (
+                      <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">
+                        {leader.eyebrow}
+                      </p>
+                    )}
+                    <h3
+                      className={
+                        leader.lead
+                          ? "text-4xl md:text-5xl mb-2"
+                          : "text-3xl md:text-4xl mb-2"
+                      }
+                    >
+                      {leader.name}
+                    </h3>
+                    <p className="font-display italic text-lg md:text-xl text-[#c7a468] mb-6">
+                      {leader.title}
+                    </p>
+                    {leader.lead && (
+                      <p className="text-gray-200 text-xl leading-relaxed mb-6">
+                        {leader.lead}
+                      </p>
+                    )}
+                    <p className="text-gray-400 leading-relaxed">{leader.bio}</p>
+                  </div>
+
+                  <div
+                    className={
+                      imageRight ? "md:order-last" : "md:order-first"
+                    }
+                  >
+                    <div className="relative aspect-[4/5] border border-[#c7a468]/30 bg-[#141B2B] overflow-hidden flex items-center justify-center">
+                      {leader.photo ? (
+                        <ImageWithFallback
+                          src={leader.photo}
+                          alt={leader.name}
+                          className="w-full h-full object-cover object-top"
+                        />
+                      ) : (
+                        <span className="font-display text-7xl text-[#c7a468]">
+                          {leader.initials}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                </motion.div>
+              );
+            })}
           </div>
+        </div>
+      </section>
+
+      {/* We're hiring */}
+      <section className="py-20 bg-[#141B2B] border-y border-[#c7a468]/25">
+        <div className="container mx-auto px-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="max-w-3xl mx-auto text-center"
+          >
+            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
+              We're expanding
+            </p>
+            <h2 className="text-3xl md:text-5xl mb-5">
+              Come build the house with us
+            </h2>
+            <p className="text-gray-300 text-lg leading-relaxed mb-10">
+              We're growing, and looking for exceptional people to grow with us —
+              across events, brand, creative and production. If that sounds like
+              you, we'd love to hear from you.
+            </p>
+            <a
+              href="mailto:careers@utkrishtalliance.com?subject=Joining%20Utkrisht%20Alliance"
+              className="px-12 py-5 bg-[#c7a468] text-black hover:bg-white transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+            >
+              We're hiring — get in touch
+              <ArrowRight size={16} />
+            </a>
+          </motion.div>
         </div>
       </section>
 
