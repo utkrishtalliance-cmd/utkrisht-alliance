@@ -20,6 +20,47 @@ export interface Insight {
 
 export const insights: Insight[] = [
   {
+    slug: "canada-india-cepa-luxury-bridge",
+    title:
+      "The Canada–India CEPA: A New Bridge for Luxury, and the Role We Intend to Play",
+    excerpt:
+      "Canada and India have concluded a landmark Comprehensive Economic Partnership Agreement, aiming to double trade to CAD 70 billion by 2030. For luxury and lifestyle brands moving between the two markets, the opportunity is real — and it needs a bridge.",
+    category: "Market Analysis",
+    author: "Utkrisht Alliance",
+    date: "December 13, 2026",
+    image: "/images/networking-events.jpg",
+    featured: true,
+    content: [
+      {
+        type: "p",
+        text: "In Ottawa on December 12, 2026, Prime Ministers Narendra Modi and Mark Carney announced the conclusion of a Comprehensive Economic Partnership Agreement (CEPA) between India and Canada — the most significant step in the two countries' economic relationship in a generation. The leaders set a goal of doubling bilateral trade to CAD 70 billion by 2030, and agreed to institutionalise annual summits held alternately in each country.",
+      },
+      {
+        type: "p",
+        text: "The agreement now moves through legal review and ratification, with entry into force expected in 2027. But the direction is set — and for brands that trade on culture, craft and experience rather than commodities, the signal is unmistakable: the corridor between India and Canada is about to get far busier.",
+      },
+      { type: "h2", text: "Why a trade deal matters to luxury" },
+      {
+        type: "p",
+        text: "CEPA is usually read through the lens of tariffs, supply chains and goods. The more interesting story sits one layer up — in brands, talent and taste. Lower barriers, alongside a formal migration and mobility framework, make it easier for Indian maisons, designers, beauty houses and spirits brands to enter Canada, and for Canadian luxury to reach one of the world's fastest-growing affluent markets. Trade agreements open doors. They do not fill the room.",
+      },
+      { type: "h2", text: "The gap CEPA doesn't close" },
+      {
+        type: "p",
+        text: "Market access is not the same as market understanding. An Indian couture house arriving in Toronto, or a Canadian brand courting India's new luxury consumer, faces the same challenge: how to be understood, trusted and desired by an audience that is culturally specific and notoriously resistant to advertising. That is a problem of context, not logistics — and it is precisely the problem a house like ours exists to solve.",
+      },
+      { type: "h2", text: "Where Utkrisht Alliance fits" },
+      {
+        type: "p",
+        text: "We were built at the intersection of two cultures and two markets. As the India–Canada corridor opens, our role is to be the room where brands from each side meet the audiences that matter on the other — through curated showcases, invitation-only experiences, creator partnerships, and the media production that carries each moment outward. For an Indian brand entering Canada, that means a considered introduction to the diaspora and the wider luxury audience, not a cold launch. For a Canadian brand looking toward India, it means a partner who understands the culture, the calendar and the codes.",
+      },
+      {
+        type: "p",
+        text: "CEPA will be measured in billions of dollars of goods. The brands that win the next decade in this corridor will be measured by something harder to quantify — whether they are understood and remembered in a new market. Building those rooms, on both sides of the bridge, is the work we are here to do.",
+      },
+    ],
+  },
+  {
     slug: "luxury-ai-search-aeo-geo",
     title: "Luxury in the Age of AI Search: What AEO and GEO Mean for Your Brand",
     excerpt:
@@ -29,7 +70,6 @@ export const insights: Insight[] = [
     date: "August 18, 2026",
     image:
       "/images/photo-1769509456084-dacd3cde0e20.jpg",
-    featured: true,
     content: [
       {
         type: "p",
