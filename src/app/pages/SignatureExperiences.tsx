@@ -157,7 +157,7 @@ export function SignatureExperiences() {
     },
     {
       icon: Flower2,
-      title: "Weddings",
+      title: "Luxury Weddings",
       description:
         "The finest wedding houses in one room — venues, planners, designers, florists and caterers, presented to couples and families planning a celebration without compromise.",
       features: [

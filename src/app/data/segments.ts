@@ -1705,7 +1705,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "slug": "weddings",
     "heroImage": "/images/weddings.jpg",
     "hero": {
-      "eyebrow": "Weddings · Founding Season 2027",
+      "eyebrow": "Luxury Weddings · Founding Season 2027",
       "headline": "The celebration, composed by the houses who create it.",
       "subcopy": "Utkrisht Alliance brings the finest wedding houses into one room — venues, planners, designers, florists, caterers and the couture and jewellery maisons who dress the day — presented to engaged couples, families and lifestyle creators planning a celebration without compromise, and carried by editorial coverage and consent-based introductions that outlast the evening. For our founding season, a small first circle of houses is invited to be featured.",
       "footnote": "A limited number of founding placements for the 2027 season."

@@ -246,7 +246,7 @@ export function RequestRoster() {
                     <option value="watches-jewellery">Watches &amp; Jewellery</option>
                     <option value="luxury-automotive">Luxury Automotive</option>
                     <option value="wellness-longevity">Wellness &amp; Longevity</option>
-                    <option value="weddings">Weddings</option>
+                    <option value="weddings">Luxury Weddings</option>
                     <option value="live-entertainment">Live Entertainment</option>
                     <option value="food-beverage">Food &amp; Beverage</option>
                     <option value="multiple">Multiple / Not sure</option>

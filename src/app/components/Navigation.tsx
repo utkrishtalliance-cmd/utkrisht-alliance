@@ -49,7 +49,7 @@ const NAV: NavItem[] = [
       { to: "/watches-jewellery", label: "Watches & Jewellery" },
       { to: "/luxury-automotive", label: "Luxury Automotive" },
       { to: "/wellness-longevity", label: "Wellness & Longevity" },
-      { to: "/weddings", label: "Weddings" },
+      { to: "/weddings", label: "Luxury Weddings" },
       { to: "/live-entertainment", label: "Live Entertainment & Shows" },
     ],
   },

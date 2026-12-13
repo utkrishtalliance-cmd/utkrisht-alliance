@@ -88,7 +88,7 @@ export function Footer() {
                 Wellness &amp; Longevity
               </Link>
               <Link to="/weddings" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
-                Weddings
+                Luxury Weddings
               </Link>
               <Link to="/live-entertainment" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                 Live Entertainment &amp; Shows

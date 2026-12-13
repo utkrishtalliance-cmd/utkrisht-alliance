@@ -188,7 +188,7 @@ const PAGE_META: Record<string, Meta> = {
       "Curated showcases for luxury wellness, longevity and aesthetic houses — spas, clinics, movement and nutrition brands, experienced by a discerning audience.",
   },
   "/weddings": {
-    title: "Weddings — Utkrisht Alliance",
+    title: "Luxury Weddings — Utkrisht Alliance",
     description:
       "A curated luxury wedding showcase — venues, planners, designers, florists and caterers, presented to couples and families planning a celebration without compromise.",
   },

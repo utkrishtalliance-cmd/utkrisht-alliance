@@ -79,7 +79,7 @@ const SUBJECT_PREFIX: Record<string, string> = {
   "watches-jewellery": "WATCHES & JEWELLERY",
   "luxury-automotive": "LUXURY AUTOMOTIVE",
   "wellness-longevity": "WELLNESS & LONGEVITY",
-  "weddings": "WEDDINGS",
+  "weddings": "LUXURY WEDDINGS",
   "live-entertainment": "LIVE ENTERTAINMENT",
   "influencer-roster": "INFLUENCER ROSTER",
 };
@@ -316,7 +316,7 @@ export function Contact() {
                     <option value="watches-jewellery">Watches &amp; Jewellery</option>
                     <option value="luxury-automotive">Luxury Automotive</option>
                     <option value="wellness-longevity">Wellness &amp; Longevity</option>
-                    <option value="weddings">Weddings</option>
+                    <option value="weddings">Luxury Weddings</option>
                     <option value="live-entertainment">Live Entertainment &amp; Shows</option>
                     <option value="influencer-roster">Influencer Roster (for brands)</option>
                     <option value="brand-strategy-consulting">Brand Strategy &amp; Consulting</option>

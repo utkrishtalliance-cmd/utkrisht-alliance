@@ -85,7 +85,7 @@ export function Home() {
       to: "/wellness-longevity",
     },
     {
-      title: "Weddings",
+      title: "Luxury Weddings",
       description: "The finest wedding houses — venues, planners, décor and catering",
       image: "/images/weddings.jpg",
       to: "/weddings",
