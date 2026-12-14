@@ -5,6 +5,7 @@ import { useSearchParams } from "react-router";
 import { WEB3FORMS_ACCESS_KEY, CONTACT_EMAIL } from "../config";
 import { HCaptchaBox, type HCaptchaHandle } from "../components/HCaptchaBox";
 import { SHOW_PHONE, SHOW_NETWORKING } from "../featureFlags";
+import { trackEvent } from "../analytics";
 
 // Builds a pre-filled mailto: link so a lead is never lost, even when the
 // delivery backend isn't configured yet or a submission fails.
@@ -163,6 +164,10 @@ export function Contact() {
         const data = await response.json();
         if (data.success) {
           setStatus("success");
+          trackEvent("contact_form_submit", {
+            interest: formData.interest || "unspecified",
+            method: "web3forms",
+          });
           setFormData({
             name: "",
             email: "",
@@ -182,6 +187,10 @@ export function Contact() {
 
     // No backend configured yet, or delivery failed: open the visitor's email
     // app with the inquiry pre-filled so the lead is never silently lost.
+    trackEvent("contact_form_submit", {
+      interest: formData.interest || "unspecified",
+      method: "mailto",
+    });
     window.location.href = buildMailtoHref(formData);
     setStatus("fallback");
     resetCaptcha();

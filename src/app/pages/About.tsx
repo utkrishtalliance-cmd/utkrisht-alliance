@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { trackEvent } from "../analytics";
 
 const LEADERS = [
   {
@@ -197,6 +198,7 @@ export function About() {
             </p>
             <a
               href="mailto:careers@utkrishtalliance.com?subject=Joining%20Utkrisht%20Alliance"
+              onClick={() => trackEvent("hiring_cta_click")}
               className="px-12 py-5 bg-[#c7a468] text-black hover:bg-white transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
             >
               We're hiring — get in touch

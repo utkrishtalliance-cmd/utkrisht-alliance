@@ -3,6 +3,7 @@ import { Camera, Sparkles, Calendar, Users, Send } from "lucide-react";
 import { useRef, useState } from "react";
 import { WEB3FORMS_ACCESS_KEY, CONTACT_EMAIL } from "../config";
 import { HCaptchaBox, type HCaptchaHandle } from "../components/HCaptchaBox";
+import { trackEvent } from "../analytics";
 
 type CreatorForm = {
   name: string;
@@ -146,6 +147,10 @@ export function Creators() {
         const data = await response.json();
         if (data.success) {
           setStatus("success");
+          trackEvent("creator_application_submit", {
+            platform: formData.platform || "unspecified",
+            method: "web3forms",
+          });
           setFormData(EMPTY);
           resetCaptcha();
           return;
@@ -156,6 +161,10 @@ export function Creators() {
       }
     }
 
+    trackEvent("creator_application_submit", {
+      platform: formData.platform || "unspecified",
+      method: "mailto",
+    });
     window.location.href = buildMailtoHref(formData);
     setStatus("fallback");
     resetCaptcha();
