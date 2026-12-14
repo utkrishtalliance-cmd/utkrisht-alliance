@@ -58,8 +58,9 @@ export function About() {
       {/* Our Story */}
       <section className="py-24">
         <div className="container mx-auto px-6">
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-6xl mx-auto">
             <motion.div
+              className="max-w-3xl"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -90,6 +91,7 @@ export function About() {
       {/* Leadership — alternating editorial rows */}
       <section className="py-24 bg-[#0A0F1A]">
         <div className="container mx-auto px-6">
+          <div className="max-w-6xl mx-auto">
           {/* Section intro — women-led folded in, no divider band */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -111,7 +113,7 @@ export function About() {
 
           {/* Leaders — same row rhythm for everyone, image side alternates.
               4:5 rectangular portrait frame; empty `photo` shows the monogram. */}
-          <div className="max-w-6xl mx-auto space-y-20 lg:space-y-28">
+          <div className="space-y-20 lg:space-y-28">
             {LEADERS.map((leader, index) => {
               const imageRight = index % 2 === 0;
               return (
@@ -171,6 +173,7 @@ export function About() {
                 </motion.div>
               );
             })}
+          </div>
           </div>
         </div>
       </section>
