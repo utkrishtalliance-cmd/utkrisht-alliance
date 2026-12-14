@@ -95,6 +95,10 @@ export const insights: Insight[] = [
         type: "p",
         text: "In a private dinner, a preview or a curated showcase, personalization happens in the room, through details: who is seated together, what is served, which piece is placed in front of which guest. Nothing is tracked and nothing is announced. The guest simply feels considered. Context is shared willingly, in conversation, rather than collected in the background, which is why the experience format tends to build trust faster than any digital touchpoint.",
       },
+      {
+        type: "p",
+        text: "There is also a cultural dimension. Expectations around privacy, formality and gifting differ between markets and between generations of the same family. A gesture that reads as thoughtful in one setting can read as presumptuous in another. Brands working across borders need people who understand those codes, not just a single global template applied everywhere.",
+      },
       { type: "h2", text: "What should luxury brands do next?" },
       {
         type: "p",
