@@ -61,6 +61,56 @@ export const insights: Insight[] = [
     ],
   },
   {
+    slug: "luxury-clienteling-personalization-without-intrusion",
+    title:
+      "How Can Luxury Brands Personalize the Client Experience Without Feeling Intrusive?",
+    excerpt:
+      "Personalization is now expected at the top of the market, but the line between attentive and invasive is thin. How modern clienteling earns trust, and why the best personalization is felt rather than announced.",
+    category: "Client Experience",
+    author: "Utkrisht Alliance",
+    date: "December 14, 2026",
+    image: "/images/photo-1758633854736-8973bcd84dd1.jpg",
+    content: [
+      {
+        type: "p",
+        text: "Personalization used to mean a salesperson who remembered your name and your preferred size. Today, data can tell a brand far more than any salesperson ever knew, and that is exactly where luxury gets into trouble. Knowing a great deal about a client is easy. Using that knowledge in a way the client welcomes is the craft.",
+      },
+      { type: "h2", text: "What is clienteling in luxury, and why does it matter again?" },
+      {
+        type: "p",
+        text: "Clienteling is the practice of building a long-term, individual relationship with a client, rather than treating each purchase as a separate transaction. It matters again because high-end buyers can find almost any product anywhere. What they cannot easily find is being known: a house that remembers a milestone, understands a taste, and brings the right thing to them before they ask.",
+      },
+      { type: "h2", text: "Where does personalization cross the line into intrusion?" },
+      {
+        type: "p",
+        text: "Personalization becomes intrusive when the client can see the machinery. A message that quotes a browsing history, an offer that arrives moments after a private conversation, a recommendation that reveals how much the brand has tracked: each of these tells the client they are being processed. Discretion is a core luxury value, and affluent clients, who guard their privacy closely, notice when it is ignored.",
+      },
+      { type: "h2", text: "How do the best houses personalize with discretion?" },
+      {
+        type: "p",
+        text: "They let people lead and let data support. The strongest clienteling still rests on a human relationship, with technology working quietly behind it to keep notes accurate, timing considerate and follow-ups relevant. They also ask. A client who is invited to share a preference, and sees it honored, experiences personalization as respect. A client whose preferences are silently inferred experiences it as surveillance.",
+      },
+      { type: "h2", text: "Why do live experiences make personalization easier?" },
+      {
+        type: "p",
+        text: "In a private dinner, a preview or a curated showcase, personalization happens in the room, through details: who is seated together, what is served, which piece is placed in front of which guest. Nothing is tracked and nothing is announced. The guest simply feels considered. Context is shared willingly, in conversation, rather than collected in the background, which is why the experience format tends to build trust faster than any digital touchpoint.",
+      },
+      {
+        type: "p",
+        text: "There is also a cultural dimension. Expectations around privacy, formality and gifting differ between markets and between generations of the same family. A gesture that reads as thoughtful in one setting can read as presumptuous in another. Brands working across borders need people who understand those codes, not just a single global template applied everywhere.",
+      },
+      { type: "h2", text: "What should luxury brands do next?" },
+      {
+        type: "p",
+        text: "Start by deciding what the brand will never do with client information, and make that rule as visible internally as any growth target. Then invest in the people who hold the relationships, and give them tools that help them remember rather than tools that tell them what to say. Finally, treat every event, launch and gathering as a chance to learn through conversation, not extraction.",
+      },
+      {
+        type: "p",
+        text: "At Utkrisht Alliance, this is how we approach the rooms we build: small, considered and designed around the people in them. As a new house working between India and Canada, we are focused on helping brands meet audiences in settings where being known is felt in the details, and where trust is earned in person before it is ever measured.",
+      },
+    ],
+  },
+  {
     slug: "luxury-ai-search-aeo-geo",
     title: "Luxury in the Age of AI Search: What AEO and GEO Mean for Your Brand",
     excerpt:
