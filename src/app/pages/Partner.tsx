@@ -65,7 +65,7 @@ export function Partner() {
             variants={{ hidden: {}, show: { transition: { staggerChildren: 0.1, delayChildren: 0.05 } } }}
             className="max-w-4xl mx-auto text-center"
           >
-            <motion.p variants={rise} className="text-xs md:text-sm uppercase tracking-[0.4em] text-[#c7a468] mb-8">
+            <motion.p variants={rise} className="u-eyebrow md:text-sm mb-8">
               Founding Season · 2027
             </motion.p>
             <motion.h1 variants={rise} className="text-5xl md:text-7xl mb-8">

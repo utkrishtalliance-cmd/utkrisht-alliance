@@ -32,7 +32,7 @@ export function InsightArticle() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
             >
-              <div className="text-sm text-[#c7a468] uppercase tracking-wider mb-4">
+              <div className="u-eyebrow text-sm mb-4">
                 {article.category}
               </div>
               <GoldRule className="mb-6" />

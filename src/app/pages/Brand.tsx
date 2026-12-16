@@ -168,7 +168,7 @@ export function Brand() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto text-center"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">Brand Kit</p>
+            <p className="u-eyebrow mb-5">Brand Kit</p>
             <GoldRule center className="mb-6" />
             <h1 className="text-5xl md:text-7xl mb-6">Brand Assets</h1>
             <p className="text-gray-400 text-lg leading-relaxed mb-8">

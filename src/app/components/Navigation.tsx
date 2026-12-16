@@ -203,7 +203,7 @@ export function Navigation() {
                 {NAV.map((item) =>
                   item.children ? (
                     <div key={item.label}>
-                      <p className="text-xs uppercase tracking-[0.25em] text-[#c7a468] mb-3">
+                      <p className="u-eyebrow mb-3">
                         {item.label}
                       </p>
                       <div className="flex flex-col gap-3 pl-4 border-l border-zinc-800">

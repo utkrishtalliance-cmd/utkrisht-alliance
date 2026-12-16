@@ -43,7 +43,7 @@ export function About() {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
+            <p className="u-eyebrow mb-4">
               A women-led luxury house · Toronto
             </p>
             <h1 className="text-5xl md:text-7xl mb-8">Who We Are</h1>
@@ -90,7 +90,7 @@ export function About() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mb-20"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">
+            <p className="u-eyebrow mb-5">
               The people
             </p>
             <h2 className="text-4xl md:text-5xl mb-6">The house behind the name</h2>
@@ -117,7 +117,7 @@ export function About() {
                 >
                   <div className={imageRight ? "" : "md:order-last"}>
                     {leader.eyebrow && (
-                      <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">
+                      <p className="u-eyebrow mb-5">
                         {leader.eyebrow}
                       </p>
                     )}
@@ -178,7 +178,7 @@ export function About() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto text-center"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
+            <p className="u-eyebrow mb-4">
               We're expanding
             </p>
             <h2 className="text-3xl md:text-5xl mb-5">
@@ -205,7 +205,7 @@ export function About() {
         <div className="container mx-auto px-6 relative">
           <div className="max-w-5xl mx-auto">
             <GoldRule center className="mb-8" />
-            <p className="text-center text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-16 md:mb-20">
+            <p className="u-eyebrow text-center mb-16 md:mb-20">
               What we stand for
             </p>
 

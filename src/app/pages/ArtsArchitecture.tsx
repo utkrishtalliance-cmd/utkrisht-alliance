@@ -165,7 +165,7 @@ function SectionHeading({ eyebrow, icon: Icon, heading, subcopy }: SectionHeadin
       className="text-center mb-16"
     >
       <GoldRule center className="mb-6" />
-      <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+      <p className="u-eyebrow md:text-sm mb-6">
         {eyebrow}
       </p>
       <div className="inline-flex items-center justify-center w-20 h-20 mb-6 border border-zinc-700 rounded-full">
@@ -201,7 +201,7 @@ export function ArtsArchitecture() {
             className="flex flex-col items-center gap-4 mb-8"
           >
             <GoldRule immediate />
-            <span className="text-xs md:text-sm tracking-[0.35em] uppercase text-[#c7a468]">
+            <span className="u-eyebrow md:text-sm">
               Arts &amp; Architecture · Founding Season 2027
             </span>
           </motion.div>
@@ -345,7 +345,7 @@ export function ArtsArchitecture() {
               transition={{ duration: 0.6 }}
             >
               <GoldRule className="mb-6" />
-              <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+              <p className="u-eyebrow md:text-sm mb-6">
                 The Room
               </p>
               <div className="inline-flex items-center justify-center w-20 h-20 mb-6 border border-zinc-700 rounded-full">
@@ -485,7 +485,7 @@ export function ArtsArchitecture() {
             transition={{ duration: 0.6 }}
           >
             <GoldRule center className="mb-6" />
-            <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+            <p className="u-eyebrow md:text-sm mb-6">
               Founding Season · 2027
             </p>
             <h2 className="text-4xl md:text-5xl mb-6">Request an invitation</h2>
