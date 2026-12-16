@@ -94,9 +94,9 @@ export function About() {
             </p>
             <h2 className="text-4xl md:text-5xl mb-6">The house behind the name</h2>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Utkrisht Alliance is founded and run by women, backed by a network
-              of producers, creatives and partners — senior people on every
-              project, from the first brief to the final night.
+              Utkrisht Alliance is founded and led by women, working alongside a
+              wider team of producers, creatives and partners — senior people on
+              every project, from the first brief to the final night.
             </p>
           </motion.div>
 
