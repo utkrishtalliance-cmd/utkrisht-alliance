@@ -129,11 +129,9 @@ export function Careers() {
             </p>
             <a
               href={`mailto:${APPLY_EMAIL}?subject=Careers%20%E2%80%94%20application`}
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Apply
-              <ArrowRight size={16} />
-            </a>
+              Apply            </a>
             <p className="text-gray-500 text-sm mt-8">{APPLY_EMAIL}</p>
           </motion.div>
         </div>

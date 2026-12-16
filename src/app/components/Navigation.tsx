@@ -151,7 +151,7 @@ export function Navigation() {
                         <Link
                           key={child.to}
                           to={child.to}
-                          className={`block whitespace-nowrap px-5 py-2.5 text-sm uppercase tracking-wider transition-colors hover:text-[#c7a468] hover:bg-white/5 ${
+                          className={`block whitespace-nowrap px-5 py-2.5 text-sm uppercase tracking-wider transition-colors hover:bg-[#c7a468] hover:text-black ${
                             isActive(child.to) ? "text-[#c7a468]" : "text-gray-400"
                           }`}
                         >

@@ -412,7 +412,7 @@ export function Brand() {
           </p>
           <Link
             to="/contact"
-            className="inline-block border border-[#c7a468] text-[#c7a468] px-7 py-3 text-sm uppercase tracking-wider transition-colors hover:bg-[#c7a468] hover:text-black"
+            className="u-btn u-btn--outline"
           >
             Contact us
           </Link>

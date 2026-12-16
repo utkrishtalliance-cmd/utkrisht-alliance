@@ -412,7 +412,7 @@ export function Creators() {
                 <button
                   type="submit"
                   disabled={status === "submitting"}
-                  className="w-full px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="u-btn u-btn--primary u-btn--no-chevron w-full disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   {status === "submitting" ? "Submitting..." : "Apply to Join"}
                   <Send size={16} />

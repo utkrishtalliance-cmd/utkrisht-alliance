@@ -192,11 +192,9 @@ export function About() {
             <a
               href="mailto:careers@utkrishtalliance.com?subject=Joining%20Utkrisht%20Alliance"
               onClick={() => trackEvent("hiring_cta_click")}
-              className="px-12 py-5 bg-[#c7a468] text-black hover:bg-white transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              We're hiring — get in touch
-              <ArrowRight size={16} />
-            </a>
+              We're hiring — get in touch            </a>
           </motion.div>
         </div>
       </section>
@@ -282,14 +280,12 @@ export function About() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/partner"
-                className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+                className="u-btn u-btn--primary"
               >
-                Partner with us
-                <ArrowRight size={16} />
-              </Link>
+                Partner with us              </Link>
               <Link
                 to="/contact"
-                className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+                className="u-btn u-btn--outline"
               >
                 Get in touch
               </Link>

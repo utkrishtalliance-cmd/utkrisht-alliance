@@ -114,11 +114,9 @@ export function Approach() {
             </p>
             <Link
               to="/contact"
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Begin the Conversation
-              <ArrowRight size={16} />
-            </Link>
+              Begin the Conversation            </Link>
           </motion.div>
         </div>
       </section>

@@ -291,11 +291,9 @@ export function LicensingFranchising() {
               </ul>
               <Link
                 to="/contact"
-                className="mt-10 px-10 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+                className="u-btn u-btn--primary mt-10"
               >
-                Enquire about licensing &amp; franchising
-                <ArrowRight size={16} />
-              </Link>
+                Enquire about licensing &amp; franchising              </Link>
             </motion.div>
 
             <motion.div
@@ -383,11 +381,9 @@ export function LicensingFranchising() {
             </p>
             <Link
               to="/contact"
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Get In Touch
-              <ArrowRight size={16} />
-            </Link>
+              Get In Touch            </Link>
           </motion.div>
         </div>
       </section>

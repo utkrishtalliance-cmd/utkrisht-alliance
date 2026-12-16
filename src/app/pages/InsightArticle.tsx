@@ -83,7 +83,7 @@ export function InsightArticle() {
               </p>
               <Link
                 to="/partner"
-                className="inline-flex items-center gap-2 px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider"
+                className="u-btn u-btn--primary"
               >
                 Partner With Us
               </Link>

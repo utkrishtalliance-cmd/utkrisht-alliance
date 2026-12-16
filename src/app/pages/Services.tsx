@@ -239,11 +239,9 @@ export function Services() {
             </p>
             <Link
               to="/contact"
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Get In Touch
-              <ArrowRight size={16} />
-            </Link>
+              Get In Touch            </Link>
           </motion.div>
         </div>
       </section>

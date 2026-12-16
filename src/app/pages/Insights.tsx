@@ -136,11 +136,9 @@ export function Insights() {
 
                 <Link
                   to={`/insights/${featured.slug}`}
-                  className="inline-flex items-center gap-2 px-8 py-3 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider"
+                  className="u-btn u-btn--primary"
                 >
-                  Read Article
-                  <ArrowRight size={16} />
-                </Link>
+                  Read Article                </Link>
               </div>
             </motion.div>
           </div>
@@ -233,7 +231,7 @@ export function Insights() {
               <button
                 type="submit"
                 disabled={subStatus === "submitting"}
-                className="px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider disabled:opacity-60 disabled:cursor-not-allowed"
+                className="u-btn u-btn--primary u-btn--no-chevron disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {subStatus === "submitting" ? "Subscribing..." : "Subscribe"}
               </button>

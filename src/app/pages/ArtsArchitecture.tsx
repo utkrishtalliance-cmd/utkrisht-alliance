@@ -239,14 +239,12 @@ export function ArtsArchitecture() {
           >
             <Link
               to="/contact?interest=arts-architecture"
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Request an invitation
-              <ArrowRight size={16} />
-            </Link>
+              Request an invitation            </Link>
             <Link
               to="/partner"
-              className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+              className="u-btn u-btn--outline"
             >
               Our approach
             </Link>
@@ -500,14 +498,12 @@ export function ArtsArchitecture() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/contact?interest=arts-architecture"
-                className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+                className="u-btn u-btn--primary"
               >
-                Request an invitation
-                <ArrowRight size={16} />
-              </Link>
+                Request an invitation              </Link>
               <Link
                 to="/partner"
-                className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+                className="u-btn u-btn--outline"
               >
                 Our approach
               </Link>

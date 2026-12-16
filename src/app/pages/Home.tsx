@@ -157,7 +157,7 @@ export function Home() {
         >
           <motion.p
             variants={rise}
-            className="text-xs md:text-sm tracking-[0.4em] uppercase text-[#c7a468] mb-10"
+            className="u-eyebrow text-xs md:text-sm mb-10"
           >
             Founding Season · 2027
           </motion.p>
@@ -194,33 +194,16 @@ export function Home() {
           >
             {SHOW_EXPLORE_WORK ? (
               <>
-                <Link
-                  to="/media"
-                  className="group px-9 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-[0.15em] inline-flex items-center justify-center gap-2"
-                >
+                <Link to="/media" className="u-btn u-btn--primary">
                   Explore Our Work
-                  <ArrowRight
-                    size={16}
-                    className="transition-transform duration-300 group-hover:translate-x-1"
-                  />
                 </Link>
-                <Link
-                  to="/partner"
-                  className="px-9 py-4 border border-white/80 text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-[0.15em] inline-flex items-center justify-center"
-                >
+                <Link to="/partner" className="u-btn u-btn--outline">
                   Partner With Us
                 </Link>
               </>
             ) : (
-              <Link
-                to="/partner"
-                className="group px-9 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-[0.15em] inline-flex items-center justify-center gap-2"
-              >
+              <Link to="/partner" className="u-btn u-btn--primary">
                 Partner With Us
-                <ArrowRight
-                  size={16}
-                  className="transition-transform duration-300 group-hover:translate-x-1"
-                />
               </Link>
             )}
           </motion.div>
@@ -259,10 +242,9 @@ export function Home() {
             </p>
             <Link
               to="/signature-experiences"
-              className="mt-6 inline-flex items-center gap-2 text-sm uppercase tracking-wider text-[#c7a468] hover:text-[#e6d0a1] transition-colors"
+              className="u-btn u-btn--outline mt-6"
             >
               View all Signature Experiences
-              <ArrowRight size={14} />
             </Link>
           </motion.div>
 
@@ -332,7 +314,7 @@ export function Home() {
         <div className="container mx-auto px-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-8 max-w-5xl mx-auto text-center md:text-left">
             <div>
-              <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-3">
+              <p className="u-eyebrow mb-3">
                 For Brands
               </p>
               <h2 className="text-2xl md:text-4xl mb-3">Our influencer &amp; creator roster</h2>
@@ -343,10 +325,9 @@ export function Home() {
             </div>
             <Link
               to="/request-roster"
-              className="flex-shrink-0 px-8 py-4 bg-[#c7a468] text-black hover:bg-white transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2 whitespace-nowrap"
+              className="u-btn u-btn--primary flex-shrink-0"
             >
               Request the Roster
-              <ArrowRight size={16} />
             </Link>
           </div>
         </div>
@@ -493,7 +474,7 @@ export function Home() {
             className="max-w-3xl mx-auto"
           >
             <GoldRule center className="mb-6" />
-            <span className="text-xs tracking-[0.3em] uppercase text-[#c7a468]">
+            <span className="u-eyebrow">
               Founding Season · 2027
             </span>
             <h2 className="text-4xl md:text-6xl mt-4 mb-6">Get in at the founding</h2>
@@ -507,12 +488,8 @@ export function Home() {
               It's the ground floor, and the best seat we'll ever offer. If you want
               your brand in these rooms from the very first, this is the moment.
             </p>
-            <Link
-              to="/partner"
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
-            >
+            <Link to="/partner" className="u-btn u-btn--primary">
               Become a Founding Partner
-              <ArrowRight size={16} />
             </Link>
           </motion.div>
         </div>

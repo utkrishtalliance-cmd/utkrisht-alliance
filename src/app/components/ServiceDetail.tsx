@@ -80,11 +80,9 @@ export function ServiceDetail() {
               </ul>
               <Link
                 to="/contact"
-                className="mt-10 px-10 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+                className="u-btn u-btn--primary mt-10"
               >
-                Discuss this service
-                <ArrowRight size={16} />
-              </Link>
+                Discuss this service              </Link>
             </motion.div>
           </div>
         </div>
