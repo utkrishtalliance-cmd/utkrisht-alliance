@@ -143,9 +143,8 @@ export function Home() {
     <div className="min-h-screen">
       {/* Hero — editorial maison: type is the statement, no stock photo */}
       <section className="relative min-h-screen flex justify-center [align-items:safe_center] overflow-hidden pt-32 pb-16">
-        {/* soft gold light + film grain, so the navy reads as a surface */}
+        {/* soft gold light cast behind the headline (grain is site-wide) */}
         <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold" />
-        <div aria-hidden className="pointer-events-none absolute inset-0 u-grain-bg" />
 
         <motion.div
           initial="hidden"
@@ -280,9 +279,14 @@ export function Home() {
                 <ImageWithFallback
                   src={exp.image}
                   alt={exp.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-[800ms] ease-out group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F1A] via-[#0A0F1A]/50 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F1A] via-[#0A0F1A]/40 to-transparent transition-all duration-500 group-hover:via-[#0A0F1A]/60" />
+                {/* gold frame draws on hover */}
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute inset-4 border border-[#c7a468]/0 transition-colors duration-500 group-hover:border-[#c7a468]/60"
+                />
                 {exp.to && (
                   <Link
                     to={exp.to}
@@ -290,11 +294,11 @@ export function Home() {
                     className="absolute inset-0 z-10"
                   />
                 )}
-                <div className="absolute bottom-0 left-0 right-0 p-8">
-                  <h3 className="text-2xl mb-2">{exp.title}</h3>
+                <div className="absolute bottom-0 left-0 right-0 p-8 transition-transform duration-500 group-hover:-translate-y-1">
+                  <h3 className="font-display text-2xl md:text-3xl mb-2">{exp.title}</h3>
                   <p className="text-gray-300 text-sm">{exp.description}</p>
                   {exp.to && (
-                    <span className="mt-3 inline-flex items-center gap-1 text-xs uppercase tracking-wider text-[#c7a468]">
+                    <span className="mt-3 inline-flex items-center gap-1 text-xs uppercase tracking-wider text-[#c7a468] opacity-0 -translate-y-1 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0">
                       Explore
                       <ArrowRight size={12} />
                     </span>

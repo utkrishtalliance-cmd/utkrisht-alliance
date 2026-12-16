@@ -95,7 +95,7 @@ export function Navigation() {
   }, [isOpen]);
 
   const linkClass = (active: boolean) =>
-    `whitespace-nowrap text-sm uppercase tracking-wider transition-colors hover:text-[#c7a468] ${
+    `link-underline whitespace-nowrap text-sm uppercase tracking-wider transition-colors hover:text-[#c7a468] ${
       active ? "text-[#c7a468]" : "text-gray-400"
     }`;
 

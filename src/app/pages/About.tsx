@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { GoldRule } from "../components/GoldRule";
 import { trackEvent } from "../analytics";
 
 const LEADERS = [
@@ -200,21 +201,17 @@ export function About() {
         </div>
       </section>
 
-      {/* What we stand for */}
-      <section className="py-24">
-        <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto">
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="text-3xl md:text-5xl mb-14 text-center"
-            >
+      {/* What we stand for — signature statement */}
+      <section className="relative py-28 md:py-36 overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
+          <div className="max-w-5xl mx-auto">
+            <GoldRule center className="mb-8" />
+            <p className="text-center text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-16 md:mb-20">
               What we stand for
-            </motion.h2>
+            </p>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-14">
+            <div className="space-y-12 md:space-y-16">
               {[
                 {
                   word: "Excellence",
@@ -234,14 +231,18 @@ export function About() {
               ].map((item, index) => (
                 <motion.div
                   key={item.word}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  className="border-t border-zinc-800 pt-6"
+                  transition={{ duration: 0.7, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                  className="grid md:grid-cols-2 md:items-baseline gap-3 md:gap-12 border-t border-zinc-800/80 pt-8 md:pt-10"
                 >
-                  <h3 className="text-2xl mb-3 text-[#c7a468]">{item.word}</h3>
-                  <p className="text-gray-400 leading-relaxed">{item.gloss}</p>
+                  <h3 className="font-display text-6xl md:text-8xl leading-[0.9] text-[#c7a468]">
+                    {item.word}
+                  </h3>
+                  <p className="text-gray-300 text-lg md:text-xl leading-relaxed md:pb-2">
+                    {item.gloss}
+                  </p>
                 </motion.div>
               ))}
             </div>
@@ -251,7 +252,7 @@ export function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="text-gray-300 text-lg leading-relaxed text-center max-w-3xl mx-auto"
+              className="text-gray-300 text-lg leading-relaxed text-center max-w-3xl mx-auto mt-20 md:mt-24"
             >
               We're a young house and selective by design — senior people on every
               project, and the whole of it under one roof: strategy, the room, the
