@@ -2,7 +2,15 @@ import { Link } from "react-router";
 import { motion } from "motion/react";
 import { ArrowRight, Globe, Users, Building2, Briefcase } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { GoldRule } from "../components/GoldRule";
 import { SHOW_NETWORKING } from "../featureFlags";
+
+// Shared "expensive" easing + rise, used to stagger the hero in on load.
+const EASE = [0.22, 1, 0.36, 1] as const;
+const rise = {
+  hidden: { opacity: 0, y: 28 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.8, ease: EASE } },
+};
 
 // Toggle for the hero's "Explore Our Work" button. Kept OFF until we have real
 // work to showcase as a new business. Flip to `true` to restore the original
@@ -133,70 +141,73 @@ export function Home() {
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section */}
+      {/* Hero — editorial maison: type is the statement, no stock photo */}
       <section className="relative min-h-screen flex justify-center [align-items:safe_center] overflow-hidden pt-32 pb-16">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0A0F1A] via-[#0A0F1A]/80 to-[#0A0F1A] z-10" />
-        <div className="absolute inset-0">
-          <ImageWithFallback
-            src="/images/photo-1773745060497-4cc1df774c72.jpg"
-            alt="Luxury venue"
-            className="w-full h-full object-cover opacity-30"
-          />
-        </div>
-        
-        <div className="container mx-auto px-6 z-20 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="flex flex-col items-center gap-4 mb-8"
-          >
-            <span className="h-px w-14 bg-[#c7a468]" />
-            <span className="text-xs md:text-sm tracking-[0.35em] uppercase text-[#c7a468]">
-              Founding Season · 2027
-            </span>
-          </motion.div>
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="text-5xl md:text-7xl lg:text-8xl mb-6 tracking-tight"
-          >
-            Curating the Rooms
-            <br />
-            Where Luxury Lives
-          </motion.h1>
-          
+        {/* soft gold light + film grain, so the navy reads as a surface */}
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold" />
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-grain-bg" />
+
+        <motion.div
+          initial="hidden"
+          animate="show"
+          variants={{
+            hidden: {},
+            show: { transition: { staggerChildren: 0.12, delayChildren: 0.1 } },
+          }}
+          className="container mx-auto px-6 z-20 text-center"
+        >
           <motion.p
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-lg md:text-xl text-gray-300 mb-12 max-w-3xl mx-auto"
+            variants={rise}
+            className="text-xs md:text-sm tracking-[0.4em] uppercase text-[#c7a468] mb-10"
+          >
+            Founding Season · 2027
+          </motion.p>
+
+          <h1 className="text-6xl md:text-8xl lg:text-9xl leading-[0.95] tracking-tight mb-10">
+            <motion.span variants={rise} className="block">
+              Curating the Rooms
+            </motion.span>
+            <motion.span
+              variants={rise}
+              className="block italic text-[#e6d0a1]"
+            >
+              Where Luxury Lives
+            </motion.span>
+          </h1>
+
+          <motion.div variants={rise} className="mb-10 flex justify-center">
+            <GoldRule immediate delay={0.55} />
+          </motion.div>
+
+          <motion.p
+            variants={rise}
+            className="text-lg md:text-xl text-gray-300/90 mb-12 max-w-2xl mx-auto leading-relaxed"
           >
             A media &amp; events house that builds and owns its rooms — the
             curated experiences where luxury brands meet the discerning,
             high-value audiences advertising can't reach. Toronto-made, where
-            excellence meets <span className="text-[#e6d0a1]">jalsa</span>.
+            excellence meets <span className="italic text-[#e6d0a1]">jalsa</span>.
           </motion.p>
 
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4 }}
+            variants={rise}
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             {SHOW_EXPLORE_WORK ? (
               <>
                 <Link
                   to="/media"
-                  className="px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+                  className="group px-9 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-[0.15em] inline-flex items-center justify-center gap-2"
                 >
                   Explore Our Work
-                  <ArrowRight size={16} />
+                  <ArrowRight
+                    size={16}
+                    className="transition-transform duration-300 group-hover:translate-x-1"
+                  />
                 </Link>
                 <Link
                   to="/partner"
-                  className="px-8 py-4 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+                  className="px-9 py-4 border border-white/80 text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-[0.15em] inline-flex items-center justify-center"
                 >
                   Partner With Us
                 </Link>
@@ -204,14 +215,17 @@ export function Home() {
             ) : (
               <Link
                 to="/partner"
-                className="px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+                className="group px-9 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-[0.15em] inline-flex items-center justify-center gap-2"
               >
                 Partner With Us
-                <ArrowRight size={16} />
+                <ArrowRight
+                  size={16}
+                  className="transition-transform duration-300 group-hover:translate-x-1"
+                />
               </Link>
             )}
           </motion.div>
-        </div>
+        </motion.div>
       </section>
 
       {/* Services Strip */}
@@ -238,7 +252,7 @@ export function Home() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Signature Experiences</h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
               Our owned event properties — each a curated room built around an
@@ -344,7 +358,7 @@ export function Home() {
             transition={{ duration: 0.6 }}
             className="text-center mb-14"
           >
-            <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Who We Partner With</h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
               We work with luxury and lifestyle brands whose audiences are
@@ -391,7 +405,7 @@ export function Home() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
-            <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Why Utkrisht Alliance</h2>
           </motion.div>
 
@@ -426,7 +440,7 @@ export function Home() {
             transition={{ duration: 0.6 }}
             className="text-center mb-14"
           >
-            <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">How We Work</h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
               A disciplined path from first conversation to measurable impact.
@@ -474,7 +488,7 @@ export function Home() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto"
           >
-            <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule center className="mb-6" />
             <span className="text-xs tracking-[0.3em] uppercase text-[#c7a468]">
               Founding Season · 2027
             </span>
