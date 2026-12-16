@@ -114,7 +114,7 @@ export function LicensingFranchising() {
               <ArrowLeft size={14} />
               All Services
             </Link>
-            <p className="text-sm uppercase tracking-[0.2em] text-[#c7a468] mb-6">
+            <p className="u-eyebrow text-sm mb-6">
               Global Brand Licensing &amp; Franchising
             </p>
             <GoldRule className="mb-6" />
@@ -192,7 +192,7 @@ export function LicensingFranchising() {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="p-10 border border-zinc-800 flex flex-col"
               >
-                <p className="text-xs uppercase tracking-[0.2em] text-[#c7a468] mb-3">
+                <p className="u-eyebrow mb-3">
                   {lane.lead}
                 </p>
                 <h3 className="text-2xl md:text-3xl mb-6">{lane.heading}</h3>

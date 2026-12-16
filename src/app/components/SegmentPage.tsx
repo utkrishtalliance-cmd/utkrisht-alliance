@@ -167,7 +167,7 @@ function SectionHeading({
     <motion.div {...fadeUp} className="text-center mb-16">
       <GoldRule center className="mb-6" />
       {eyebrow && (
-        <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+        <p className="u-eyebrow md:text-sm mb-6">
           {eyebrow}
         </p>
       )}
@@ -318,7 +318,7 @@ function Section({
         >
           <GoldRule className="mb-6" />
           {section.eyebrow && (
-            <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+            <p className="u-eyebrow md:text-sm mb-6">
               {section.eyebrow}
             </p>
           )}
@@ -396,7 +396,7 @@ function Section({
       <motion.div {...fadeUp} className="text-center">
         <GoldRule center className="mb-6" />
         {section.eyebrow && (
-          <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+          <p className="u-eyebrow md:text-sm mb-6">
             {section.eyebrow}
           </p>
         )}
@@ -455,7 +455,7 @@ export function SegmentPage({ content }: { content: SegmentContent }) {
           >
             <GoldRule immediate />
             {content.hero.eyebrow && (
-              <span className="text-xs md:text-sm tracking-[0.35em] uppercase text-[#c7a468]">
+              <span className="u-eyebrow md:text-sm">
                 {content.hero.eyebrow}
               </span>
             )}

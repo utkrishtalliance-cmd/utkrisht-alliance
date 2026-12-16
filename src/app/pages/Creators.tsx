@@ -184,7 +184,7 @@ export function Creators() {
             className="max-w-4xl mx-auto text-center"
           >
             <GoldRule center className="mb-6" />
-            <span className="text-xs tracking-[0.3em] uppercase text-[#c7a468]">
+            <span className="u-eyebrow">
               Creators &amp; Influencers
             </span>
             <h1 className="text-5xl md:text-7xl mt-4 mb-8">Create With Us</h1>

@@ -283,7 +283,7 @@ export function SignatureExperiences() {
             transition={{ duration: 0.6 }}
             className="max-w-2xl mx-auto"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-3">
+            <p className="u-eyebrow mb-3">
               Beyond the above
             </p>
             <h2 className="text-2xl md:text-4xl mb-4">Don't see your Jalsa?</h2>

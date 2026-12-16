@@ -39,7 +39,7 @@ export function Approach() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl"
           >
-            <p className="text-sm uppercase tracking-[0.2em] text-[#c7a468] mb-6">
+            <p className="u-eyebrow text-sm mb-6">
               Our Approach
             </p>
             <GoldRule className="mb-6" />

@@ -158,7 +158,7 @@ export function RequestRoster() {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
+            <p className="u-eyebrow mb-4">
               For brands &amp; agencies
             </p>
             <GoldRule center className="mb-6" />
