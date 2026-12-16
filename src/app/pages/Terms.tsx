@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { GoldRule } from "../components/GoldRule";
 
 // Starting-point terms of use for the website. It reinforces the compliance
 // posture used elsewhere on the site: the site is informational, nothing on it
@@ -10,14 +11,16 @@ const LAST_UPDATED = "September 4, 2026";
 export function Terms() {
   return (
     <div className="min-h-screen pt-24">
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto text-center"
           >
+            <GoldRule center className="mb-6" />
             <h1 className="text-5xl md:text-7xl mb-6">Terms of Use</h1>
             <p className="text-gray-500 text-sm uppercase tracking-wider">
               Last updated: {LAST_UPDATED}

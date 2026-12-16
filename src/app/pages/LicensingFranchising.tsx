@@ -9,6 +9,7 @@ import {
   Award,
 } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { GoldRule } from "../components/GoldRule";
 
 // The one page that carries Utkrisht's South-Asian / NRI / India<->world story.
 // Every figure below is third-party market data a partner can verify — no
@@ -97,8 +98,9 @@ export function LicensingFranchising() {
   return (
     <div className="min-h-screen pt-24">
       {/* Hero */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -115,6 +117,7 @@ export function LicensingFranchising() {
             <p className="text-sm uppercase tracking-[0.2em] text-[#c7a468] mb-6">
               Global Brand Licensing &amp; Franchising
             </p>
+            <GoldRule className="mb-6" />
             <h1 className="text-4xl md:text-6xl mb-6">Between India and the world.</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               A two-way bridge for luxury — carrying Indian brands to
@@ -370,6 +373,7 @@ export function LicensingFranchising() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-5xl mb-6">
               Ready to cross the bridge?
             </h2>

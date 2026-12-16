@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { GoldRule } from "../components/GoldRule";
 
 // This page pitches a curated art & design showcase to three audiences —
 // painters, designers, and luxury-home brands. Like the Partner page, it makes
@@ -163,7 +164,7 @@ function SectionHeading({ eyebrow, icon: Icon, heading, subcopy }: SectionHeadin
       transition={{ duration: 0.6 }}
       className="text-center mb-16"
     >
-      <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+      <GoldRule center className="mb-6" />
       <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
         {eyebrow}
       </p>
@@ -199,7 +200,7 @@ export function ArtsArchitecture() {
             transition={{ duration: 0.8 }}
             className="flex flex-col items-center gap-4 mb-8"
           >
-            <span className="h-px w-14 bg-[#c7a468]" />
+            <GoldRule immediate />
             <span className="text-xs md:text-sm tracking-[0.35em] uppercase text-[#c7a468]">
               Arts &amp; Architecture · Founding Season 2027
             </span>
@@ -345,7 +346,7 @@ export function ArtsArchitecture() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <span className="mb-6 block h-px w-14 bg-[#c7a468]" />
+              <GoldRule className="mb-6" />
               <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
                 The Room
               </p>
@@ -485,7 +486,7 @@ export function ArtsArchitecture() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule center className="mb-6" />
             <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
               Founding Season · 2027
             </p>

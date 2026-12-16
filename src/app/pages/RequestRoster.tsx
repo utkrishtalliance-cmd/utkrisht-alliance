@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { Users, ArrowRight, Check } from "lucide-react";
+import { GoldRule } from "../components/GoldRule";
 import { useRef, useState } from "react";
 import { WEB3FORMS_ACCESS_KEY, CONTACT_EMAIL } from "../config";
 import { HCaptchaBox, type HCaptchaHandle } from "../components/HCaptchaBox";
@@ -148,8 +149,9 @@ export function RequestRoster() {
   return (
     <div className="min-h-screen pt-24">
       {/* Hero */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -159,6 +161,7 @@ export function RequestRoster() {
             <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
               For brands &amp; agencies
             </p>
+            <GoldRule center className="mb-6" />
             <h1 className="text-5xl md:text-7xl mb-8">Request the Roster</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               See the creators and influencers we partner with. Tell us about

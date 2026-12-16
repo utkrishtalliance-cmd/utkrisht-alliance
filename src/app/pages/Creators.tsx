@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { Camera, Sparkles, Calendar, Users, Send } from "lucide-react";
+import { GoldRule } from "../components/GoldRule";
 import { useRef, useState } from "react";
 import { WEB3FORMS_ACCESS_KEY, CONTACT_EMAIL } from "../config";
 import { HCaptchaBox, type HCaptchaHandle } from "../components/HCaptchaBox";
@@ -173,15 +174,16 @@ export function Creators() {
   return (
     <div className="min-h-screen pt-24">
       {/* Hero */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule center className="mb-6" />
             <span className="text-xs tracking-[0.3em] uppercase text-[#c7a468]">
               Creators &amp; Influencers
             </span>
@@ -231,7 +233,7 @@ export function Creators() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <span className="mb-6 block h-px w-14 bg-[#c7a468]" />
+              <GoldRule className="mb-6" />
               <h2 className="text-3xl md:text-4xl mb-4">Join the Roster</h2>
               <p className="text-gray-400 mb-8">
                 Tell us about you and your audience. If there's a fit, we'll reach

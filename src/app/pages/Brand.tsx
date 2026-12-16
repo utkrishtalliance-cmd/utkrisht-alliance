@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router";
 import { motion } from "motion/react";
 import { Download, Check, Copy, X } from "lucide-react";
+import { GoldRule } from "../components/GoldRule";
 
 // Brand kit for designers, press and partners. Files live in /public/brand and
 // the source copies (with a README) in /brand at the repo root. The guideline
@@ -149,6 +150,7 @@ function AssetCard({ a, tall }: { a: Asset; tall?: boolean }) {
 
 const H2 = ({ children, sub }: { children: React.ReactNode; sub?: string }) => (
   <div className="mb-10">
+    <GoldRule className="mb-5" />
     <h2 className="text-3xl md:text-4xl text-white mb-3">{children}</h2>
     {sub && <p className="text-gray-400 max-w-2xl leading-relaxed">{sub}</p>}
   </div>
@@ -157,8 +159,9 @@ const H2 = ({ children, sub }: { children: React.ReactNode; sub?: string }) => (
 export function Brand() {
   return (
     <div className="min-h-screen pt-24">
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -166,6 +169,7 @@ export function Brand() {
             className="max-w-3xl mx-auto text-center"
           >
             <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">Brand Kit</p>
+            <GoldRule center className="mb-6" />
             <h1 className="text-5xl md:text-7xl mb-6">Brand Assets</h1>
             <p className="text-gray-400 text-lg leading-relaxed mb-8">
               Logos, colours, type and usage rules for designers, press and partners. Please use these

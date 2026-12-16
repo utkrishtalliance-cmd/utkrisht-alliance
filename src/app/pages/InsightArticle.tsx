@@ -2,6 +2,7 @@ import { useParams, Link, Navigate } from "react-router";
 import { motion } from "motion/react";
 import { Calendar, User, ArrowLeft } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { GoldRule } from "../components/GoldRule";
 import { insights } from "../data/insights";
 
 export function InsightArticle() {
@@ -31,9 +32,10 @@ export function InsightArticle() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
             >
-              <div className="text-sm text-gray-400 uppercase tracking-wider mb-4">
+              <div className="text-sm text-[#c7a468] uppercase tracking-wider mb-4">
                 {article.category}
               </div>
+              <GoldRule className="mb-6" />
               <h1 className="text-4xl md:text-6xl leading-tight mb-6">
                 {article.title}
               </h1>
@@ -75,6 +77,7 @@ export function InsightArticle() {
             </div>
 
             <div className="mt-16 pt-10 border-t border-zinc-800 text-center">
+              <GoldRule center className="mb-6" />
               <p className="text-gray-400 mb-6">
                 Ready to bring an idea like this to life?
               </p>

@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
+import { GoldRule } from "../components/GoldRule";
 
 const STEPS = [
   {
@@ -29,8 +30,9 @@ export function Approach() {
   return (
     <div className="min-h-screen pt-24">
       {/* Hero */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -40,6 +42,7 @@ export function Approach() {
             <p className="text-sm uppercase tracking-[0.2em] text-[#c7a468] mb-6">
               Our Approach
             </p>
+            <GoldRule className="mb-6" />
             <h1 className="text-5xl md:text-7xl mb-8">How we work</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               Every project moves through the same four moments — the method
@@ -82,7 +85,7 @@ export function Approach() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto text-center"
           >
-            <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule center className="mb-6" />
             <h2 className="text-3xl md:text-5xl mb-6">One team, one standard</h2>
             <p className="text-gray-300 text-lg leading-relaxed">
               Because Excellence, Jalsa and Impact sit under one roof, the same
@@ -103,6 +106,7 @@ export function Approach() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-5xl mb-6">Have something in mind?</h2>
             <p className="text-gray-400 text-lg mb-12 max-w-2xl mx-auto">
               Tell us about your brand or your event, and we'll show you how we'd

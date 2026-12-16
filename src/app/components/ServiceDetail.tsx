@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { Link, Navigate, useParams } from "react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import { GoldRule } from "./GoldRule";
 import { SERVICES, serviceBySlug } from "../data/servicesData";
 
 export function ServiceDetail() {
@@ -18,8 +19,9 @@ export function ServiceDetail() {
   return (
     <div className="min-h-screen pt-24">
       {/* Hero */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -36,6 +38,7 @@ export function ServiceDetail() {
             <div className="inline-flex items-center justify-center w-20 h-20 mb-6 border border-zinc-700 rounded-full">
               <Icon size={36} className="text-white" />
             </div>
+            <GoldRule className="mb-6" />
             <h1 className="text-4xl md:text-6xl mb-6">{service.title}</h1>
             <p className="text-xl text-gray-300 leading-relaxed">{service.intro}</p>
           </motion.div>
@@ -90,6 +93,7 @@ export function ServiceDetail() {
       {/* Other services */}
       <section className="py-24 bg-[#0A0F1A]">
         <div className="container mx-auto px-6">
+          <GoldRule center className="mb-6" />
           <h2 className="text-3xl md:text-4xl mb-12 text-center">More of what we do</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 max-w-6xl mx-auto">
             {others.map((s) => {

@@ -1,6 +1,7 @@
 import { motion } from "motion/react";
 import { Play, Image as ImageIcon, FileText } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { GoldRule } from "../components/GoldRule";
 
 // Toggle for the "Press & Features" section. Kept OFF until we have press
 // coverage as a new business. Flip to `true` to bring the section back.
@@ -84,14 +85,16 @@ export function Media() {
   return (
     <div className="min-h-screen pt-24">
       {/* Hero Section */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
+            <GoldRule center className="mb-6" />
             <h1 className="text-5xl md:text-7xl mb-8">Media & Portfolio</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               Explore our collection of event coverage, brand campaigns, and
@@ -151,6 +154,7 @@ export function Media() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Featured Work</h2>
             <p className="text-gray-400 text-lg">
               Highlights from our most impactful campaigns and events
@@ -219,6 +223,7 @@ export function Media() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Press & Features</h2>
             <p className="text-gray-400 text-lg">
               Coverage and recognition from leading publications

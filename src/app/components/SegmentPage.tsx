@@ -47,6 +47,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import { GoldRule } from "./GoldRule";
 
 // One renderer for the whole family of "Signature Experience" segment pages.
 // Each page is pure data (see data/segments.ts); the markup here mirrors the
@@ -164,7 +165,7 @@ function SectionHeading({
   const Icon = iconFor(icon);
   return (
     <motion.div {...fadeUp} className="text-center mb-16">
-      <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+      <GoldRule center className="mb-6" />
       {eyebrow && (
         <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
           {eyebrow}
@@ -315,7 +316,7 @@ function Section({
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <span className="mb-6 block h-px w-14 bg-[#c7a468]" />
+          <GoldRule className="mb-6" />
           {section.eyebrow && (
             <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
               {section.eyebrow}
@@ -393,7 +394,7 @@ function Section({
   } else if (section.kind === "cta") {
     inner = (
       <motion.div {...fadeUp} className="text-center">
-        <span className="mx-auto mb-6 block h-px w-14 bg-[#c7a468]" />
+        <GoldRule center className="mb-6" />
         {section.eyebrow && (
           <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
             {section.eyebrow}
@@ -454,7 +455,7 @@ export function SegmentPage({ content }: { content: SegmentContent }) {
             transition={{ duration: 0.8 }}
             className="flex flex-col items-center gap-4 mb-8"
           >
-            <span className="h-px w-14 bg-[#c7a468]" />
+            <GoldRule immediate />
             {content.hero.eyebrow && (
               <span className="text-xs md:text-sm tracking-[0.35em] uppercase text-[#c7a468]">
                 {content.hero.eyebrow}

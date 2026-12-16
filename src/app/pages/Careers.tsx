@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { Palette, Camera, Megaphone, Lightbulb, ArrowRight } from "lucide-react";
+import { GoldRule } from "../components/GoldRule";
 
 const APPLY_EMAIL = "info@utkrishtalliance.com";
 
@@ -30,8 +31,9 @@ export function Careers() {
   return (
     <div className="min-h-screen pt-24">
       {/* Hero */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-70" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -41,6 +43,7 @@ export function Careers() {
             <p className="text-sm uppercase tracking-[0.2em] text-[#c7a468] mb-6">
               Careers
             </p>
+            <GoldRule className="mb-6" />
             <h1 className="text-5xl md:text-7xl mb-8">Build it with us</h1>
             <p className="text-xl text-gray-300 leading-relaxed">
               We're a young house in our founding season — which means real work,
@@ -63,7 +66,7 @@ export function Careers() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mb-16"
           >
-            <span className="mb-6 block h-px w-14 bg-[#c7a468]" />
+            <GoldRule className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Where we're looking</h2>
             <p className="text-gray-400 text-lg">
               Internships and early-career roles across the work we do. If you're
@@ -117,6 +120,7 @@ export function Careers() {
             transition={{ duration: 0.6 }}
             className="max-w-2xl mx-auto"
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-5xl mb-6">How to apply</h2>
             <p className="text-gray-300 text-lg mb-12 leading-relaxed">
               Send a short note on what you'd love to work on, your portfolio or
