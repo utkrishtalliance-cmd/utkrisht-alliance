@@ -33,7 +33,7 @@ const LEADERS = [
 export function About() {
   return (
     <div className="min-h-screen pt-24">
-      {/* Hero */}
+      {/* Who We Are — identity and story, merged */}
       <section className="py-24 bg-[#0A0F1A]">
         <div className="container mx-auto px-6">
           <motion.div
@@ -52,39 +52,28 @@ export function About() {
               and lifestyle.
             </p>
           </motion.div>
-        </div>
-      </section>
 
-      {/* Our Story */}
-      <section className="py-24">
-        <div className="container mx-auto px-6">
-          <div className="max-w-6xl mx-auto">
-            <motion.div
-              className="max-w-3xl"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-            >
-              <h2 className="text-4xl md:text-5xl mb-8">Our Story</h2>
-              <div className="space-y-6 text-gray-300 text-lg leading-relaxed">
-                <p>
-                  Utkrisht Alliance was founded to close the gap between luxury
-                  brands and the audiences that matter — a young media and events
-                  house, built to be a trusted partner in the premium space. The
-                  name says it plainly: an alliance — brands, creators, producers
-                  and partners, brought together in one room.
-                </p>
-                <p>
-                  We create and own the rooms where global luxury is lived —
-                  across fashion and couture, beauty, art, spirits, luxury real
-                  estate and the media production that carries each night outward.
-                  We believe the finest brand moments aren't advertised; they're
-                  lived, and remembered.
-                </p>
-              </div>
-            </motion.div>
-          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="max-w-3xl mx-auto mt-16 space-y-6 text-gray-300 text-lg leading-relaxed"
+          >
+            <p>
+              Utkrisht Alliance was founded to close the gap between luxury
+              brands and the audiences that matter — a young media and events
+              house, built to be a trusted partner in the premium space. The
+              name says it plainly: an alliance — brands, creators, producers
+              and partners, brought together in one room.
+            </p>
+            <p>
+              Those rooms span fashion and couture, beauty, art, spirits, luxury
+              real estate and the media production that carries each night
+              outward. We believe the finest brand moments aren't advertised;
+              they're lived, and remembered.
+            </p>
+          </motion.div>
         </div>
       </section>
 
