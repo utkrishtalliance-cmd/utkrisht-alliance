@@ -1,6 +1,13 @@
 import { motion } from "motion/react";
 import { Building2, Award, ArrowRight, Check } from "lucide-react";
 import { Link } from "react-router";
+import { GoldRule } from "../components/GoldRule";
+
+const EASE = [0.22, 1, 0.36, 1] as const;
+const rise = {
+  hidden: { opacity: 0, y: 24 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
+};
 
 // This page sells a first season. It makes no claims about our own past
 // performance, because we don't have any yet — the pitch is an honest one:
@@ -49,23 +56,29 @@ export function Partner() {
   return (
     <div className="min-h-screen pt-24">
       {/* Hero */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-80" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            initial="hidden"
+            animate="show"
+            variants={{ hidden: {}, show: { transition: { staggerChildren: 0.1, delayChildren: 0.05 } } }}
             className="max-w-4xl mx-auto text-center"
           >
-            <p className="text-sm uppercase tracking-[0.2em] text-gray-400 mb-6">
+            <motion.p variants={rise} className="text-xs md:text-sm uppercase tracking-[0.4em] text-[#c7a468] mb-8">
               Founding Season · 2027
-            </p>
-            <h1 className="text-5xl md:text-7xl mb-8">Partner With Us</h1>
-            <p className="text-xl text-gray-300 leading-relaxed">
+            </motion.p>
+            <motion.h1 variants={rise} className="text-5xl md:text-7xl mb-8">
+              Partner With Us
+            </motion.h1>
+            <motion.div variants={rise} className="mb-8 flex justify-center">
+              <GoldRule immediate delay={0.4} />
+            </motion.div>
+            <motion.p variants={rise} className="text-xl text-gray-300 leading-relaxed">
               An integrated luxury house — Excellence in the strategy, Jalsa in
               the room, Impact in the reach, under one roof. We begin this
               February, and founding partners come in before the first room.
-            </p>
+            </motion.p>
           </motion.div>
         </div>
       </section>
@@ -159,6 +172,7 @@ export function Partner() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">What we commit to</h2>
             <p className="text-gray-400 text-lg max-w-3xl mx-auto">
               Three things we can promise on a first event, and will be held to.
@@ -173,7 +187,7 @@ export function Partner() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="p-8 border border-zinc-800"
+                className="p-8 border border-zinc-800 hover:border-[#c7a468] transition-colors"
               >
                 <h3 className="text-xl mb-3">{item.title}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">
@@ -194,6 +208,7 @@ export function Partner() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-5xl mb-6">Become a 2027 partner</h2>
             <p className="text-gray-400 text-lg mb-12 max-w-2xl mx-auto">
               Tell us which event and category interests you, and we'll send full

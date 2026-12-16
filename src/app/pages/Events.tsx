@@ -1,8 +1,15 @@
 import { motion } from "motion/react";
 import { Calendar, MapPin, Users, ArrowRight } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { GoldRule } from "../components/GoldRule";
 import { Link } from "react-router";
 import { SITE } from "../seo";
+
+const EASE = [0.22, 1, 0.36, 1] as const;
+const rise = {
+  hidden: { opacity: 0, y: 24 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
+};
 
 // Toggle for the "Past Events" showcase. Kept OFF until we have events to show
 // as a new business. Flip to `true` to bring the section back.
@@ -180,20 +187,29 @@ export function Events() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(eventsJsonLd) }}
       />
-      {/* Hero Section */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      {/* Hero */}
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-80" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            initial="hidden"
+            animate="show"
+            variants={{ hidden: {}, show: { transition: { staggerChildren: 0.1, delayChildren: 0.05 } } }}
             className="max-w-4xl mx-auto text-center"
           >
-            <h1 className="text-5xl md:text-7xl mb-8">Events</h1>
-            <p className="text-xl text-gray-300 leading-relaxed">
+            <motion.p variants={rise} className="text-xs md:text-sm uppercase tracking-[0.4em] text-[#c7a468] mb-8">
+              Founding Season · 2027
+            </motion.p>
+            <motion.h1 variants={rise} className="text-5xl md:text-7xl mb-8">
+              Events
+            </motion.h1>
+            <motion.div variants={rise} className="mb-8 flex justify-center">
+              <GoldRule immediate delay={0.4} />
+            </motion.div>
+            <motion.p variants={rise} className="text-xl text-gray-300 leading-relaxed">
               Seven owned properties for our founding season — each a recurring room
               built around a discerning audience, beginning this February.
-            </p>
+            </motion.p>
           </motion.div>
         </div>
       </section>
@@ -208,6 +224,7 @@ export function Events() {
             transition={{ duration: 0.6 }}
             className="mb-16"
           >
+            <GoldRule className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Upcoming Events</h2>
             <p className="text-gray-400 text-lg">
               Join us at our flagship events designed to create exceptional value
@@ -232,13 +249,13 @@ export function Events() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center"
+                className="group grid grid-cols-1 lg:grid-cols-2 gap-8 items-center"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <ImageWithFallback
                     src={event.image}
                     alt={event.title}
-                    className={`w-full h-full object-cover ${event.imagePosition ?? ""}`}
+                    className={`w-full h-full object-cover transition-transform duration-[800ms] ease-out group-hover:scale-105 ${event.imagePosition ?? ""}`}
                   />
                   <div className="absolute top-4 right-4 bg-white text-black px-4 py-2 text-sm uppercase tracking-wider">
                     {event.status}
@@ -336,6 +353,7 @@ export function Events() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Our Flagship Events</h2>
             <p className="text-gray-400 text-lg max-w-3xl mx-auto">
               Utkrisht Alliance creates and owns its event properties — each built
@@ -381,6 +399,7 @@ export function Events() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-5xl mb-6">
               Be Part of Something Extraordinary
             </h2>

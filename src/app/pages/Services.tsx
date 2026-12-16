@@ -2,7 +2,14 @@ import { motion } from "motion/react";
 import { Link } from "react-router";
 import { ArrowRight, Plus } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
+import { GoldRule } from "../components/GoldRule";
 import { SERVICES } from "../data/servicesData";
+
+const EASE = [0.22, 1, 0.36, 1] as const;
+const rise = {
+  hidden: { opacity: 0, y: 24 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
+};
 
 // The three practices follow the brand line: Excellence · Jalsa · Impact.
 const PRACTICES = [
@@ -82,23 +89,29 @@ export function Services() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      {/* Hero Section */}
-      <section className="py-24 bg-[#0A0F1A]">
-        <div className="container mx-auto px-6">
+      {/* Hero */}
+      <section className="relative py-28 md:py-32 bg-[#0A0F1A] overflow-hidden">
+        <div aria-hidden className="pointer-events-none absolute inset-0 u-glow-gold opacity-80" />
+        <div className="container mx-auto px-6 relative">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            initial="hidden"
+            animate="show"
+            variants={{ hidden: {}, show: { transition: { staggerChildren: 0.1, delayChildren: 0.05 } } }}
             className="max-w-4xl mx-auto text-center"
           >
-            <h1 className="text-5xl md:text-7xl mb-8">Our Services</h1>
-            <p className="text-xl text-gray-300 leading-relaxed">
+            <motion.div variants={rise} className="mb-8 flex justify-center">
+              <GoldRule immediate delay={0.3} />
+            </motion.div>
+            <motion.h1 variants={rise} className="text-5xl md:text-7xl mb-8">
+              Our Services
+            </motion.h1>
+            <motion.p variants={rise} className="text-xl text-gray-300 leading-relaxed">
               One integrated house across advertising, PR, creative production
               and experiential — organised the way we work:{" "}
               <span className="text-[#c7a468]">Excellence</span>,{" "}
               <span className="text-[#c7a468]">Jalsa</span> and{" "}
               <span className="text-[#c7a468]">Impact</span>.
-            </p>
+            </motion.p>
           </motion.div>
         </div>
       </section>
@@ -115,7 +128,7 @@ export function Services() {
                 transition={{ duration: 0.6 }}
                 className="mb-10 flex items-baseline gap-5"
               >
-                <span className="h-px w-10 bg-[#c7a468] translate-y-[-0.4rem]" />
+                <GoldRule className="translate-y-[-0.4rem] shrink-0" />
                 <div>
                   <h2 className="text-4xl md:text-5xl mb-3">{practice.title}</h2>
                   <p className="text-gray-400 max-w-2xl">{practice.blurb}</p>
@@ -143,7 +156,7 @@ export function Services() {
                           <ImageWithFallback
                             src={service.image}
                             alt={service.title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[800ms] ease-out"
                           />
                         </div>
                         <div className="p-6">
@@ -156,7 +169,7 @@ export function Services() {
                           </p>
                           <span className="inline-flex items-center gap-2 text-sm uppercase tracking-wider text-gray-300 group-hover:text-[#c7a468] transition-colors">
                             Explore
-                            <ArrowRight size={14} />
+                            <ArrowRight size={14} className="transition-transform duration-300 group-hover:translate-x-1" />
                           </span>
                         </div>
                       </Link>
@@ -179,6 +192,7 @@ export function Services() {
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-6xl mb-4">Frequently asked</h2>
             <p className="text-gray-400 max-w-2xl mx-auto">
               The questions brands ask before they get in touch
@@ -216,6 +230,7 @@ export function Services() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
+            <GoldRule center className="mb-6" />
             <h2 className="text-4xl md:text-5xl mb-6">
               Ready to Elevate Your Brand?
             </h2>
