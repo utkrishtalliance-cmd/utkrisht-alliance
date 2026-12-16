@@ -58,7 +58,7 @@ export function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="max-w-3xl mx-auto mt-16 space-y-6 text-gray-300 text-lg leading-relaxed"
+            className="max-w-3xl mx-auto mt-16 space-y-6 text-gray-300 text-lg leading-relaxed text-center"
           >
             <p>
               Utkrisht Alliance was founded to close the gap between luxury
