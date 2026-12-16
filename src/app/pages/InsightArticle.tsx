@@ -32,7 +32,7 @@ export function InsightArticle() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
             >
-              <div className="text-sm text-[#c7a468] uppercase tracking-wider mb-4">
+              <div className="u-eyebrow text-sm mb-4">
                 {article.category}
               </div>
               <GoldRule className="mb-6" />
@@ -83,7 +83,7 @@ export function InsightArticle() {
               </p>
               <Link
                 to="/partner"
-                className="inline-flex items-center gap-2 px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider"
+                className="u-btn u-btn--primary"
               >
                 Partner With Us
               </Link>

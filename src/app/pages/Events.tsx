@@ -197,7 +197,7 @@ export function Events() {
             variants={{ hidden: {}, show: { transition: { staggerChildren: 0.1, delayChildren: 0.05 } } }}
             className="max-w-4xl mx-auto text-center"
           >
-            <motion.p variants={rise} className="text-xs md:text-sm uppercase tracking-[0.4em] text-[#c7a468] mb-8">
+            <motion.p variants={rise} className="u-eyebrow md:text-sm mb-8">
               Founding Season · 2027
             </motion.p>
             <motion.h1 variants={rise} className="text-5xl md:text-7xl mb-8">
@@ -285,11 +285,9 @@ export function Events() {
 
                   <Link
                     to="/contact"
-                    className="inline-flex items-center gap-2 px-8 py-3 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider"
+                    className="u-btn u-btn--primary"
                   >
-                    Register Interest
-                    <ArrowRight size={16} />
-                  </Link>
+                    Register Interest                  </Link>
                 </div>
               </motion.div>
             ))}
@@ -409,11 +407,9 @@ export function Events() {
             </p>
             <Link
               to="/partner"
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Explore Opportunities
-              <ArrowRight size={16} />
-            </Link>
+              Explore Opportunities            </Link>
           </motion.div>
         </div>
       </section>

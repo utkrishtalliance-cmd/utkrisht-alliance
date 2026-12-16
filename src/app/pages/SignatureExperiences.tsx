@@ -283,7 +283,7 @@ export function SignatureExperiences() {
             transition={{ duration: 0.6 }}
             className="max-w-2xl mx-auto"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-3">
+            <p className="u-eyebrow mb-3">
               Beyond the above
             </p>
             <h2 className="text-2xl md:text-4xl mb-4">Don't see your Jalsa?</h2>
@@ -294,11 +294,9 @@ export function SignatureExperiences() {
             </p>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-8 py-3 border border-[#c7a468] text-[#c7a468] hover:bg-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider"
+              className="u-btn u-btn--outline"
             >
-              Tell us your idea
-              <ArrowRight size={16} />
-            </Link>
+              Tell us your idea            </Link>
           </motion.div>
         </div>
       </section>
@@ -324,14 +322,12 @@ export function SignatureExperiences() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/partner"
-                className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+                className="u-btn u-btn--primary"
               >
-                Partner With Us
-                <ArrowRight size={16} />
-              </Link>
+                Partner With Us              </Link>
               <Link
                 to="/contact"
-                className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+                className="u-btn u-btn--outline"
               >
                 Get In Touch
               </Link>

@@ -43,7 +43,7 @@ export function About() {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
+            <p className="u-eyebrow mb-4">
               A women-led luxury house · Toronto
             </p>
             <h1 className="text-5xl md:text-7xl mb-8">Who We Are</h1>
@@ -90,7 +90,7 @@ export function About() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mb-20"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">
+            <p className="u-eyebrow mb-5">
               The people
             </p>
             <h2 className="text-4xl md:text-5xl mb-6">The house behind the name</h2>
@@ -117,7 +117,7 @@ export function About() {
                 >
                   <div className={imageRight ? "" : "md:order-last"}>
                     {leader.eyebrow && (
-                      <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">
+                      <p className="u-eyebrow mb-5">
                         {leader.eyebrow}
                       </p>
                     )}
@@ -178,7 +178,7 @@ export function About() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto text-center"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
+            <p className="u-eyebrow mb-4">
               We're expanding
             </p>
             <h2 className="text-3xl md:text-5xl mb-5">
@@ -192,11 +192,9 @@ export function About() {
             <a
               href="mailto:careers@utkrishtalliance.com?subject=Joining%20Utkrisht%20Alliance"
               onClick={() => trackEvent("hiring_cta_click")}
-              className="px-12 py-5 bg-[#c7a468] text-black hover:bg-white transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              We're hiring — get in touch
-              <ArrowRight size={16} />
-            </a>
+              We're hiring — get in touch            </a>
           </motion.div>
         </div>
       </section>
@@ -207,7 +205,7 @@ export function About() {
         <div className="container mx-auto px-6 relative">
           <div className="max-w-5xl mx-auto">
             <GoldRule center className="mb-8" />
-            <p className="text-center text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-16 md:mb-20">
+            <p className="u-eyebrow text-center mb-16 md:mb-20">
               What we stand for
             </p>
 
@@ -282,14 +280,12 @@ export function About() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/partner"
-                className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+                className="u-btn u-btn--primary"
               >
-                Partner with us
-                <ArrowRight size={16} />
-              </Link>
+                Partner with us              </Link>
               <Link
                 to="/contact"
-                className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+                className="u-btn u-btn--outline"
               >
                 Get in touch
               </Link>

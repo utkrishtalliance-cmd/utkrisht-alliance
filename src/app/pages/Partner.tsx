@@ -65,7 +65,7 @@ export function Partner() {
             variants={{ hidden: {}, show: { transition: { staggerChildren: 0.1, delayChildren: 0.05 } } }}
             className="max-w-4xl mx-auto text-center"
           >
-            <motion.p variants={rise} className="text-xs md:text-sm uppercase tracking-[0.4em] text-[#c7a468] mb-8">
+            <motion.p variants={rise} className="u-eyebrow md:text-sm mb-8">
               Founding Season · 2027
             </motion.p>
             <motion.h1 variants={rise} className="text-5xl md:text-7xl mb-8">
@@ -218,20 +218,18 @@ export function Partner() {
             <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
               <Link
                 to="/contact?interest=founding-partnership"
-                className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+                className="u-btn u-btn--primary"
               >
-                Partnership enquiry
-                <ArrowRight size={16} />
-              </Link>
+                Partnership enquiry              </Link>
               <Link
                 to="/contact?interest=exhibiting"
-                className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+                className="u-btn u-btn--outline"
               >
                 Exhibitor enquiry
               </Link>
               <Link
                 to="/request-roster"
-                className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+                className="u-btn u-btn--outline"
               >
                 Request influencer roster
               </Link>

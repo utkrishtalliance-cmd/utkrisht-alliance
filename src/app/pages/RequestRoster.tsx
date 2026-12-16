@@ -158,7 +158,7 @@ export function RequestRoster() {
             transition={{ duration: 0.6 }}
             className="max-w-4xl mx-auto text-center"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-4">
+            <p className="u-eyebrow mb-4">
               For brands &amp; agencies
             </p>
             <GoldRule center className="mb-6" />
@@ -324,11 +324,9 @@ export function RequestRoster() {
                 <button
                   type="submit"
                   disabled={status === "submitting"}
-                  className="w-full px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="u-btn u-btn--primary w-full disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                  {status === "submitting" ? "Sending..." : "Request the Roster"}
-                  <ArrowRight size={16} />
-                </button>
+                  {status === "submitting" ? "Sending..." : "Request the Roster"}                </button>
 
                 {status === "success" && (
                   <p className="text-green-400 text-sm text-center">

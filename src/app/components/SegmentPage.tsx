@@ -167,7 +167,7 @@ function SectionHeading({
     <motion.div {...fadeUp} className="text-center mb-16">
       <GoldRule center className="mb-6" />
       {eyebrow && (
-        <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+        <p className="u-eyebrow md:text-sm mb-6">
           {eyebrow}
         </p>
       )}
@@ -318,7 +318,7 @@ function Section({
         >
           <GoldRule className="mb-6" />
           {section.eyebrow && (
-            <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+            <p className="u-eyebrow md:text-sm mb-6">
               {section.eyebrow}
             </p>
           )}
@@ -396,7 +396,7 @@ function Section({
       <motion.div {...fadeUp} className="text-center">
         <GoldRule center className="mb-6" />
         {section.eyebrow && (
-          <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-[#c7a468] mb-6">
+          <p className="u-eyebrow md:text-sm mb-6">
             {section.eyebrow}
           </p>
         )}
@@ -409,14 +409,12 @@ function Section({
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
             to={contactHref}
-            className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+            className="u-btn u-btn--primary"
           >
-            {section.ctaLabel || "Request an invitation"}
-            <ArrowRight size={16} />
-          </Link>
+            {section.ctaLabel || "Request an invitation"}          </Link>
           <Link
             to="/partner"
-            className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+            className="u-btn u-btn--outline"
           >
             {section.secondaryCtaLabel || "Our approach"}
           </Link>
@@ -457,7 +455,7 @@ export function SegmentPage({ content }: { content: SegmentContent }) {
           >
             <GoldRule immediate />
             {content.hero.eyebrow && (
-              <span className="text-xs md:text-sm tracking-[0.35em] uppercase text-[#c7a468]">
+              <span className="u-eyebrow md:text-sm">
                 {content.hero.eyebrow}
               </span>
             )}
@@ -489,14 +487,12 @@ export function SegmentPage({ content }: { content: SegmentContent }) {
           >
             <Link
               to={contactHref}
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Request an invitation
-              <ArrowRight size={16} />
-            </Link>
+              Request an invitation            </Link>
             <Link
               to="/partner"
-              className="px-12 py-5 border border-white text-white hover:bg-[#c7a468] hover:border-[#c7a468] hover:text-black transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center"
+              className="u-btn u-btn--outline"
             >
               Our approach
             </Link>

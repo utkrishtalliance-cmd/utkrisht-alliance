@@ -151,7 +151,7 @@ export function Navigation() {
                         <Link
                           key={child.to}
                           to={child.to}
-                          className={`block whitespace-nowrap px-5 py-2.5 text-sm uppercase tracking-wider transition-colors hover:text-[#c7a468] hover:bg-white/5 ${
+                          className={`block whitespace-nowrap px-5 py-2.5 text-sm uppercase tracking-wider transition-colors hover:bg-[#c7a468] hover:text-black ${
                             isActive(child.to) ? "text-[#c7a468]" : "text-gray-400"
                           }`}
                         >
@@ -203,7 +203,7 @@ export function Navigation() {
                 {NAV.map((item) =>
                   item.children ? (
                     <div key={item.label}>
-                      <p className="text-xs uppercase tracking-[0.25em] text-[#c7a468] mb-3">
+                      <p className="u-eyebrow mb-3">
                         {item.label}
                       </p>
                       <div className="flex flex-col gap-3 pl-4 border-l border-zinc-800">

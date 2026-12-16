@@ -40,7 +40,7 @@ export function Careers() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl"
           >
-            <p className="text-sm uppercase tracking-[0.2em] text-[#c7a468] mb-6">
+            <p className="u-eyebrow text-sm mb-6">
               Careers
             </p>
             <GoldRule className="mb-6" />
@@ -129,11 +129,9 @@ export function Careers() {
             </p>
             <a
               href={`mailto:${APPLY_EMAIL}?subject=Careers%20%E2%80%94%20application`}
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Apply
-              <ArrowRight size={16} />
-            </a>
+              Apply            </a>
             <p className="text-gray-500 text-sm mt-8">{APPLY_EMAIL}</p>
           </motion.div>
         </div>

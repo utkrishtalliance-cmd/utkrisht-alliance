@@ -184,7 +184,7 @@ export function Creators() {
             className="max-w-4xl mx-auto text-center"
           >
             <GoldRule center className="mb-6" />
-            <span className="text-xs tracking-[0.3em] uppercase text-[#c7a468]">
+            <span className="u-eyebrow">
               Creators &amp; Influencers
             </span>
             <h1 className="text-5xl md:text-7xl mt-4 mb-8">Create With Us</h1>
@@ -412,7 +412,7 @@ export function Creators() {
                 <button
                   type="submit"
                   disabled={status === "submitting"}
-                  className="w-full px-8 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="u-btn u-btn--primary u-btn--no-chevron w-full disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   {status === "submitting" ? "Submitting..." : "Apply to Join"}
                   <Send size={16} />

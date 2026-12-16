@@ -168,7 +168,7 @@ export function Brand() {
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto text-center"
           >
-            <p className="text-xs uppercase tracking-[0.3em] text-[#c7a468] mb-5">Brand Kit</p>
+            <p className="u-eyebrow mb-5">Brand Kit</p>
             <GoldRule center className="mb-6" />
             <h1 className="text-5xl md:text-7xl mb-6">Brand Assets</h1>
             <p className="text-gray-400 text-lg leading-relaxed mb-8">
@@ -412,7 +412,7 @@ export function Brand() {
           </p>
           <Link
             to="/contact"
-            className="inline-block border border-[#c7a468] text-[#c7a468] px-7 py-3 text-sm uppercase tracking-wider transition-colors hover:bg-[#c7a468] hover:text-black"
+            className="u-btn u-btn--outline"
           >
             Contact us
           </Link>

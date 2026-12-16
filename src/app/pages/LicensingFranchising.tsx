@@ -114,7 +114,7 @@ export function LicensingFranchising() {
               <ArrowLeft size={14} />
               All Services
             </Link>
-            <p className="text-sm uppercase tracking-[0.2em] text-[#c7a468] mb-6">
+            <p className="u-eyebrow text-sm mb-6">
               Global Brand Licensing &amp; Franchising
             </p>
             <GoldRule className="mb-6" />
@@ -192,7 +192,7 @@ export function LicensingFranchising() {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="p-10 border border-zinc-800 flex flex-col"
               >
-                <p className="text-xs uppercase tracking-[0.2em] text-[#c7a468] mb-3">
+                <p className="u-eyebrow mb-3">
                   {lane.lead}
                 </p>
                 <h3 className="text-2xl md:text-3xl mb-6">{lane.heading}</h3>
@@ -291,11 +291,9 @@ export function LicensingFranchising() {
               </ul>
               <Link
                 to="/contact"
-                className="mt-10 px-10 py-4 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+                className="u-btn u-btn--primary mt-10"
               >
-                Enquire about licensing &amp; franchising
-                <ArrowRight size={16} />
-              </Link>
+                Enquire about licensing &amp; franchising              </Link>
             </motion.div>
 
             <motion.div
@@ -383,11 +381,9 @@ export function LicensingFranchising() {
             </p>
             <Link
               to="/contact"
-              className="px-12 py-5 bg-white text-black hover:bg-[#c7a468] transition-colors text-sm uppercase tracking-wider inline-flex items-center gap-2"
+              className="u-btn u-btn--primary"
             >
-              Get In Touch
-              <ArrowRight size={16} />
-            </Link>
+              Get In Touch            </Link>
           </motion.div>
         </div>
       </section>
