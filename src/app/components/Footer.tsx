@@ -34,6 +34,20 @@ export function Footer() {
             <p className="text-gray-400 text-sm leading-relaxed">
               A premier media & events company connecting luxury brands with high-value audiences worldwide.
             </p>
+            <dl className="mt-6 rounded-xl border border-[#c7a468]/25 bg-[#141B2B]/60 p-4 space-y-1.5 text-xs leading-relaxed">
+              <div>
+                <dt className="inline text-[#c7a468]">Excellence</dt>
+                <dd className="inline text-gray-400"> — “Utkrisht,” Sanskrit for the finest.</dd>
+              </div>
+              <div>
+                <dt className="inline text-[#c7a468]">Jalsa</dt>
+                <dd className="inline text-gray-400"> — the celebration, and the room we create.</dd>
+              </div>
+              <div>
+                <dt className="inline text-[#c7a468]">Impact</dt>
+                <dd className="inline text-gray-400"> — the mark it leaves, long after.</dd>
+              </div>
+            </dl>
             <div className="flex flex-wrap items-center gap-5 mt-6">
               <a
                 href="https://www.instagram.com/utkrishtalliance/"
