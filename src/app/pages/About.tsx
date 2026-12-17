@@ -56,8 +56,8 @@ export function About() {
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto mt-16 space-y-6 text-gray-300 text-lg leading-relaxed text-center"
           >
@@ -85,8 +85,8 @@ export function About() {
           {/* Section intro — women-led folded in, no divider band */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="max-w-3xl mb-20"
           >
@@ -110,8 +110,8 @@ export function About() {
                 <motion.div
                   key={leader.name}
                   initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                   transition={{ duration: 0.6 }}
                   className="grid md:grid-cols-2 gap-10 lg:gap-16 items-center"
                 >
@@ -173,8 +173,8 @@ export function About() {
         <div className="container mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto text-center"
           >
@@ -230,8 +230,8 @@ export function About() {
                 <motion.div
                   key={item.word}
                   initial={{ opacity: 0, y: 30 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                   transition={{ duration: 0.7, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
                   className="grid md:grid-cols-2 md:items-baseline gap-3 md:gap-12 border-t border-zinc-800/80 pt-8 md:pt-10"
                 >
@@ -247,8 +247,8 @@ export function About() {
 
             <motion.p
               initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.6 }}
               className="text-gray-300 text-lg leading-relaxed text-center max-w-3xl mx-auto mt-20 md:mt-24"
             >
@@ -265,8 +265,8 @@ export function About() {
         <div className="container mx-auto px-6 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="max-w-2xl mx-auto"
           >

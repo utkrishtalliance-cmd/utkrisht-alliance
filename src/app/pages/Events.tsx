@@ -219,8 +219,8 @@ export function Events() {
         <div className="container mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="mb-16"
           >
@@ -246,8 +246,8 @@ export function Events() {
               <motion.div
                 key={event.title}
                 initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="group grid grid-cols-1 lg:grid-cols-2 gap-8 items-center"
               >
@@ -302,8 +302,8 @@ export function Events() {
         <div className="container mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="mb-16"
           >
@@ -318,8 +318,8 @@ export function Events() {
               <motion.div
                 key={event.title}
                 initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="group relative overflow-hidden aspect-[4/3] cursor-pointer"
               >
@@ -346,8 +346,8 @@ export function Events() {
         <div className="container mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="text-center mb-16"
           >
@@ -375,8 +375,8 @@ export function Events() {
               <motion.div
                 key={property.name}
                 initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="text-center p-8 border border-zinc-800 hover:border-[#c7a468] transition-colors"
               >
@@ -393,8 +393,8 @@ export function Events() {
         <div className="container mx-auto px-6 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
           >
             <GoldRule center className="mb-6" />
