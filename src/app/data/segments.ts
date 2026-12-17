@@ -563,6 +563,26 @@ export const SEGMENTS: Record<string, SegmentContent> = {
             ]
           },
           {
+            "icon": "SprayCan",
+            "title": "Beauty & Grooming",
+            "description": "Skincare, fragrance, and grooming met in the hand, where the ritual is the proof.",
+            "bullets": [
+              "Sensory counters and try-on moments",
+              "Maker and formulation stories",
+              "Private consultations and gifting"
+            ]
+          },
+          {
+            "icon": "HeartPulse",
+            "title": "Wellness & Longevity",
+            "description": "Wellbeing presented as an experience — felt in the body, not read on a label.",
+            "bullets": [
+              "Guided rituals and demonstrations",
+              "Practitioner-led conversations",
+              "Private assessments and previews"
+            ]
+          },
+          {
             "icon": "Globe",
             "title": "Travel & Hospitality",
             "description": "Destinations, residences, and journeys made tangible for the people who book them.",
@@ -573,13 +593,23 @@ export const SEGMENTS: Record<string, SegmentContent> = {
             ]
           },
           {
+            "icon": "Building2",
+            "title": "Real Estate & Residences",
+            "description": "Finest addresses shown to the buyers who cross borders to own them.",
+            "bullets": [
+              "Private viewings and scale models",
+              "Architect and development narratives",
+              "Membership and residence previews"
+            ]
+          },
+          {
             "icon": "Wine",
-            "title": "Premium Lifestyle & Spirits",
-            "description": "The wider world of luxury living — spirits, design, wellness, and craft.",
+            "title": "Whisky & Spirits",
+            "description": "Rare spirits and fine craft, poured for the few who came to listen.",
             "bullets": [
               "Tastings and guided rituals",
               "Maker and provenance stories",
-              "Hosted lifestyle moments"
+              "Cask, vintage, and release reveals"
             ]
           }
         ]
