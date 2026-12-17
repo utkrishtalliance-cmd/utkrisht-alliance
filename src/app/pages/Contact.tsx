@@ -235,8 +235,8 @@ export function Contact() {
             {/* Contact Form */}
             <motion.div
               initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-3xl mb-8">Tell us about your project</h2>
@@ -421,8 +421,8 @@ export function Contact() {
             {/* Contact Information */}
             <motion.div
               initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.6 }}
               className="space-y-12"
             >

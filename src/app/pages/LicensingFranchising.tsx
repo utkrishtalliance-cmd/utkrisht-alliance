@@ -148,8 +148,8 @@ export function LicensingFranchising() {
               <motion.div
                 key={lane.title}
                 initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="p-10 border border-zinc-800"
               >
@@ -169,8 +169,8 @@ export function LicensingFranchising() {
         <div className="container mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="max-w-3xl mb-16"
           >
@@ -187,8 +187,8 @@ export function LicensingFranchising() {
               <motion.div
                 key={lane.heading}
                 initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="p-10 border border-zinc-800 flex flex-col"
               >
@@ -225,8 +225,8 @@ export function LicensingFranchising() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <motion.div
               initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.6 }}
             >
               <h2 className="text-4xl md:text-5xl mb-6">The bridge audience</h2>
@@ -246,8 +246,8 @@ export function LicensingFranchising() {
 
             <motion.div
               initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.6 }}
               className="border border-zinc-800 divide-y divide-zinc-800"
             >
@@ -273,8 +273,8 @@ export function LicensingFranchising() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.6 }}
             >
               <div className="inline-flex items-center justify-center w-20 h-20 mb-6 border border-zinc-700 rounded-full">
@@ -298,8 +298,8 @@ export function LicensingFranchising() {
 
             <motion.div
               initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
               transition={{ duration: 0.6, delay: 0.1 }}
               className="relative aspect-[4/3] overflow-hidden border border-zinc-800"
             >
@@ -318,8 +318,8 @@ export function LicensingFranchising() {
         <div className="container mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="max-w-3xl mb-16"
           >
@@ -338,8 +338,8 @@ export function LicensingFranchising() {
               <motion.div
                 key={event.title}
                 initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="border border-zinc-800 overflow-hidden group"
               >
@@ -367,8 +367,8 @@ export function LicensingFranchising() {
         <div className="container mx-auto px-6 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
           >
             <GoldRule center className="mb-6" />

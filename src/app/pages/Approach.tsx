@@ -61,8 +61,8 @@ export function Approach() {
               <motion.div
                 key={item.step}
                 initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="border-t border-zinc-800 pt-8"
               >
@@ -80,8 +80,8 @@ export function Approach() {
         <div className="container mx-auto px-6">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
             className="max-w-3xl mx-auto text-center"
           >
@@ -102,8 +102,8 @@ export function Approach() {
         <div className="container mx-auto px-6 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
             transition={{ duration: 0.6 }}
           >
             <GoldRule center className="mb-6" />
