@@ -6,7 +6,7 @@ import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { GoldRule } from "../components/GoldRule";
 import { insights } from "../data/insights";
 import { WEB3FORMS_ACCESS_KEY } from "../config";
-import { HCaptchaBox, type HCaptchaHandle } from "../components/HCaptchaBox";
+import { SliderCaptcha, type SliderCaptchaHandle } from "../components/SliderCaptcha";
 
 export function Insights() {
   const featured = insights.find((a) => a.featured) ?? insights[0];
@@ -17,12 +17,15 @@ export function Insights() {
     "idle" | "submitting" | "success" | "error"
   >("idle");
 
-  // hCaptcha. If the widget can't load we let the signup through rather than
-  // silently blocking subscribers behind a third-party script.
+  // Slide-to-verify. `captchaToken` is set to a sentinel once the visitor
+  // completes the slider; `captchaUnavailable` is retained for parity.
   const [captchaToken, setCaptchaToken] = useState("");
   const [captchaUnavailable, setCaptchaUnavailable] = useState(false);
   const [captchaMsg, setCaptchaMsg] = useState("");
-  const captchaRef = useRef<HCaptchaHandle>(null);
+  const captchaRef = useRef<SliderCaptchaHandle>(null);
+
+  // Honeypot — sent to Web3Forms, which drops submissions where it's filled.
+  const botRef = useRef<HTMLInputElement>(null);
 
   const handleSubscribe = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -48,7 +51,7 @@ export function Insights() {
           from_name: "Utkrisht Alliance Website",
           email,
           message: `Newsletter signup: ${email}`,
-          "h-captcha-response": captchaToken,
+          botcheck: botRef.current?.checked ?? false,
         }),
       });
       const data = await res.json();
@@ -237,20 +240,31 @@ export function Insights() {
               </button>
             </form>
 
-            {!captchaUnavailable && (
-              <div className="mt-6 flex justify-center">
-                <HCaptchaBox
-                  ref={captchaRef}
-                  onVerify={(token) => {
-                    setCaptchaToken(token);
-                    setCaptchaMsg("");
-                  }}
-                  onExpire={() => setCaptchaToken("")}
-                  onUnavailable={() => setCaptchaUnavailable(true)}
-                  className="min-h-[78px]"
-                />
-              </div>
-            )}
+            {/* Honeypot spam trap — bots fill this, humans never see it.
+                Web3Forms silently rejects any submission where it's set. */}
+            <input
+              ref={botRef}
+              type="checkbox"
+              name="botcheck"
+              className="hidden"
+              style={{ display: "none" }}
+              tabIndex={-1}
+              autoComplete="off"
+            />
+
+            {/* Slide-to-verify challenge */}
+            <div className="mt-6 flex justify-center">
+              <SliderCaptcha
+                ref={captchaRef}
+                onVerify={(token) => {
+                  setCaptchaToken(token);
+                  setCaptchaMsg("");
+                }}
+                onExpire={() => setCaptchaToken("")}
+                onUnavailable={() => setCaptchaUnavailable(true)}
+                className="w-full max-w-sm"
+              />
+            </div>
 
             {captchaMsg && (
               <p className="text-red-400 text-sm mt-4">{captchaMsg}</p>

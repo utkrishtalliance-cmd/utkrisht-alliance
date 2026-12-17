@@ -3,7 +3,7 @@ import { Users, ArrowRight, Check } from "lucide-react";
 import { GoldRule } from "../components/GoldRule";
 import { useRef, useState } from "react";
 import { WEB3FORMS_ACCESS_KEY, CONTACT_EMAIL } from "../config";
-import { HCaptchaBox, type HCaptchaHandle } from "../components/HCaptchaBox";
+import { SliderCaptcha, type SliderCaptchaHandle } from "../components/SliderCaptcha";
 
 // Dedicated influencer-roster request — kept separate from the general contact
 // form so brand/agency roster leads arrive clean and pre-qualified. Delivery
@@ -67,7 +67,10 @@ export function RequestRoster() {
 
   const [captchaToken, setCaptchaToken] = useState("");
   const [captchaUnavailable, setCaptchaUnavailable] = useState(false);
-  const captchaRef = useRef<HCaptchaHandle>(null);
+  const captchaRef = useRef<SliderCaptchaHandle>(null);
+
+  // Honeypot — sent to Web3Forms, which drops submissions where it's filled.
+  const botRef = useRef<HTMLInputElement>(null);
 
   const resetCaptcha = () => {
     setCaptchaToken("");
@@ -110,7 +113,7 @@ export function RequestRoster() {
             budget: formData.budget,
             timeline: formData.timeline,
             message: formData.message,
-            "h-captcha-response": captchaToken,
+            botcheck: botRef.current?.checked ?? false,
           }),
         });
         const data = await response.json();
@@ -298,8 +301,10 @@ export function RequestRoster() {
                   />
                 </div>
 
-                {/* Honeypot spam trap — bots fill this, humans never see it */}
+                {/* Honeypot spam trap — bots fill this, humans never see it.
+                    Web3Forms silently rejects any submission where it's set. */}
                 <input
+                  ref={botRef}
                   type="checkbox"
                   name="botcheck"
                   className="hidden"
@@ -308,18 +313,17 @@ export function RequestRoster() {
                   autoComplete="off"
                 />
 
-                {!captchaUnavailable && (
-                  <HCaptchaBox
-                    ref={captchaRef}
-                    onVerify={(token) => {
-                      setCaptchaToken(token);
-                      if (status === "error") setStatus("idle");
-                    }}
-                    onExpire={() => setCaptchaToken("")}
-                    onUnavailable={() => setCaptchaUnavailable(true)}
-                    className="min-h-[78px]"
-                  />
-                )}
+                {/* Slide-to-verify challenge */}
+                <SliderCaptcha
+                  ref={captchaRef}
+                  onVerify={(token) => {
+                    setCaptchaToken(token);
+                    if (status === "error") setStatus("idle");
+                  }}
+                  onExpire={() => setCaptchaToken("")}
+                  onUnavailable={() => setCaptchaUnavailable(true)}
+                  className="min-h-[44px]"
+                />
 
                 <button
                   type="submit"

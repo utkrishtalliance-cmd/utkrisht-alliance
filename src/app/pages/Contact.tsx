@@ -4,7 +4,7 @@ import { GoldRule } from "../components/GoldRule";
 import { useRef, useState } from "react";
 import { useSearchParams } from "react-router";
 import { WEB3FORMS_ACCESS_KEY, CONTACT_EMAIL } from "../config";
-import { HCaptchaBox, type HCaptchaHandle } from "../components/HCaptchaBox";
+import { SliderCaptcha, type SliderCaptchaHandle } from "../components/SliderCaptcha";
 import { SHOW_PHONE, SHOW_NETWORKING } from "../featureFlags";
 import { trackEvent } from "../analytics";
 
@@ -113,12 +113,16 @@ export function Contact() {
   >("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
-  // hCaptcha state. `captchaUnavailable` flips to true if the widget errors or
-  // the script can't load at all — in that case we let the submission through
-  // rather than trapping a real lead behind a broken third-party script.
+  // Slide-to-verify state. `captchaToken` is set to a sentinel once the visitor
+  // completes the slider; `captchaUnavailable` is retained for parity but never
+  // flips (the slider has no external script that can fail).
   const [captchaToken, setCaptchaToken] = useState("");
   const [captchaUnavailable, setCaptchaUnavailable] = useState(false);
-  const captchaRef = useRef<HCaptchaHandle>(null);
+  const captchaRef = useRef<SliderCaptchaHandle>(null);
+
+  // Honeypot — read at submit and sent to Web3Forms, which drops any submission
+  // where this hidden field is filled. This is the real, server-side bot check.
+  const botRef = useRef<HTMLInputElement>(null);
 
   const resetCaptcha = () => {
     setCaptchaToken("");
@@ -159,7 +163,7 @@ export function Contact() {
             company: formData.company,
             interest: formData.interest,
             message: formData.message,
-            "h-captcha-response": captchaToken,
+            botcheck: botRef.current?.checked ?? false,
           }),
         });
         const data = await response.json();
@@ -359,8 +363,10 @@ export function Contact() {
                   />
                 </div>
 
-                {/* Honeypot spam trap — bots fill this, humans never see it */}
+                {/* Honeypot spam trap — bots fill this, humans never see it.
+                    Web3Forms silently rejects any submission where it's set. */}
                 <input
+                  ref={botRef}
                   type="checkbox"
                   name="botcheck"
                   className="hidden"
@@ -369,20 +375,17 @@ export function Contact() {
                   autoComplete="off"
                 />
 
-                {/* hCaptcha — hidden entirely if the widget can't load, so a
-                    broken script never blocks a genuine inquiry */}
-                {!captchaUnavailable && (
-                  <HCaptchaBox
-                    ref={captchaRef}
-                    onVerify={(token) => {
-                      setCaptchaToken(token);
-                      if (status === "error") setStatus("idle");
-                    }}
-                    onExpire={() => setCaptchaToken("")}
-                    onUnavailable={() => setCaptchaUnavailable(true)}
-                    className="min-h-[78px]"
-                  />
-                )}
+                {/* Slide-to-verify challenge */}
+                <SliderCaptcha
+                  ref={captchaRef}
+                  onVerify={(token) => {
+                    setCaptchaToken(token);
+                    if (status === "error") setStatus("idle");
+                  }}
+                  onExpire={() => setCaptchaToken("")}
+                  onUnavailable={() => setCaptchaUnavailable(true)}
+                  className="min-h-[44px]"
+                />
 
                 <button
                   type="submit"

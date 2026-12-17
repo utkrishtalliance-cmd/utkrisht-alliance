@@ -3,7 +3,7 @@ import { Camera, Sparkles, Calendar, Users, Send } from "lucide-react";
 import { GoldRule } from "../components/GoldRule";
 import { useRef, useState } from "react";
 import { WEB3FORMS_ACCESS_KEY, CONTACT_EMAIL } from "../config";
-import { HCaptchaBox, type HCaptchaHandle } from "../components/HCaptchaBox";
+import { SliderCaptcha, type SliderCaptchaHandle } from "../components/SliderCaptcha";
 import { trackEvent } from "../analytics";
 
 type CreatorForm = {
@@ -91,7 +91,10 @@ export function Creators() {
 
   const [captchaToken, setCaptchaToken] = useState("");
   const [captchaUnavailable, setCaptchaUnavailable] = useState(false);
-  const captchaRef = useRef<HCaptchaHandle>(null);
+  const captchaRef = useRef<SliderCaptchaHandle>(null);
+
+  // Honeypot — sent to Web3Forms, which drops submissions where it's filled.
+  const botRef = useRef<HTMLInputElement>(null);
 
   const resetCaptcha = () => {
     setCaptchaToken("");
@@ -142,7 +145,7 @@ export function Creators() {
             location: formData.location,
             portfolio: formData.portfolio,
             message: formData.message,
-            "h-captcha-response": captchaToken,
+            botcheck: botRef.current?.checked ?? false,
           }),
         });
         const data = await response.json();
@@ -402,7 +405,20 @@ export function Creators() {
                   />
                 </div>
 
-                <HCaptchaBox
+                {/* Honeypot spam trap — bots fill this, humans never see it.
+                    Web3Forms silently rejects any submission where it's set. */}
+                <input
+                  ref={botRef}
+                  type="checkbox"
+                  name="botcheck"
+                  className="hidden"
+                  style={{ display: "none" }}
+                  tabIndex={-1}
+                  autoComplete="off"
+                />
+
+                {/* Slide-to-verify challenge */}
+                <SliderCaptcha
                   ref={captchaRef}
                   onVerify={setCaptchaToken}
                   onExpire={() => setCaptchaToken("")}

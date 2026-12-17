@@ -132,8 +132,9 @@
 
     <footer class="reveal d6">
       <span>Toronto, Ontario <span class="sep">·</span> Operating Globally</span>
-      <span>&copy; 2026 Utkrisht Alliance</span>
+      <span>&copy; <span id="year">2026</span> Utkrisht Alliance. All rights reserved.</span>
     </footer>
   </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

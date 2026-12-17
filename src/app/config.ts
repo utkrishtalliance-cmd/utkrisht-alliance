@@ -4,8 +4,7 @@
 export const WEB3FORMS_ACCESS_KEY: string = "d1ac73d9-0056-4e75-94a0-8a0d985e9149";
 export const CONTACT_EMAIL = "info@utkrishtalliance.com";
 
-// hCaptcha spam protection. This is Web3Forms' own shared sitekey, documented
-// for zero-config use on the free plan — no hCaptcha account needed. Swap it
-// for a self-managed sitekey if we ever want our own hCaptcha analytics.
-// Submissions send the token as `h-captcha-response`, which Web3Forms verifies.
-export const HCAPTCHA_SITEKEY = "50b2fe65-b00b-4b9e-ad62-3ba471098be2";
+// Spam protection is handled by a client-side slide-to-verify challenge
+// (components/SliderCaptcha) plus a hidden `botcheck` honeypot field that each
+// form sends to Web3Forms; Web3Forms silently drops any submission where the
+// honeypot is filled. No third-party captcha script or sitekey is used.
