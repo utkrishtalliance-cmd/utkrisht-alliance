@@ -1,28 +1,33 @@
+import { lazy } from "react";
 import { createBrowserRouter, redirect } from "react-router";
 import { Layout } from "./components/Layout";
-import { Home } from "./pages/Home";
-import { About } from "./pages/About";
-import { Approach } from "./pages/Approach";
-import { Careers } from "./pages/Careers";
-import { Services } from "./pages/Services";
-import { Events } from "./pages/Events";
-import { Partner } from "./pages/Partner";
-import { Media } from "./pages/Media";
-import { Insights } from "./pages/Insights";
-import { InsightArticle } from "./pages/InsightArticle";
-import { Contact } from "./pages/Contact";
-import { RequestRoster } from "./pages/RequestRoster";
-import { Creators } from "./pages/Creators";
-import { ArtsArchitecture } from "./pages/ArtsArchitecture";
-import { Privacy } from "./pages/Privacy";
-import { Terms } from "./pages/Terms";
-import { Brand } from "./pages/Brand";
-import { SignatureExperiences } from "./pages/SignatureExperiences";
-import { ServiceDetail } from "./components/ServiceDetail";
-import { LicensingFranchising } from "./pages/LicensingFranchising";
-import { SegmentPage } from "./components/SegmentPage";
 import { SEGMENTS } from "./data/segments";
 import { SHOW_MEDIA_PAGE, SHOW_NETWORKING } from "./featureFlags";
+
+// Pages are code-split: each becomes its own chunk, loaded on demand behind the
+// <Suspense> boundary in Layout. This keeps the initial bundle small so the
+// first paint happens fast. Pages use named exports, so map them to `default`.
+const Home = lazy(() => import("./pages/Home").then((m) => ({ default: m.Home })));
+const About = lazy(() => import("./pages/About").then((m) => ({ default: m.About })));
+const Approach = lazy(() => import("./pages/Approach").then((m) => ({ default: m.Approach })));
+const Careers = lazy(() => import("./pages/Careers").then((m) => ({ default: m.Careers })));
+const Services = lazy(() => import("./pages/Services").then((m) => ({ default: m.Services })));
+const Events = lazy(() => import("./pages/Events").then((m) => ({ default: m.Events })));
+const Partner = lazy(() => import("./pages/Partner").then((m) => ({ default: m.Partner })));
+const Media = lazy(() => import("./pages/Media").then((m) => ({ default: m.Media })));
+const Insights = lazy(() => import("./pages/Insights").then((m) => ({ default: m.Insights })));
+const InsightArticle = lazy(() => import("./pages/InsightArticle").then((m) => ({ default: m.InsightArticle })));
+const Contact = lazy(() => import("./pages/Contact").then((m) => ({ default: m.Contact })));
+const RequestRoster = lazy(() => import("./pages/RequestRoster").then((m) => ({ default: m.RequestRoster })));
+const Creators = lazy(() => import("./pages/Creators").then((m) => ({ default: m.Creators })));
+const ArtsArchitecture = lazy(() => import("./pages/ArtsArchitecture").then((m) => ({ default: m.ArtsArchitecture })));
+const Privacy = lazy(() => import("./pages/Privacy").then((m) => ({ default: m.Privacy })));
+const Terms = lazy(() => import("./pages/Terms").then((m) => ({ default: m.Terms })));
+const Brand = lazy(() => import("./pages/Brand").then((m) => ({ default: m.Brand })));
+const SignatureExperiences = lazy(() => import("./pages/SignatureExperiences").then((m) => ({ default: m.SignatureExperiences })));
+const ServiceDetail = lazy(() => import("./components/ServiceDetail").then((m) => ({ default: m.ServiceDetail })));
+const LicensingFranchising = lazy(() => import("./pages/LicensingFranchising").then((m) => ({ default: m.LicensingFranchising })));
+const SegmentPage = lazy(() => import("./components/SegmentPage").then((m) => ({ default: m.SegmentPage })));
 
 export const router = createBrowserRouter([
   {

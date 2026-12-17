@@ -145,8 +145,7 @@ function gridCols(n: number): string {
 
 const fadeUp = {
   initial: { opacity: 0, y: 20 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true },
+  animate: { opacity: 1, y: 0 },
   transition: { duration: 0.6 },
 };
 
@@ -312,7 +311,7 @@ function Section({
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
-          whileInView={{ opacity: 1, x: 0 }}
+          animate={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
@@ -335,7 +334,7 @@ function Section({
 
         <motion.div
           initial={{ opacity: 0, x: 20 }}
-          whileInView={{ opacity: 1, x: 0 }}
+          animate={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
           className="border border-zinc-800 p-8 space-y-5"
