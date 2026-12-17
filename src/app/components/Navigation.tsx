@@ -121,12 +121,12 @@ export function Navigation() {
             <img
               src="/utkrisht-logo-wide.png"
               alt="Utkrisht Alliance"
-              className="h-9 md:h-11 lg:h-14 w-auto"
+              className="h-9 md:h-11 xl:h-14 w-auto"
             />
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden xl:flex items-center gap-7">
+          <div className="hidden lg:flex items-center gap-3 xl:gap-7">
             {NAV.map((item) =>
               item.children ? (
                 <div key={item.label} className="relative group">
@@ -171,7 +171,7 @@ export function Navigation() {
               <Link
                 key={c.to}
                 to={c.to}
-                className="whitespace-nowrap text-xs xl:text-sm uppercase tracking-wide xl:tracking-wider border border-[#c7a468] text-[#c7a468] px-3 xl:px-4 py-2 transition-colors hover:bg-[#c7a468] hover:text-black"
+                className="whitespace-nowrap text-xs xl:text-sm uppercase tracking-wide xl:tracking-wider border border-[#c7a468] text-[#c7a468] px-2.5 xl:px-4 py-2 transition-colors hover:bg-[#c7a468] hover:text-black"
               >
                 {c.label}
               </Link>
@@ -181,7 +181,7 @@ export function Navigation() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="xl:hidden text-white text-sm uppercase tracking-wider border border-white/40 px-4 py-2 transition-colors hover:border-[#c7a468] hover:text-[#c7a468]"
+            className="lg:hidden text-white text-sm uppercase tracking-wider border border-white/40 px-4 py-2 transition-colors hover:border-[#c7a468] hover:text-[#c7a468]"
             aria-expanded={isOpen}
           >
             {isOpen ? "Close" : "Menu"}
@@ -197,7 +197,7 @@ export function Navigation() {
               // Instant exit: the nav background turns transparent on close,
               // so an animated exit would overlap the hero text.
               exit={{ opacity: 0, height: 0, transition: { duration: 0 } }}
-              className="xl:hidden overflow-hidden"
+              className="lg:hidden overflow-hidden"
             >
               <div className="flex flex-col gap-5 pt-6 pb-4">
                 {NAV.map((item) =>
