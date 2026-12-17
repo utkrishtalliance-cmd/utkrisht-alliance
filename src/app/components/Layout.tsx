@@ -1,5 +1,5 @@
 import { Outlet } from "react-router";
-import { useEffect } from "react";
+import { Suspense, useEffect } from "react";
 import { useLocation } from "react-router";
 import { Navigation } from "./Navigation";
 import { Footer } from "./Footer";
@@ -25,7 +25,11 @@ export function Layout() {
       <CursorGlow />
       <Navigation />
       <main>
-        <Outlet />
+        {/* min-h-screen fallback keeps the navy canvas (no white flash) and
+            holds the footer in place while a route's chunk loads. */}
+        <Suspense fallback={<div className="min-h-screen" />}>
+          <Outlet />
+        </Suspense>
       </main>
       <Footer />
     </div>

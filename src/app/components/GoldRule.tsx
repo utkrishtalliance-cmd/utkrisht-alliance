@@ -18,16 +18,18 @@ export function GoldRule({
   immediate?: boolean;
   delay?: number;
 }) {
+  // Always draw in on mount. (Previously scroll-gated via whileInView, which
+  // could leave the rule — and the content it anchors — invisible on some
+  // loads/browsers and in full-page screenshots. `immediate` is kept for API
+  // compatibility but no longer changes behaviour.)
+  void immediate;
   const reveal = { width: "3.5rem", opacity: 1 };
-  const motionProps = immediate
-    ? { animate: reveal }
-    : { whileInView: reveal, viewport: { once: true } };
 
   return (
     <motion.span
       aria-hidden="true"
       initial={{ width: 0, opacity: 0 }}
-      {...motionProps}
+      animate={reveal}
       transition={{ duration: 0.9, delay, ease: [0.22, 1, 0.36, 1] }}
       className={`block h-px bg-[#c7a468] ${center ? "mx-auto" : ""} ${className}`}
     />
