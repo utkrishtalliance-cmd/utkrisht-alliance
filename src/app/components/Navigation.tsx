@@ -12,9 +12,8 @@ type NavItem = { to?: string; label: string; alignRight?: boolean; children?: Na
 // ("About Us", "All Services", "All Experiences") rather than making the parent
 // both a link and a menu.
 const NAV: NavItem[] = [
-  { to: "/", label: "Home" },
   {
-    label: "About",
+    label: "Company",
     children: [
       { to: "/about", label: "About Us" },
       { to: "/approach", label: "Approach" },
@@ -121,7 +120,7 @@ export function Navigation() {
             <img
               src="/utkrisht-logo-wide.png"
               alt="Utkrisht Alliance"
-              className="h-9 md:h-11 xl:h-14 w-auto"
+              className="h-12 md:h-14 xl:h-16 w-auto"
             />
           </Link>
 

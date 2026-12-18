@@ -48,7 +48,7 @@ export function Footer() {
                 <dd className="inline text-gray-400"> — the mark it leaves, long after.</dd>
               </div>
             </dl>
-            <div className="flex flex-wrap items-center gap-5 mt-6">
+            <div className="flex flex-nowrap items-center gap-4 mt-6">
               <a
                 href="https://www.instagram.com/utkrishtalliance/"
                 target="_blank"
