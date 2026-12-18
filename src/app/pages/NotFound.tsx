@@ -1,18 +1,9 @@
 import { Link } from "react-router";
-import { useEffect } from "react";
-import { setNotFound, applyPageMeta } from "../seo";
 
-// Catch-all page for unmatched routes. Because this SPA is served with a
-// catch-all rewrite (vercel.json), unknown URLs would otherwise render a page
-// with the homepage's indexable head. Flipping the not-found flag makes the
-// shared SEO logic emit a noindex head so junk URLs don't get indexed.
+// Catch-all page for unmatched routes. The Layout route's `meta` export emits a
+// noindex head for any pathname it doesn't recognise (see seo.ts `lookup`), so
+// junk URLs are not indexed — no per-component meta handling needed here.
 export function NotFound() {
-  useEffect(() => {
-    setNotFound(true);
-    applyPageMeta(window.location.pathname);
-    return () => setNotFound(false);
-  }, []);
-
   return (
     <section className="min-h-screen flex items-center justify-center px-6 py-32">
       <div className="text-center max-w-xl">
@@ -34,3 +25,5 @@ export function NotFound() {
     </section>
   );
 }
+
+export default NotFound;

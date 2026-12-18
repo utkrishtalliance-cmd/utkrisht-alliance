@@ -5,3 +5,5 @@ dist/
 .vite/
 
 .vercel
+build/
+.react-router/

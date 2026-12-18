@@ -390,3 +390,5 @@ export function LicensingFranchising() {
     </div>
   );
 }
+
+export default LicensingFranchising;

@@ -1,13 +1,22 @@
 import { motion } from "motion/react";
+import { Navigate } from "react-router";
 import { Play, Image as ImageIcon, FileText } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { GoldRule } from "../components/GoldRule";
+import { SHOW_MEDIA_PAGE } from "../featureFlags";
 
 // Toggle for the "Press & Features" section. Kept OFF until we have press
 // coverage as a new business. Flip to `true` to bring the section back.
 const SHOW_PRESS_FEATURES = false;
 
 export function Media() {
+  // Page gated off until there is real portfolio content. /media is excluded
+  // from prerender; a direct hit falls through to the SPA shell and redirects
+  // here (mirrors the old router loader redirect).
+  if (!SHOW_MEDIA_PAGE) {
+    return <Navigate to="/" replace />;
+  }
+
   const portfolioItems = [
     {
       title: "Luxury Fashion Week 2025",
@@ -283,3 +292,5 @@ export function Media() {
     </div>
   );
 }
+
+export default Media;

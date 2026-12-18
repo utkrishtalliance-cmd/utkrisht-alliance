@@ -1,9 +1,12 @@
-// Lightweight client-side SEO: per-route <title> + meta description + canonical
-// + Open Graph/Twitter overrides. This SPA has no SSR, so social crawlers (which
-// do not run JS) read the STATIC tags in index.html — those cover the brand for
-// any shared link. This module additionally keeps the browser tab, accessibility
-// tree, and JS-rendering crawlers (e.g. Googlebot) correct per page. Per-page
-// social previews would require prerendering/SSR — a later enhancement.
+// Per-route head metadata (title, description, canonical, Open Graph, Twitter),
+// emitted as React Router meta descriptors. In framework mode these render into
+// the prerendered static HTML, so non-JS crawlers and AI answer engines see the
+// correct per-page metadata with no client-side patching. The visual Layout
+// route (components/Layout.tsx) exports `meta` and delegates to
+// metaDescriptorsFor, so this one module covers every route by pathname.
+
+import type { MetaDescriptor } from "react-router";
+import { insights } from "./data/insights";
 
 export const SITE = {
   name: "Utkrisht Alliance",
@@ -213,81 +216,66 @@ const PAGE_META: Record<string, Meta> = {
   },
 };
 
-// The Insights article page (code-split) injects its own title/description here
-// on mount, so the full article data stays out of the main bundle. metaFor reads
-// it for any /insights/<slug> path; it is cleared on unmount.
-let articleMeta: Meta | null = null;
-export function setArticleMeta(meta: Meta | null) {
-  articleMeta = meta;
-}
+// Resolve title + description for a pathname. Static, service and segment pages
+// are keyed by full path in PAGE_META; /insights/<slug> is looked up from the
+// insights data; anything else is treated as a 404 (noindex).
+function lookup(pathname: string): {
+  title: string;
+  description: string;
+  index: boolean;
+} {
+  const base = PAGE_META[pathname];
+  if (base) return { ...base, index: true };
 
-export function metaFor(pathname: string): Meta & { canonical: string } {
-  const meta =
-    PAGE_META[pathname] ??
-    (pathname.startsWith("/insights/")
-      ? articleMeta ?? {
-          title: "Insights — Utkrisht Alliance",
-          description: SITE.defaultDescription,
-        }
-      : { title: SITE.defaultTitle, description: SITE.defaultDescription });
-  return { ...meta, canonical: SITE.url + pathname };
-}
-
-// Sets/updates a <meta> (by name or property) in <head>, creating it if absent.
-function setMeta(attr: "name" | "property", key: string, content: string) {
-  let el = document.head.querySelector<HTMLMetaElement>(
-    `meta[${attr}="${key}"]`
-  );
-  if (!el) {
-    el = document.createElement("meta");
-    el.setAttribute(attr, key);
-    document.head.appendChild(el);
+  if (pathname.startsWith("/insights/")) {
+    const slug = decodeURIComponent(
+      pathname.slice("/insights/".length).replace(/\/+$/, "")
+    );
+    const article = insights.find((a) => a.slug === slug);
+    if (article) {
+      return {
+        title: `${article.title} — Utkrisht Alliance`,
+        description: article.excerpt,
+        index: true,
+      };
+    }
+    // Unknown slug → the page redirects to /insights; mark noindex.
+    return {
+      title: "Insights — Utkrisht Alliance",
+      description: SITE.defaultDescription,
+      index: false,
+    };
   }
-  el.setAttribute("content", content);
+
+  // Unknown path (catch-all / 404).
+  return {
+    title: "Page not found — Utkrisht Alliance",
+    description:
+      "This page doesn’t exist. Explore Utkrisht Alliance’s services, signature experiences and events.",
+    index: false,
+  };
 }
 
-function setCanonical(href: string) {
-  let el = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-  if (!el) {
-    el = document.createElement("link");
-    el.setAttribute("rel", "canonical");
-    document.head.appendChild(el);
-  }
-  el.setAttribute("href", href);
-}
-
-// When the catch-all (NotFound) route is mounted it flips this on (and off on
-// unmount). Layout's effect runs after the route's effect, so applyPageMeta sees
-// the flag and emits a noindex 404 head instead of the default page head.
-let notFound = false;
-export function setNotFound(value: boolean) {
-  notFound = value;
-}
-
-export function applyPageMeta(pathname: string) {
-  if (notFound) {
-    const title = "Page not found — Utkrisht Alliance";
-    const description =
-      "This page doesn’t exist. Explore Utkrisht Alliance’s services, signature experiences and events.";
-    document.title = title;
-    setMeta("name", "description", description);
-    setMeta("name", "robots", "noindex, follow");
-    setCanonical(`${SITE.url}${pathname}`);
-    setMeta("property", "og:title", title);
-    setMeta("property", "og:description", description);
-    setMeta("property", "og:url", `${SITE.url}${pathname}`);
-    setMeta("name", "twitter:title", title);
-    setMeta("name", "twitter:description", description);
-    return;
-  }
-  const { title, description, canonical } = metaFor(pathname);
-  document.title = title;
-  setMeta("name", "description", description);
-  setMeta("name", "robots", "index, follow");
-  setCanonical(canonical);
-  setMeta("property", "og:title", title);
-  setMeta("property", "og:description", description);
-  setMeta("property", "og:url", canonical);
-  setMeta("name", "twitter:title", title);
-  setMeta("name", "twitter:description", description);
+// Build the React Router meta descriptor list for a pathname. Rendered into the
+// static HTML <head> at prerender time, and kept correct on client navigation.
+// Invariant tags (og:image, og:type, og:site_name, twitter:card, twitter:image)
+// live statically in root.tsx, so they are intentionally not repeated here.
+export function metaDescriptorsFor(pathname: string): MetaDescriptor[] {
+  // Prerender passes directory-style paths with a trailing slash ("/about/");
+  // client navigation passes none ("/about"). Normalise so PAGE_META lookups
+  // and the canonical URL match in both cases (root "/" is left as-is).
+  const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
+  const { title, description, index } = lookup(path);
+  const canonical = SITE.url + path;
+  return [
+    { title },
+    { name: "description", content: description },
+    { name: "robots", content: index ? "index, follow" : "noindex, follow" },
+    { tagName: "link", rel: "canonical", href: canonical },
+    { property: "og:title", content: title },
+    { property: "og:description", content: description },
+    { property: "og:url", content: canonical },
+    { name: "twitter:title", content: title },
+    { name: "twitter:description", content: description },
+  ];
 }

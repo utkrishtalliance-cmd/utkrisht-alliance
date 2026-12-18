@@ -338,3 +338,5 @@ export function SignatureExperiences() {
     </div>
   );
 }
+
+export default SignatureExperiences;

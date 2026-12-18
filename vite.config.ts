@@ -1,9 +1,14 @@
-import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react";
+import { reactRouter } from "@react-router/dev/vite";
 import tailwindcss from "@tailwindcss/vite";
-import { sitemapPlugin } from "./scripts/sitemap-plugin";
+import { defineConfig } from "vite";
 
-// https://vite.dev/config/
+// reactRouter() provides React support itself (replaces @vitejs/plugin-react)
+// and takes over HTML generation from index.html via root.tsx. __BUILD_YEAR__ is
+// baked at build time so the footer copyright year is identical in the
+// prerendered HTML and after hydration (no year-boundary mismatch).
 export default defineConfig({
-  plugins: [react(), tailwindcss(), sitemapPlugin()],
+  define: {
+    __BUILD_YEAR__: JSON.stringify(new Date().getFullYear()),
+  },
+  plugins: [tailwindcss(), reactRouter()],
 });
