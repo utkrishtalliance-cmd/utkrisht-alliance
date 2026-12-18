@@ -148,3 +148,5 @@ export function InsightArticle() {
     </div>
   );
 }
+
+export default InsightArticle;
