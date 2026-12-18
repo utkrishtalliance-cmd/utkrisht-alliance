@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://utkrishtalliance.com/sitemap.xml
+Sitemap: https://www.utkrishtalliance.com/sitemap.xml

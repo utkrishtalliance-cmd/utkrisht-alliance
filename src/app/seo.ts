@@ -7,11 +7,11 @@
 
 export const SITE = {
   name: "Utkrisht Alliance",
-  url: "https://utkrishtalliance.com",
+  url: "https://www.utkrishtalliance.com",
   defaultTitle: "Utkrisht Alliance — Curating Luxury Experiences | Toronto",
   defaultDescription:
     "Utkrisht Alliance is a Toronto-based luxury media & events house. We create and own the rooms where luxury brands meet discerning, high-value audiences — across Canada and the wider world.",
-  ogImage: "https://utkrishtalliance.com/og-image.jpg",
+  ogImage: "https://www.utkrishtalliance.com/og-image.jpg",
 };
 
 type Meta = { title: string; description: string };
@@ -248,10 +248,34 @@ function setCanonical(href: string) {
   el.setAttribute("href", href);
 }
 
+// When the catch-all (NotFound) route is mounted it flips this on (and off on
+// unmount). Layout's effect runs after the route's effect, so applyPageMeta sees
+// the flag and emits a noindex 404 head instead of the default page head.
+let notFound = false;
+export function setNotFound(value: boolean) {
+  notFound = value;
+}
+
 export function applyPageMeta(pathname: string) {
+  if (notFound) {
+    const title = "Page not found — Utkrisht Alliance";
+    const description =
+      "This page doesn’t exist. Explore Utkrisht Alliance’s services, signature experiences and events.";
+    document.title = title;
+    setMeta("name", "description", description);
+    setMeta("name", "robots", "noindex, follow");
+    setCanonical(`${SITE.url}${pathname}`);
+    setMeta("property", "og:title", title);
+    setMeta("property", "og:description", description);
+    setMeta("property", "og:url", `${SITE.url}${pathname}`);
+    setMeta("name", "twitter:title", title);
+    setMeta("name", "twitter:description", description);
+    return;
+  }
   const { title, description, canonical } = metaFor(pathname);
   document.title = title;
   setMeta("name", "description", description);
+  setMeta("name", "robots", "index, follow");
   setCanonical(canonical);
   setMeta("property", "og:title", title);
   setMeta("property", "og:description", description);

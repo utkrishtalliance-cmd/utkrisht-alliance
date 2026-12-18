@@ -28,6 +28,7 @@ const SignatureExperiences = lazy(() => import("./pages/SignatureExperiences").t
 const ServiceDetail = lazy(() => import("./components/ServiceDetail").then((m) => ({ default: m.ServiceDetail })));
 const LicensingFranchising = lazy(() => import("./pages/LicensingFranchising").then((m) => ({ default: m.LicensingFranchising })));
 const SegmentPage = lazy(() => import("./components/SegmentPage").then((m) => ({ default: m.SegmentPage })));
+const NotFound = lazy(() => import("./pages/NotFound").then((m) => ({ default: m.NotFound })));
 
 export const router = createBrowserRouter([
   {
@@ -76,6 +77,7 @@ export const router = createBrowserRouter([
       { path: "privacy", Component: Privacy },
       { path: "terms", Component: Terms },
       { path: "brand", Component: Brand },
+      { path: "*", Component: NotFound },
     ],
   },
 ]);

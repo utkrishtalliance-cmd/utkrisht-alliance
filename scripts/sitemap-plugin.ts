@@ -5,10 +5,10 @@ import { resolve } from "node:path";
 // Generates dist/sitemap.xml at build time from the router's data files, so new
 // services, insights and experience verticals — and feature-flag changes — are
 // always reflected without hand-editing a static file. Paths use the canonical
-// (non-www) origin, matching the <link rel="canonical"> in index.html and the
-// Sitemap line in public/robots.txt.
+// www origin (the apex 308-redirects to www), matching the <link rel="canonical">
+// in index.html / src/app/seo.ts and the Sitemap line in public/robots.txt.
 
-const ORIGIN = "https://utkrishtalliance.com";
+const ORIGIN = "https://www.utkrishtalliance.com";
 
 type Entry = { path: string; changefreq: string; priority: string };
 
