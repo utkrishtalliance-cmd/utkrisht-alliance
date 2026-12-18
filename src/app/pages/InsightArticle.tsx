@@ -1,13 +1,28 @@
 import { useParams, Link, Navigate } from "react-router";
+import { useEffect } from "react";
 import { motion } from "motion/react";
 import { Calendar, User, ArrowLeft } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import { GoldRule } from "../components/GoldRule";
 import { insights } from "../data/insights";
+import { setArticleMeta, applyPageMeta } from "../seo";
 
 export function InsightArticle() {
   const { slug } = useParams();
   const article = insights.find((a) => a.slug === slug);
+
+  // Feed this article's title/description to the shared SEO logic so the tab
+  // title and meta are per-article (not the generic "Insights"). Keyed on slug
+  // so it updates when navigating between articles; cleared on unmount.
+  useEffect(() => {
+    if (!article) return;
+    setArticleMeta({
+      title: `${article.title} — Utkrisht Alliance`,
+      description: article.excerpt,
+    });
+    applyPageMeta(`/insights/${article.slug}`);
+    return () => setArticleMeta(null);
+  }, [article]);
 
   // Unknown slug → send readers back to the Insights index.
   if (!article) {

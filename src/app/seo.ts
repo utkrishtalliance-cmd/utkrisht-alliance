@@ -213,11 +213,19 @@ const PAGE_META: Record<string, Meta> = {
   },
 };
 
+// The Insights article page (code-split) injects its own title/description here
+// on mount, so the full article data stays out of the main bundle. metaFor reads
+// it for any /insights/<slug> path; it is cleared on unmount.
+let articleMeta: Meta | null = null;
+export function setArticleMeta(meta: Meta | null) {
+  articleMeta = meta;
+}
+
 export function metaFor(pathname: string): Meta & { canonical: string } {
   const meta =
     PAGE_META[pathname] ??
     (pathname.startsWith("/insights/")
-      ? {
+      ? articleMeta ?? {
           title: "Insights — Utkrisht Alliance",
           description: SITE.defaultDescription,
         }
