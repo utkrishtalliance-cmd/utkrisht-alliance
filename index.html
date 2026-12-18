@@ -47,6 +47,61 @@
       content="A Toronto-based luxury media & events house — we create and own the rooms where luxury brands meet discerning, high-value audiences."
     />
     <meta name="twitter:image" content="https://www.utkrishtalliance.com/og-image.jpg" />
+
+    <!-- Organization + WebSite structured data (JSON-LD). Static here so it is in
+         the served HTML for every crawler; per-page schema (e.g. Article) is added
+         by the relevant page component. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.utkrishtalliance.com/#organization",
+            "name": "Utkrisht Alliance",
+            "url": "https://www.utkrishtalliance.com/",
+            "logo": "https://www.utkrishtalliance.com/favicon-512.png",
+            "image": "https://www.utkrishtalliance.com/og-image.jpg",
+            "description": "Utkrisht Alliance is a Toronto-based luxury media & events house. We create and own the rooms where luxury brands meet discerning, high-value audiences — across Canada and the wider world.",
+            "email": "info@utkrishtalliance.com",
+            "telephone": "+1-877-770-0321",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "717 Mohawk Road",
+              "addressLocality": "Ancaster",
+              "addressRegion": "ON",
+              "postalCode": "L9G 2X1",
+              "addressCountry": "CA"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+1-877-770-0321",
+              "email": "info@utkrishtalliance.com",
+              "contactType": "customer service",
+              "areaServed": ["CA", "US", "IN", "GB"],
+              "availableLanguage": ["en"]
+            },
+            "sameAs": [
+              "https://www.instagram.com/utkrishtalliance/",
+              "https://www.facebook.com/utkrishtalliance",
+              "https://www.tiktok.com/@utkrishtalliance",
+              "https://www.pinterest.com/utkrishtalliance/",
+              "https://www.linkedin.com/company/utkrisht-alliance/",
+              "https://www.youtube.com/@UtkrishtAlliance"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.utkrishtalliance.com/#website",
+            "url": "https://www.utkrishtalliance.com/",
+            "name": "Utkrisht Alliance",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://www.utkrishtalliance.com/#organization" }
+          }
+        ]
+      }
+    </script>
+
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />

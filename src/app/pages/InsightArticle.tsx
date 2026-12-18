@@ -14,8 +14,47 @@ export function InsightArticle() {
     return <Navigate to="/insights" replace />;
   }
 
+  // Normalise the human date ("December 13, 2026") to YYYY-MM-DD using local
+  // components so the value doesn't shift across the UTC boundary.
+  const isoDate = (() => {
+    const d = new Date(article.date);
+    if (isNaN(d.getTime())) return undefined;
+    const p = (n: number) => String(n).padStart(2, "0");
+    return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+  })();
+
+  const articleUrl = `https://www.utkrishtalliance.com/insights/${article.slug}`;
+  const articleJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${articleUrl}#article`,
+    mainEntityOfPage: articleUrl,
+    headline: article.title,
+    description: article.excerpt,
+    image: `https://www.utkrishtalliance.com${article.image}`,
+    articleSection: article.category,
+    ...(isoDate ? { datePublished: isoDate, dateModified: isoDate } : {}),
+    author: {
+      "@type": "Organization",
+      name: article.author,
+      url: "https://www.utkrishtalliance.com/",
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "Utkrisht Alliance",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://www.utkrishtalliance.com/favicon-512.png",
+      },
+    },
+  };
+
   return (
     <div className="min-h-screen pt-24">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
       <article className="py-16 md:py-24">
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto">
