@@ -241,7 +241,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-zinc-800 pt-8 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-sm text-gray-400">
-          <p>© {new Date().getFullYear()} Utkrisht Alliance. All rights reserved.</p>
+          <p>© {__BUILD_YEAR__} Utkrisht Alliance. All rights reserved.</p>
           <span className="hidden sm:inline text-zinc-700">·</span>
           <div className="flex gap-4">
             <Link to="/privacy" className="hover:text-[#c7a468] transition-colors">

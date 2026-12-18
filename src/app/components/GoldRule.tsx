@@ -30,7 +30,7 @@ export function GoldRule({
       aria-hidden="true"
       initial={{ width: 0, opacity: 0 }}
       animate={reveal}
-      transition={{ duration: 0.9, delay, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.9, delay, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] }}
       className={`block h-px bg-[#c7a468] ${center ? "mx-auto" : ""} ${className}`}
     />
   );

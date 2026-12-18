@@ -232,7 +232,7 @@ export function About() {
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-                  transition={{ duration: 0.7, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.7, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] }}
                   className="grid md:grid-cols-2 md:items-center gap-3 md:gap-12 border-t border-zinc-800/80 pt-8 md:pt-10"
                 >
                   <h3 className="font-display text-6xl md:text-8xl leading-[0.9] text-[#c7a468]">
@@ -296,3 +296,5 @@ export function About() {
     </div>
   );
 }
+
+export default About;

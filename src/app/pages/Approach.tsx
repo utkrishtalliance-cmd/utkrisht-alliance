@@ -123,3 +123,5 @@ export function Approach() {
     </div>
   );
 }
+
+export default Approach;

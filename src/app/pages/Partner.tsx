@@ -240,3 +240,5 @@ export function Partner() {
     </div>
   );
 }
+
+export default Partner;

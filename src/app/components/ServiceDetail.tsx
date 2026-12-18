@@ -116,3 +116,5 @@ export function ServiceDetail() {
     </div>
   );
 }
+
+export default ServiceDetail;

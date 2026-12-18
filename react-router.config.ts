@@ -1,14 +1,17 @@
 import type { Config } from "@react-router/dev/config";
-import { insights } from "./src/app/data/insights";
+import { buildEntries, writeSitemap } from "./scripts/sitemap";
 
-// Phase 0 spike config. ssr:false = no server runtime (static output, same as
-// today's SPA). prerender() lists the paths to generate static HTML for at build.
-// Phase 0 prerenders only Home + the dynamic Insights article route to validate
-// the pipeline end-to-end (incl. a Vercel preview) before converting all routes.
+// Framework-mode config. ssr:false = no server runtime (static output, like the
+// old SPA). prerender() lists every path to generate static HTML for at build;
+// buildEnd writes the sitemap. Both derive from scripts/sitemap buildEntries so
+// paths and the sitemap stay in sync (feature flags honoured there).
 export default {
   appDirectory: "src/app",
   ssr: false,
   async prerender() {
-    return ["/", ...insights.map((a) => `/insights/${a.slug}`)];
+    return buildEntries(process.cwd()).map((e) => e.path);
+  },
+  async buildEnd() {
+    writeSitemap(process.cwd());
   },
 } satisfies Config;

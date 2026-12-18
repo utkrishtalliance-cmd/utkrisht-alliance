@@ -76,6 +76,17 @@ export function Layout({ children }: { children: ReactNode }) {
         />
         <script dangerouslySetInnerHTML={{ __html: GA_INLINE }} />
         <meta name="theme-color" content="#000000" />
+        {/* Invariant Open Graph / Twitter tags (same on every page). Per-page
+            og:title, og:description, og:url and the twitter title/description are
+            emitted by each route's meta() — see seo.ts metaDescriptorsFor. */}
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Utkrisht Alliance" />
+        <meta property="og:image" content="https://www.utkrishtalliance.com/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Utkrisht Alliance — luxury events" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content="https://www.utkrishtalliance.com/og-image.jpg" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: ORG_JSONLD }}

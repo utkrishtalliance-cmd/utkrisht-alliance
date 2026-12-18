@@ -246,3 +246,5 @@ export function Privacy() {
     </div>
   );
 }
+
+export default Privacy;

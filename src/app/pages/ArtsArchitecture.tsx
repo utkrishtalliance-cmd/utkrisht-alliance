@@ -514,3 +514,5 @@ export function ArtsArchitecture() {
     </div>
   );
 }
+
+export default ArtsArchitecture;
