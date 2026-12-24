@@ -61,6 +61,58 @@ export const insights: Insight[] = [
     ],
   },
   {
+    slug: "next-generation-luxury-buyers-how-they-decide",
+    title:
+      "How Do Next-Generation Luxury Buyers Decide What to Buy, and What Should Brands Do About It?",
+    excerpt:
+      "Wealth is passing to a younger generation with different habits. How next-generation luxury buyers research, trust and belong, and what that asks of brands and the rooms they build.",
+    category: "Audience Strategy",
+    author: "Utkrisht Alliance",
+    date: "December 24, 2026",
+    image: "/images/photo-1773745060497-4cc1df774c72.jpg",
+    featured: false,
+    content: [
+      {
+        type: "p",
+        text: "Every luxury house is preparing for the same transition: wealth is moving to a younger generation whose habits differ from the one before it. The useful question is not what these buyers want in the abstract, but how they decide, because that is what shapes where a brand needs to show up.",
+      },
+      { type: "h2", text: "Who are next-generation luxury buyers?" },
+      {
+        type: "p",
+        text: "Next-generation luxury buyers are younger heirs, founders and professionals who are now making significant purchasing and patronage decisions of their own. They are not a single profile. Some inherit family businesses, some build new wealth in technology or finance, and many move between countries. What they share is comfort with digital research and a lower tolerance for being sold to by rote.",
+      },
+      { type: "h2", text: "How do younger affluent buyers decide what to buy?" },
+      {
+        type: "p",
+        text: "They tend to decide through a mix of private research and trusted peers. Before they ever visit a boutique or attend an event, they have usually read about the house, looked at how others describe it and asked people they trust. Recommendations from a friend, a respected editor or a specialist carry more weight than a campaign. This makes reputation something built over many small interactions rather than announced.",
+      },
+      { type: "h2", text: "Do they still value heritage?" },
+      {
+        type: "p",
+        text: "Yes, but they want it explained rather than assumed. A long history is a starting point, not an argument. Younger buyers respond when a house can say what its heritage means today: how an object is made, why a tradition persists, who carries it forward. For Indian houses speaking to a global audience, this is a real opportunity, since the depth of craft is considerable and still under-told outside the country.",
+      },
+      { type: "h2", text: "Why does community matter more than status?" },
+      {
+        type: "p",
+        text: "Community matters more because belonging has become the more meaningful signal. A visible logo says what someone bought. A place in a small, thoughtful circle says who they know and what they care about. Next-generation buyers often prefer settings where they can meet makers, collectors and peers, and where conversation is the point. Formats built around genuine exchange, rather than display, tend to hold their attention.",
+      },
+      { type: "h2", text: "How should brands reach them without chasing trends?" },
+      {
+        type: "p",
+        text: "Brands should be consistent, specific and present in the places where this audience already pays attention, instead of rotating through each new platform. That means clear editorial that answers real questions, a point of view that stays recognisable, and events that feel considered rather than staged for cameras. Chasing every trend tends to read as uncertainty, and this audience notices quickly.",
+      },
+      { type: "h2", text: "What does this mean in practice?" },
+      {
+        type: "p",
+        text: "Start by listening. Speak to younger clients and prospective clients directly and learn how they find, check and talk about luxury houses. Make sure your story can be understood in a few minutes by someone who knows nothing about you. Then create occasions, such as intimate presentations, salon-style conversations and well-made editorial, where the relationship can develop at its own pace. Younger buyers reward patience and punish pressure.",
+      },
+      {
+        type: "p",
+        text: "At Utkrisht Alliance, this is the audience we think about when we design rooms and editorial between India and Canada. As a new house, we have no record to point to yet, and we would rather earn attention through the quality of what we make than claim it in advance. For brands preparing to meet the next generation of luxury buyers, we believe the principle is the same: be clear, be specific and be worth the conversation.",
+      },
+    ],
+  },
+  {
     slug: "luxury-sustainability-provenance-craft-proof",
     title:
       "Is Sustainability Still a Luxury Differentiator? Why Provenance and Craft Now Matter More Than Claims",
