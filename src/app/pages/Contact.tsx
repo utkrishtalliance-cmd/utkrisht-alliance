@@ -326,7 +326,7 @@ export function Contact() {
                       <option value="networking-events">Invite-Only Networking Events</option>
                     )}
                     <option value="brand-showcases">Brand Showcases</option>
-                    <option value="whisky-spirits">Whisky &amp; Spirits Salons</option>
+                    <option value="whisky-spirits">Whisky &amp; Spirits Festival</option>
                     <option value="beauty-grooming">Beauty &amp; Grooming</option>
                     <option value="travel-leisure">Travel &amp; Leisure</option>
                     <option value="watches-jewellery">Watches &amp; Jewellery</option>

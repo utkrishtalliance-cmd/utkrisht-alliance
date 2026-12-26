@@ -63,8 +63,8 @@ export function Home() {
       to: "/luxury-real-estate",
     },
     {
-      title: "Whisky & Spirits Salons",
-      description: "Curated tastings of rare single malts and small-batch spirits",
+      title: "Whisky & Spirits Festival",
+      description: "A festival-scale tasting of rare single malts and small-batch spirits",
       image: "/images/whisky-salon.jpg",
       to: "/whisky-spirits",
     },

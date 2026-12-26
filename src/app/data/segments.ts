@@ -800,7 +800,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "kind": "split",
         "eyebrow": "The room",
         "icon": "Users",
-        "heading": "Who is across the table, and how the table is kept.",
+        "heading": "Who is in the room, and how the room is kept.",
         "subcopy": "We describe our audience honestly. This is a new platform, so we will not show you performance figures we have not earned — we will tell you who we build the room for, and how we protect it.",
         "points": [
           "Collectors and connoisseurs of fine spirits, from the high-net-worth and global luxury audience we curate these rooms for.",
@@ -821,8 +821,8 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "cards": [
           {
             "icon": "Wine",
-            "title": "The seated salon",
-            "description": "An intimate guided tasting — a small flight, a distiller's narrative, an unhurried hour with an attentive room.",
+            "title": "The Collector's Table",
+            "description": "An intimate guided tasting within the festival — a small flight, a distiller's narrative, an unhurried hour with an attentive room.",
             "bullets": [
               "A composed flight around your release",
               "A seat at the table for your storyteller",
@@ -836,7 +836,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
             "bullets": [
               "Your release as the evening's centrepiece",
               "Considered pairing and presentation",
-              "Named acknowledgement across the salon"
+              "Named acknowledgement across the festival"
             ]
           },
           {
@@ -854,7 +854,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
             "title": "The story, captured",
             "description": "Considered photography and a written account of your pour, yours to keep and to share.",
             "bullets": [
-              "Editorial imagery of the salon",
+              "Editorial imagery of the festival",
               "A written account true to the evening",
               "Assets delivered for your own channels"
             ]
@@ -863,7 +863,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "included": {
           "title": "Included with every placement",
           "items": [
-            "A curated, verified guest list assembled to the salon's theme",
+            "A ticketed audience of enthusiasts and collectors, assembled around the festival's theme",
             "Responsible, professionally managed service throughout",
             "Hosting, pacing and staging handled end to end",
             "Consent-based introductions to guests who opt in",
@@ -874,14 +874,14 @@ export const SEGMENTS: Record<string, SegmentContent> = {
       {
         "kind": "note",
         "heading": "On responsible enjoyment",
-        "body": "Our salons are for adults of legal age. Every guest is verified as 19 or older, the legal drinking age in Ontario, before service begins. Service is responsible and moderate, managed by licensed professionals, and no guest is ever encouraged to drink. Nothing is sold on site: any purchase happens only through the appropriate licensed channel, arranged separately. We make no health, medical or consumption claims about any spirit presented. Guests are always welcome to taste, to decline, and to arrange transport home with our help."
+        "body": "Our tastings are for adults of legal age. Every guest is verified as 19 or older, the legal drinking age in Ontario, before service begins. Service is responsible and moderate, managed by licensed professionals, and no guest is ever encouraged to drink. Nothing is sold on site: any purchase happens only through the appropriate licensed channel, arranged separately. We make no health, medical or consumption claims about any spirit presented. Guests are always welcome to taste, to decline, and to arrange transport home with our help."
       },
       {
         "kind": "commitments",
         "eyebrow": "Our commitments",
         "icon": "ShieldCheck",
         "heading": "What a founding season promises.",
-        "subcopy": "In place of a track record we have not yet built, here is what we hold ourselves to from the very first salon.",
+        "subcopy": "In place of a track record we have not yet built, here is what we hold ourselves to from the very first tasting.",
         "cards": [
           {
             "title": "An honest room",
@@ -897,7 +897,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
           },
           {
             "title": "Responsible by design",
-            "description": "We will keep every salon lawful, moderate and professionally run, and treat responsible service as part of the luxury, not a footnote to it."
+            "description": "We will keep every tasting lawful, moderate and professionally run, and treat responsible service as part of the luxury, not a footnote to it."
           }
         ]
       },
@@ -905,8 +905,8 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "kind": "cta",
         "eyebrow": "Founding season",
         "heading": "Reserve a place at the first tastings.",
-        "subcopy": "Our founding season is small by design, and salons are curated by theme and confirmed by application. If your single malt or small-batch spirit belongs before this room, we would be glad to talk.",
-        "ctaLabel": "Enquire about a salon",
+        "subcopy": "Our founding season is curated by theme, and placements are confirmed by application. If your single malt or small-batch spirit belongs before this room, we would be glad to talk.",
+        "ctaLabel": "Enquire about a placement",
         "secondaryCtaLabel": "Our approach"
       }
     ]

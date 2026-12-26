@@ -38,7 +38,7 @@ const COMMITMENTS = [
   {
     title: "A curated room",
     description:
-      "Attendance is by registration and review, not open sale — you'll know who's in the room before you commit.",
+      "Audiences are curated — by invitation for our private rooms, and ticketed to engaged enthusiasts for our festival events. Either way, you'll know the character of the room before you commit.",
   },
   {
     title: "Consent-based leads",
