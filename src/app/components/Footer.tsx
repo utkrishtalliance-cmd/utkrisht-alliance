@@ -160,7 +160,7 @@ export function Footer() {
                 Luxury Real Estate
               </Link>
               <Link to="/whisky-spirits" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
-                Whisky &amp; Spirits Salons
+                Whisky &amp; Spirits Festival
               </Link>
               <Link to="/travel-leisure" className="text-gray-400 hover:text-[#c7a468] text-sm transition-colors">
                 Travel &amp; Leisure

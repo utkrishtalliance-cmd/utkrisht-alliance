@@ -156,9 +156,9 @@ const PAGE_META: Record<string, Meta> = {
       "Curated property expositions presenting exceptional residences to qualified high-net-worth buyers.",
   },
   "/whisky-spirits": {
-    title: "Whisky & Spirits Salons — Utkrisht Alliance",
+    title: "Whisky & Spirits Festival — Utkrisht Alliance",
     description:
-      "Intimate curated salons of rare single malts and small-batch spirits for collectors and connoisseurs.",
+      "A festival-scale tasting of rare single malts and small-batch spirits for collectors and connoisseurs.",
   },
   "/networking-events": {
     title: "Invite-Only Networking — Utkrisht Alliance",

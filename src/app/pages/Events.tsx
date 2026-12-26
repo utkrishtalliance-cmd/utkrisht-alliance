@@ -49,9 +49,10 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     endsOn: "2027-10-21",
     date: "Thursday, October 21, 2027",
     location: "Downtown Toronto — venue to be announced",
+    capacity: "Festival tasting · ticketed (general admission + Collector's Table)",
     description:
-      "An evening of rare and small-batch whisky — single malts and small-batch spirits from celebrated distilleries. Part of our founding season.",
-    flagship: "Rare single malts and small-batch spirits, an autumn salon",
+      "A festival-scale whisky tasting — single malts and small-batch spirits from celebrated distilleries, poured across the floor. General admission for enthusiasts, and a Collector's Table tier for the rare pours and time with the makers. Part of our founding season.",
+    flagship: "Rare single malts and small-batch spirits, a festival tasting",
     image: "/images/photo-1768508948485-a7adc1f3427f.jpg",
     status: "Save the Date",
   },
@@ -60,9 +61,9 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     endsOn: "2027-02-24",
     date: "Wednesday, February 24, 2027",
     location: "Toronto, Ontario — venue to be announced",
-    capacity: "Beauty & lifestyle creators · by invitation",
+    capacity: "Creators & enthusiasts · ticketed, press & trade by invitation",
     description:
-      "A multi-brand beauty showcase — skincare, cosmetics, fragrance, grooming and wellness brands presenting side by side to an invited room of beauty and lifestyle influencers. Hands-on discovery, live demonstrations and content moments made for sharing. Part of our founding season.",
+      "A multi-brand beauty showcase — skincare, cosmetics, fragrance, grooming and wellness brands presenting side by side to beauty and lifestyle creators and enthusiasts, with press and trade attending by invitation. Hands-on discovery, live demonstrations and content moments made for sharing. Part of our founding season.",
     flagship: "Multi-brand beauty and grooming, discovered with creators",
     image: "/images/beauty-grooming.jpg",
     status: "Save the Date",
@@ -84,7 +85,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     endsOn: "2027-04-29",
     date: "Thursday, April 29, 2027",
     location: "Toronto, Ontario — venue to be announced",
-    capacity: "400–600 delegates",
+    capacity: "400–600 delegates · by registration",
     description:
       "Three tracks in one room: international luxury residential, branded residences, and later-living residences.",
     flagship: "Luxury property and later-living residences, each year",
@@ -108,9 +109,9 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     endsOn: "2027-05-15",
     date: "Saturday, May 15, 2027",
     location: "Toronto, Ontario — venue to be announced",
-    capacity: "350–500 guests · 12–18 designers",
+    capacity: "350–500 guests · ticketed, front row & suites by invitation",
     description:
-      "An invitation-only bridal and occasion-wear showcase with private appointment suites and designer-led presentations, giving commissions ample time ahead of the winter wedding and event season.",
+      "A bridal and occasion-wear showcase with private appointment suites and designer-led presentations — ticketed seats, with the front row and appointment suites by invitation — giving commissions ample time ahead of the winter wedding and event season.",
     flagship: "Designer-led bridal and occasion wear, ahead of the wedding season",
     image: "/images/photo-1773745060497-4cc1df774c72.jpg",
     status: "Save the Date",
@@ -120,7 +121,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     endsOn: "2027-12-11",
     date: "Saturday, December 11, 2027",
     location: "Toronto, Ontario — venue to be announced",
-    capacity: "300–450 guests · black tie",
+    capacity: "300–450 guests · black tie, by invitation & table reservation",
     description:
       "The founding season's finale — a black-tie Jalsa bringing together the founding partners, guests and talent of the first year. Excellence, Jalsa, impact, under one roof.",
     flagship: "The black-tie finale of the season, under one roof",
@@ -177,7 +178,7 @@ const SEASON_2028: SeasonPreviewEvent[] = [
   {
     title: "The 6ix Dram",
     window: "October 2028",
-    blurb: "An evening of rare single malts and small-batch spirits.",
+    blurb: "The festival-scale tasting of rare single malts and small-batch spirits returns.",
   },
   {
     title: "Utkrisht Salon des Arts",

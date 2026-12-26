@@ -727,10 +727,10 @@ export const SEGMENTS: Record<string, SegmentContent> = {
     "slug": "whisky-spirits",
     "heroImage": "/images/whisky-salon.jpg",
     "hero": {
-      "eyebrow": "Whisky & Spirits Salons · Founding Season 2027",
-      "headline": "Rare spirits, poured for the few who came to listen.",
-      "subcopy": "Intimate curated salons of single malts and small-batch spirits — distillery and brand storytelling for collectors and connoisseurs, in a room assembled by invitation. This is a founding season: we offer the audience and the craft, not figures we have not yet earned.",
-      "footnote": "A limited number of founding salons for the 2027 season."
+      "eyebrow": "Whisky & Spirits Festival · Founding Season 2027",
+      "headline": "Rare spirits, poured for a room that came to taste.",
+      "subcopy": "A festival-scale celebration of single malts and small-batch spirits — distillery and brand storytelling for collectors and connoisseurs, poured across a ticketed floor with a Collector's Table tier for the rare pours. This is a founding season: we offer the audience and the craft, not figures we have not yet earned.",
+      "footnote": "The founding festival edition, for the 2027 season."
     },
     "sections": [
       {
@@ -751,7 +751,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "eyebrow": "What we pour",
         "icon": "Gem",
         "heading": "The spirits, and the stories, we bring to the table.",
-        "subcopy": "Each salon is composed, not stocked. We showcase a small number of pours and give each the room to be understood.",
+        "subcopy": "The floor is composed, not stocked. We curate the distilleries and the pours, and give each the room to be understood.",
         "ctaLabel": "Discuss your portfolio",
         "cards": [
           {
@@ -804,8 +804,8 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "subcopy": "We describe our audience honestly. This is a new platform, so we will not show you performance figures we have not earned — we will tell you who we build the room for, and how we protect it.",
         "points": [
           "Collectors and connoisseurs of fine spirits, from the high-net-worth and global luxury audience we curate these rooms for.",
-          "Guests who arrive by registration and review, not open sale — you will know who is in the room before you commit to it.",
-          "A deliberately small table: intimacy is the product, so numbers stay modest by design.",
+          "A ticketed floor of whisky enthusiasts, collectors and connoisseurs — an engaged crowd who chose to be there, not passers-by.",
+          "General admission plus a Collector's Table tier, so the most serious guests get the rare pours and time with the makers.",
           "Every guest verified as of legal drinking age before a single pour is offered.",
           "We do not sell or share attendee lists. You receive the details of people who opt in to meet you.",
           "Introductions are made with consent, on both sides — never the handover of a room."

@@ -93,12 +93,12 @@ export function SignatureExperiences() {
     },
     {
       icon: Wine,
-      title: "Whisky & Spirits Salons",
+      title: "Whisky & Spirits Festival",
       description:
-        "Intimate curated salons of rare single malts and small-batch spirits — a story told at the right pace, for collectors and connoisseurs.",
+        "A festival-scale tasting of rare single malts and small-batch spirits — poured across the floor for collectors and connoisseurs.",
       features: [
         "Rare, aged and small-batch expressions",
-        "Guided, seated tastings",
+        "Guided tastings and a Collector's Table",
         "Distillery and brand storytelling",
       ],
       image: "/images/whisky-salon.jpg",
