@@ -73,13 +73,13 @@ export const SEGMENTS: Record<string, SegmentContent> = {
         "eyebrow": "The Room",
         "icon": "Users",
         "heading": "Who is in the seats",
-        "subcopy": "We describe our audience by who they are, not by a figure we have not yet earned. This is the founding season, and the room is assembled by registration and review.",
+        "subcopy": "We describe our audience by who they are, not by a figure we have not yet earned. This is the founding season: the front row and buyer suites are by invitation, with ticketed seats for the show beyond.",
         "points": [
           "High-net-worth and ultra-high-net-worth guests, and the circles around them",
           "Collectors who buy couture and fine jewellery for the wardrobe, not the resale",
-          "Attendance is by registration and review, not open sale — you will know who is in the room before you commit to it",
+          "A hybrid show: the front row and private suites are by invitation, with ticketed seats beyond — you will know the character of the room you show to before you commit",
           "We do not sell or share the guest list; you receive only the details of those who opt in to meet you",
-          "A first-season room, kept deliberately intimate so the runway is seen, not merely attended"
+          "A first-season show, staged so the runway is seen, not merely attended"
         ]
       },
       {
@@ -995,7 +995,7 @@ export const SEGMENTS: Record<string, SegmentContent> = {
           "High-net-worth guests, collectors and households who buy beauty and grooming for the ritual, and for the long term",
           "Beauty and lifestyle creators and influencers, invited to discover, experience and share what they find",
           "An audience that values provenance, formulation and craft over the mass and the trend",
-          "Attendance by registration and review, not open sale — you will know the character of the room before you commit to it",
+          "A hybrid room: press and trade attend by invitation, with a ticketed audience of enthusiasts and creators — you will know the character of the room before you commit",
           "We do not sell or share the guest list; you receive only the details of those who opt in to meet you"
         ]
       },
