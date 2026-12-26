@@ -23,6 +23,8 @@ type UpcomingEvent = {
   location: string;
   capacity?: string;
   description: string;
+  /** Short, evergreen one-liner for the "Our Flagship Events" grid (no date). */
+  flagship?: string;
   image: string;
   /** Optional object-position class when a centre crop loses the subject. */
   imagePosition?: string;
@@ -49,6 +51,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     location: "Downtown Toronto — venue to be announced",
     description:
       "An evening of rare and small-batch whisky — single malts and small-batch spirits from celebrated distilleries. Part of our founding season.",
+    flagship: "Rare single malts and small-batch spirits, an autumn salon",
     image: "/images/photo-1768508948485-a7adc1f3427f.jpg",
     status: "Save the Date",
   },
@@ -60,6 +63,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     capacity: "Beauty & lifestyle creators · by invitation",
     description:
       "A multi-brand beauty showcase — skincare, cosmetics, fragrance, grooming and wellness brands presenting side by side to an invited room of beauty and lifestyle influencers. Hands-on discovery, live demonstrations and content moments made for sharing. Part of our founding season.",
+    flagship: "Multi-brand beauty and grooming, discovered with creators",
     image: "/images/beauty-grooming.jpg",
     status: "Save the Date",
   },
@@ -71,6 +75,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     capacity: "Discerning travellers & creators · by invitation",
     description:
       "A curated luxury travel and leisure showcase — resorts, hotels, cruise and private aviation, and bespoke travel houses presenting to a room of discerning high-net-worth travellers and lifestyle creators. Destination lounges, private consultations, and the journeys worth planning for. Part of our founding season.",
+    flagship: "Luxury travel and leisure houses, the journeys worth planning",
     image: "/images/travel-leisure.jpg",
     status: "Save the Date",
   },
@@ -82,6 +87,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     capacity: "400–600 delegates",
     description:
       "Three tracks in one room: international luxury residential, branded residences, and later-living residences.",
+    flagship: "Luxury property and later-living residences, each year",
     image: "/images/photo-1660486615549-d50a6564e865.jpg",
     status: "Save the Date",
   },
@@ -93,6 +99,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     capacity: "100–120 guests · by invitation",
     description:
       "An evening for fine art, design and architecture — a curated hang of painters and makers alongside the collectors and design-led homes that acquire them. Timed to Toronto's autumn art season.",
+    flagship: "Fine art, design and architecture, in the autumn art season",
     image: "/images/arts-architecture.jpg",
     status: "Save the Date",
   },
@@ -104,6 +111,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     capacity: "350–500 guests · 12–18 designers",
     description:
       "An invitation-only bridal and occasion-wear showcase with private appointment suites and designer-led presentations, giving commissions ample time ahead of the winter wedding and event season.",
+    flagship: "Designer-led bridal and occasion wear, ahead of the wedding season",
     image: "/images/photo-1773745060497-4cc1df774c72.jpg",
     status: "Save the Date",
   },
@@ -115,6 +123,7 @@ const ALL_UPCOMING: UpcomingEvent[] = [
     capacity: "300–450 guests · black tie",
     description:
       "The founding season's finale — a black-tie Jalsa bringing together the founding partners, guests and talent of the first year. Excellence, Jalsa, impact, under one roof.",
+    flagship: "The black-tie finale of the season, under one roof",
     image: "/images/founding-gala.jpg",
     status: "Save the Date",
   },
@@ -125,6 +134,13 @@ export function Events() {
   // so a lapsed date can never sit here advertising itself as open.
   const today = new Date().toISOString().slice(0, 10);
   const upcomingEvents = ALL_UPCOMING.filter((e) => e.endsOn >= today).sort(
+    (a, b) => a.endsOn.localeCompare(b.endsOn)
+  );
+
+  // Owned event properties for the "Our Flagship Events" grid. Driven by the same
+  // ALL_UPCOMING source (any event with a `flagship` blurb), sorted by date, so the
+  // grid can never drift out of sync with the calendar again.
+  const flagshipProperties = ALL_UPCOMING.filter((e) => e.flagship).sort(
     (a, b) => a.endsOn.localeCompare(b.endsOn)
   );
 
@@ -359,29 +375,18 @@ export function Events() {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto">
-            {[
-              {
-                name: "Utkrisht Real Estate & Senior Living Summit",
-                description:
-                  "Luxury property and later-living residences, each year",
-              },
-              {
-                name: "Utkrisht Couture",
-                description:
-                  "Designer-led bridal and occasion wear, ahead of the wedding season",
-              },
-            ].map((property, index) => (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            {flagshipProperties.map((property, index) => (
               <motion.div
-                key={property.name}
+                key={property.title}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "0px 0px -10% 0px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="text-center p-8 border border-zinc-800 hover:border-[#c7a468] transition-colors"
               >
-                <h3 className="text-xl mb-3">{property.name}</h3>
-                <p className="text-gray-400 text-sm">{property.description}</p>
+                <h3 className="text-xl mb-3">{property.title}</h3>
+                <p className="text-gray-400 text-sm">{property.flagship}</p>
               </motion.div>
             ))}
           </div>
