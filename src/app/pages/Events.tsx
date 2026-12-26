@@ -129,6 +129,68 @@ const ALL_UPCOMING: UpcomingEvent[] = [
   },
 ];
 
+// 2028 season preview — a forward look to build anticipation. These are planned
+// properties with target months only: no fixed dates or venues are published
+// until contracts are signed (see the disclaimer rendered under the section).
+// Keep the order chronological by month.
+type SeasonPreviewEvent = {
+  title: string;
+  window: string;
+  blurb: string;
+  /** Tag a property introduced for the 2028 season. */
+  isNew?: boolean;
+};
+
+const SEASON_2028: SeasonPreviewEvent[] = [
+  {
+    title: "Utkrisht Éclat",
+    window: "February 2028",
+    blurb: "The beauty and grooming showcase returns, with creators and discovery at its heart.",
+  },
+  {
+    title: "Utkrisht Horology & High Jewellery Salon",
+    window: "March 2028",
+    blurb: "A new intimate salon for fine watchmaking and high jewellery, by private appointment.",
+    isNew: true,
+  },
+  {
+    title: "Real Estate & Senior Living Summit",
+    window: "April 2028",
+    blurb: "Luxury residential, branded residences and later-living, together in one room.",
+  },
+  {
+    title: "Utkrisht Couture",
+    window: "May 2028",
+    blurb: "Designer-led bridal and occasion wear, ahead of the wedding season.",
+  },
+  {
+    title: "Utkrisht Voyage",
+    window: "June 2028",
+    blurb: "Luxury travel and leisure houses, and the journeys worth planning for.",
+  },
+  {
+    title: "Utkrisht Marques",
+    window: "September 2028",
+    blurb: "A new showcase for luxury automotive — the arrival, the craft, the marque.",
+    isNew: true,
+  },
+  {
+    title: "The 6ix Dram",
+    window: "October 2028",
+    blurb: "An evening of rare single malts and small-batch spirits.",
+  },
+  {
+    title: "Utkrisht Salon des Arts",
+    window: "November 2028",
+    blurb: "Fine art, design and architecture, timed to the autumn art season.",
+  },
+  {
+    title: "Jalsa",
+    window: "December 2028",
+    blurb: "The black-tie gala that closes the year. Excellence, Jalsa, impact.",
+  },
+];
+
 export function Events() {
   // Staleness guard: an event disappears from "Upcoming" the day after it ends,
   // so a lapsed date can never sit here advertising itself as open.
@@ -390,6 +452,62 @@ export function Events() {
               </motion.div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* 2028 Season Preview */}
+      <section className="py-24 bg-[#0A0F1A]">
+        <div className="container mx-auto px-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            transition={{ duration: 0.6 }}
+            className="text-center mb-16"
+          >
+            <GoldRule center className="mb-6" />
+            <p className="text-[#c7a468] text-sm tracking-[0.2em] uppercase mb-4">
+              Looking Ahead
+            </p>
+            <h2 className="text-4xl md:text-6xl mb-4">The 2028 Season</h2>
+            <p className="text-gray-400 text-lg max-w-3xl mx-auto">
+              The founding season continues, and grows. A first look at the 2028
+              calendar, with new properties joining the roster.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            {SEASON_2028.map((event, index) => (
+              <motion.div
+                key={event.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+                transition={{ duration: 0.5, delay: index * 0.06 }}
+                className="p-6 border border-zinc-800 hover:border-[#c7a468] transition-colors"
+              >
+                <div className="flex items-center justify-between gap-3 mb-3">
+                  <span className="text-[#c7a468] text-xs tracking-wider uppercase">
+                    {event.window}
+                  </span>
+                  {event.isNew && (
+                    <span className="text-[10px] tracking-wider uppercase border border-[#c7a468] text-[#c7a468] px-2 py-0.5">
+                      New for 2028
+                    </span>
+                  )}
+                </div>
+                <h3 className="text-lg mb-2">{event.title}</h3>
+                <p className="text-gray-400 text-sm">{event.blurb}</p>
+              </motion.div>
+            ))}
+          </div>
+
+          <p className="text-gray-500 text-xs text-center max-w-2xl mx-auto mt-10">
+            Indicative 2028 calendar. Months are a guide, and all dates remain
+            provisional and subject to change until venue contracts are confirmed.
+            A quarterly invitation-only networking salon series runs alongside the
+            season.
+          </p>
         </div>
       </section>
 
