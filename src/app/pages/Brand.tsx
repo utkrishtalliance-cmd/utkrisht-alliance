@@ -23,6 +23,14 @@ type Asset = {
 
 const LOGOS: Asset[] = [
   {
+    name: "Horizontal, gold (refresh)",
+    file: "utkrisht-logo-horizontal-gold-light.png",
+    tile: "bg-white",
+    format: "PNG, white background",
+    size: "427 × 140",
+    use: "Refreshed gold lock-up for light backgrounds. A compact web-resolution version; ask for the high-res or transparent file for print.",
+  },
+  {
     name: "Horizontal, transparent",
     file: "utkrisht-logo-horizontal-transparent.png",
     tile: "bg-[#0A0F1A]",
