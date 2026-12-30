@@ -23,6 +23,14 @@ type Asset = {
 
 const LOGOS: Asset[] = [
   {
+    name: "Horizontal, gold tagline (transparent)",
+    file: "utkrisht-logo-horizontal-gold-transparent.png",
+    tile: "bg-white",
+    format: "PNG, transparent",
+    size: "1760 × 576",
+    use: "The full lock-up with a gold tagline, so it reads on both light and dark backgrounds. Use this as the default transparent logo.",
+  },
+  {
     name: "Horizontal, gold (refresh)",
     file: "utkrisht-logo-horizontal-gold-light.png",
     tile: "bg-white",
@@ -36,7 +44,7 @@ const LOGOS: Asset[] = [
     tile: "bg-[#0A0F1A]",
     format: "PNG, transparent",
     size: "1760 × 576",
-    use: "Dark backgrounds only. The tagline is white, so it disappears on light.",
+    use: "Dark backgrounds only. The tagline is white, so it disappears on light — use the gold-tagline version above for light backgrounds.",
   },
   {
     name: "Horizontal, navy",
