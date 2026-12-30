@@ -218,6 +218,34 @@ export function Brand() {
         </div>
       </section>
 
+      {/* BRAND FILM */}
+      <section className="py-20 bg-[#0A0F1A]">
+        <div className="container mx-auto px-6">
+          <H2 sub="A short vertical film for reel and story intros, event screens and social. Fourteen seconds, 1080 × 1920, with sound.">
+            Brand film
+          </H2>
+          <div className="flex flex-col items-center">
+            <div className="w-full max-w-[320px] border border-[#c7a468]/40 bg-black overflow-hidden">
+              <video
+                src="/brand/utkrisht-brand-film.mp4"
+                poster="/brand/utkrisht-brand-film-poster.jpg"
+                controls
+                playsInline
+                preload="none"
+                className="block w-full h-auto"
+              />
+            </div>
+            <a
+              href="/brand/utkrisht-brand-film.mp4"
+              download
+              className="mt-6 inline-flex items-center gap-2 border border-[#c7a468] text-[#c7a468] px-4 py-2 text-sm uppercase tracking-wider transition-colors hover:bg-[#c7a468] hover:text-black"
+            >
+              <Download size={14} /> Download the film
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* CLEAR SPACE + SIZE */}
       <section className="py-20 bg-[#0A0F1A]">
         <div className="container mx-auto px-6">
