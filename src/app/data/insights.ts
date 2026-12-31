@@ -61,6 +61,58 @@ export const insights: Insight[] = [
     ],
   },
   {
+    slug: "indian-luxury-consumer-what-global-brands-miss",
+    title:
+      "What Does the Indian Luxury Consumer Actually Want, and What Do Global Brands Often Miss?",
+    excerpt:
+      "India is one of the most closely watched luxury markets in the world, yet it is often read through a Western lens. What shapes the Indian luxury consumer's choices, and how brands can show up with more understanding.",
+    category: "Market Trends",
+    author: "Utkrisht Alliance",
+    date: "December 31, 2026",
+    image: "/images/photo-1760180139823-527522243bae.jpg",
+    featured: false,
+    content: [
+      {
+        type: "p",
+        text: "India has become a standing item on the agenda of almost every global luxury house. The attention is deserved, but it often arrives with assumptions imported from other markets. The Indian luxury consumer is not a newer version of a buyer in London or Shanghai. Understanding the differences is the first step to being relevant.",
+      },
+      { type: "h2", text: "Who is the Indian luxury consumer?" },
+      {
+        type: "p",
+        text: "The Indian luxury consumer is a varied group: established business families, first-generation entrepreneurs, senior professionals and a younger cohort that has grown up travelling and following global culture online. Their paths to wealth differ, and so do their tastes. Treating them as one segment is the most common early mistake, because a family with generations of jewellery tradition and a founder who built a company in the past decade rarely shop, or want to be addressed, in the same way.",
+      },
+      { type: "h2", text: "What shapes how Indians buy luxury?" },
+      {
+        type: "p",
+        text: "Occasion, family and relationships shape it more than individual impulse. Weddings, festivals and milestones anchor a great deal of luxury spending, and purchases are often discussed across generations rather than made alone. Trust in a person, whether a long-standing jeweller, a tailor or a trusted advisor, frequently outweighs trust in a brand name. That makes the quality of the relationship as important as the quality of the product.",
+      },
+      { type: "h2", text: "Do Indian buyers prefer global brands or Indian ones?" },
+      {
+        type: "p",
+        text: "Many buy both, and increasingly the line is blurred. Global maisons still carry real appeal, particularly while travelling. At the same time, there is growing pride in Indian craft, textiles, jewellery and design, and a growing appetite to see them presented with the polish and ambition of any international house. The brands that do well tend to respect that dual identity rather than asking buyers to choose.",
+      },
+      { type: "h2", text: "What do global brands often get wrong?" },
+      {
+        type: "p",
+        text: "They often lead with a launch rather than with learning. Translating a global campaign with a few cultural references, or arriving with a single festive collection, can read as opportunistic. Buyers notice whether a brand understands the calendar, the codes of hospitality and gifting, and the weight of craft heritage. Brands that invest in listening first, and adapt the experience as well as the product, build credibility more quickly.",
+      },
+      { type: "h2", text: "Why does the diaspora matter?" },
+      {
+        type: "p",
+        text: "The diaspora is both a market and a bridge. Indian communities in Canada and elsewhere maintain close cultural and family ties to India, and they often carry taste and influence in both directions. A brand that is understood and trusted by the diaspora gains a credible voice at home, and an Indian house that is embraced abroad gains a story worth telling to a wider global audience.",
+      },
+      { type: "h2", text: "How should brands approach India with more care?" },
+      {
+        type: "p",
+        text: "Begin with conversations rather than campaigns. Meet buyers, craftspeople, editors and advisors, and ask what is missing from the current offer. Build presence through considered gatherings and credible editorial that explain a house properly. Be patient, since relationships in this market tend to compound over time instead of arriving through a single moment of visibility.",
+      },
+      {
+        type: "p",
+        text: "At Utkrisht Alliance, we work between India and Canada, and this is the perspective we bring to the rooms and stories we create. As a new house we have no long record to cite, so we would rather let the quality of our work and the care we take with each brand make the case. For houses looking at India, or Indian brands looking outward, we aim to be a thoughtful bridge between the two.",
+      },
+    ],
+  },
+  {
     slug: "next-generation-luxury-buyers-how-they-decide",
     title:
       "How Do Next-Generation Luxury Buyers Decide What to Buy, and What Should Brands Do About It?",
